@@ -49,6 +49,10 @@
   ],
   "rewrites": [
     {
+      "source": "/waly",
+      "destination": "/waly.html"
+    },
+    {
       "source": "/index.md",
       "destination": "/llms.txt"
     },
@@ -182,6 +186,24 @@
     }
   ],
   "headers": [
+    {
+      "source": "/waly",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
+    {
+      "source": "/waly.html",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex"
+        }
+      ]
+    },
     {
       "source": "/metodologia",
       "headers": [

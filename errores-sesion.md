@@ -424,3 +424,15 @@ contacto: si la app dice `prueba:true`, `fbq` queda mudo y el navegador pasa a m
 (la reserva ya sale con `prueba:true`). `prueba_modo.cjs` caso f: 4 fallas con 0e70159, 93/0 con el arreglo. Viejas
 iguales: 414/0, 421/0 (una corrida dio 420/1 por lentitud del PC en 5j, repetida 421/0 y 421/0 con la versión
 anterior), 80/0, 27/0, 49/0. Lo que queda: el PageView de esa visita sí llega (no es un Lead).
+
+## 03-12-2026 — Web de marca walybot.cl/waly (estilo Vambe)
+**Acierto/lección 1:** un `<svg><use href="#icono"/></svg>` con solo `width` en el CSS y sin `viewBox` en el `<svg>` de
+afuera queda de **150 px de alto** (alto por defecto del navegador): se veía un rectángulo blanco gigante en la tarjeta
+«Agendado» y en las casillas de «Misiones». Arreglo: todo ícono con `width` Y `height`.
+**Lección 2:** la grilla del bento de 3 columnas con una tarjeta alta dejaba 2 huecos; la sexta tarjeta va a lo ancho
+(`.card.row`) y en tablet la alta se manda al final (`order:3`) para que no quede una tarjeta sola.
+**Lección 3:** la captura de página completa en iPhone (escala 3) sale con tramos en blanco que NO existen en la página
+(se comprobó sección por sección con `locator.screenshot` y con la lista de bloques sin mostrar = 0). Para revisar el
+celular, capturar por secciones con escala 1.
+**Pruebas:** Playwright iPhone 13 / 820 / 1440 sin desborde horizontal (ancho de página = ancho de pantalla) y sin
+errores de la página; con `?prueba` el pixel no se carga (0 pedidos a Meta).
