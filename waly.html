@@ -13,7 +13,10 @@
 <title>Waly.IA — El agente de IA que contesta, agenda y confirma por tu clínica</title>
 <meta name="description" content="Waly es una inteligencia artificial conectada al WhatsApp y a la agenda de tu clínica: contesta al tiro, deja la hora puesta y confirma el día antes. Hecho en Chile para clínicas dentales, médicas y estéticas.">
 <meta name="robots" content="noindex">
-<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<!-- Ícono de pestaña: los mismos 3 archivos y en el mismo orden que el panel de Anpalex/Yaber (Lukas 03-12: «el logo está muy grande, tiene que ser exactamente como en las aplicaciones»). -->
+<link rel="icon" href="/img/waly-icono.png" sizes="512x512" type="image/png">
+<link rel="icon" href="/img/waly-icono.svg" sizes="any" type="image/svg+xml">
+<link rel="apple-touch-icon" href="/img/waly-icono-apple.png" sizes="180x180" type="image/png">
 <meta property="og:title" content="Waly.IA — Tu clínica contesta, agenda y confirma sola">
 <meta property="og:description" content="El agente de IA para clínicas en Chile. Conectado a tu WhatsApp y a tu agenda.">
 <meta property="og:image" content="https://walybot.cl/og-image.svg">
@@ -53,9 +56,8 @@ section{padding:110px 0}
 /* ── NAV ── */
 .nav{position:fixed;top:14px;left:0;right:0;z-index:50}
 .nav-in{display:flex;align-items:center;gap:22px;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border:1px solid rgba(15,33,64,.08);border-radius:18px;padding:10px 12px 10px 20px;box-shadow:0 8px 30px rgba(15,33,64,.08)}
-.logo{display:flex;align-items:center;gap:0;font-weight:800;font-size:21px;letter-spacing:-.02em;color:var(--navy)}
-.logo .ia{color:var(--blue)}
-.logo img{width:24px;height:24px;margin-left:7px}
+.logo{display:flex;align-items:center;gap:6px;font-weight:800;font-size:18px;line-height:1;letter-spacing:-.02em;color:#0F172A} /* igual que el panel de Anpalex/Yaber: «Waly» 18 px + isotipo 20 px */
+.logo img{width:20px;height:20px;flex:none}
 .nav-links{display:flex;gap:4px;margin-left:12px}
 .nav-links a{padding:9px 13px;border-radius:10px;font-weight:600;font-size:15px;color:#33425E}
 .nav-links a:hover{background:var(--sky50);color:var(--blue7)}
@@ -468,7 +470,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;font-size:15px}
 <header class="nav">
   <div class="wrap">
     <nav class="nav-in" aria-label="Principal">
-      <a href="#inicio" class="logo" aria-label="Waly.IA, inicio">Waly<span class="ia">.IA</span><img src="/logo-waly.svg" alt="" width="24" height="24"></a>
+      <a href="#inicio" class="logo" aria-label="Waly, inicio">Waly<img src="/logo-waly.svg" alt="" width="20" height="20"></a>
       <div class="nav-links">
         <a href="#como-funciona">Cómo funciona</a>
         <a href="#producto">Producto</a>
@@ -851,7 +853,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;font-size:15px}
   <div class="wrap">
     <div class="fgrid">
       <div>
-        <a href="#inicio" class="logo">Waly<span class="ia">.IA</span><img src="/logo-waly.svg" alt="" width="24" height="24"></a>
+        <a href="#inicio" class="logo">Waly<img src="/logo-waly.svg" alt="" width="20" height="20"></a>
         <p class="about">Agentes de inteligencia artificial para clínicas dentales, médicas y estéticas. Hecho en Chile.</p>
       </div>
       <div>
