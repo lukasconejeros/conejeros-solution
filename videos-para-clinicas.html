@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- Landing «Videos para tu clínica» (03-12-2026). Lukas: la cuenta de la mascota (@waly_ia, ex @agente.waly) es la
+       vitrina para vender videos animados con la marca de la clínica: $89.000 + IVA al mes, 8 videos, SIN mes gratis.
+       Única acción: agendar la reunión GRATIS (el mismo formulario y calendario de la portada y /metodologia, agenda.js).
+       En la reunión Lukas cuenta que Waly automatiza clínicas y que los videos son una parte. -->
+  <title>Videos animados con la marca de tu clínica · Waly.IA</title>
+  <meta name="description" content="8 videos animados al mes con el logo de tu clínica, voz profesional y una historia que termina invitando a agendar. $89.000 + IVA al mes. Agenda una reunión gratis." />
+  <link rel="canonical" href="https://walybot.cl/videos-para-clinicas" />
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+  <link rel="icon" href="/favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://walybot.cl/videos-para-clinicas" />
+  <meta property="og:title" content="Videos animados con la marca de tu clínica" />
+  <meta property="og:description" content="8 videos al mes con tu logo, voz profesional y un final que invita a agendar. Tú no grabas nada." />
+  <meta property="og:image" content="https://walybot.cl/img/videos-clinicas/muestra-dental-lumen-caries.jpg" />
+  <meta property="og:locale" content="es_CL" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Videos animados con la marca de tu clínica · Waly.IA" />
+  <meta name="twitter:description" content="8 videos al mes con tu logo, voz profesional y un final que invita a agendar." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Videos animados para clínicas",
+    "serviceType": "Videos para redes sociales con la marca de la clínica",
+    "description": "8 videos animados al mes con el logo y el nombre de la clínica, voz profesional, un guion con historia y un llamado a agendar al final. Los temas salen de lo que preguntan los pacientes por WhatsApp.",
+    "url": "https://walybot.cl/videos-para-clinicas",
+    "inLanguage": "es-CL",
+    "areaServed": { "@type": "Country", "name": "Chile" },
+    "audience": { "@type": "Audience", "audienceType": "Clínicas dentales y médicas" },
+    "offers": {
+      "@type": "Offer",
+      "name": "Plan Videos",
+      "price": "89000",
+      "priceCurrency": "CLP",
+      "priceSpecification": { "@type": "UnitPriceSpecification", "price": "89000", "priceCurrency": "CLP", "valueAddedTaxIncluded": false, "unitText": "MONTH" },
+      "description": "8 videos al mes con la marca de la clínica. Precio más IVA."
+    },
+    "provider": {
+      "@type": "Organization",
+      "name": "Waly.IA",
+      "url": "https://walybot.cl/",
+      "sameAs": ["https://www.instagram.com/waly_ia/"],
+      "contactPoint": { "@type": "ContactPoint", "telephone": "+56999066071", "contactType": "sales", "availableLanguage": "Spanish" }
+    }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap"></noscript>
+  <link rel="preload" as="style" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" crossorigin>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+  <!-- Formulario y calendario de la reunión: los mismos de la portada y /metodologia -->
+  <link rel="stylesheet" href="/agenda.css">
+  <style>
+    /* Los mismos colores y la misma letra de la portada (index.html, modo claro). Recuerda: 1rem = 18 px. */
+    :root{
+      --cyan:#06b6d4; --cyan-bright:#22d3ee; --primary:#3b82f6; --accent:#8b5cf6; --electric:#0ea5e9; --danger:#ef4444;
+      --text-primary:#0f172a; --text-secondary:#475569; --text-muted:#64748b; --surface:#f1f5f9;
+      --font:'Inter',-apple-system,BlinkMacSystemFont,sans-serif; --r-sm:8px; --r-md:14px; --r-xl:32px;
+      --grad:linear-gradient(135deg,var(--cyan) 0%,var(--primary) 55%,var(--accent) 100%);
+    }
+    *,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+    html{scroll-behavior:smooth;overflow-x:hidden;font-size:112.5%;}
+    body{background:#ffffff;color:var(--text-primary);font-family:var(--font);font-size:1rem;line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased;}
+    img,video{max-width:100%;}
+    @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+    .wrap{width:min(100%,1100px);margin:0 auto;padding:0 24px;}
+    @media (max-width:480px){.wrap{padding:0 16px;}}
+
+    /* ── Cabecera: el logo SIEMPRE a la derecha del texto (regla de marca de Lukas) y el único botón: la reunión ── */
+    .cabecera{position:sticky;top:0;z-index:50;display:flex;justify-content:center;padding:14px 24px 0;pointer-events:none;}
+    .cabecera-inner{pointer-events:all;display:flex;align-items:center;justify-content:space-between;gap:12px;width:min(100%,1100px);padding:10px 12px 10px 20px;background:rgba(255,255,255,.94);border:1px solid rgba(0,0,0,.09);border-radius:var(--r-xl);box-shadow:0 2px 20px rgba(0,0,0,.07);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);}
+    .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:1.4rem;font-weight:900;letter-spacing:-.035em;flex-shrink:0;line-height:1.3;}
+    .logo-text{background:linear-gradient(135deg,#0f172a 40%,#475569 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;}
+    .logo-text .AI{color:#06b6d4;-webkit-text-fill-color:#06b6d4;background:none;letter-spacing:.01em;margin-left:.04em;}
+    .logo-mark{width:26px;height:26px;display:block;flex-shrink:0;}
+    @media (max-width:640px){.cabecera{padding:10px 12px 0}.cabecera-inner{padding:8px 8px 8px 14px}.logo{font-size:1.12rem;gap:7px}.logo-mark{width:21px;height:21px}}
+
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 22px;border-radius:var(--r-md);font-family:var(--font);font-size:.9rem;font-weight:800;cursor:pointer;border:none;text-decoration:none;white-space:nowrap;letter-spacing:-.01em;transition:transform .2s,box-shadow .2s;}
+    .btn-primary{background:var(--grad);color:#fff;box-shadow:0 0 0 1px rgba(6,182,212,.35),0 6px 22px rgba(6,182,212,.3);}
+    .btn-primary:hover{transform:translateY(-2px);box-shadow:0 0 0 1px rgba(6,182,212,.55),0 10px 30px rgba(6,182,212,.45);}
+    .btn-lg{padding:16px 30px;font-size:1rem;}
+    .btn:focus-visible,a:focus-visible,button:focus-visible{outline:3px solid rgba(6,182,212,.55);outline-offset:3px;}
+    @media (max-width:640px){.cabecera .btn{padding:10px 14px;font-size:.8rem;}}
+    @media (max-width:360px){.cabecera .btn .largo{display:none;}}
+
+    /* ── Títulos de sección ── */
+    section{padding:64px 0;}
+    .etiqueta{display:inline-flex;align-items:center;gap:8px;font-size:.7rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#0891b2;padding:6px 16px;background:rgba(6,182,212,.08);border:1px solid rgba(6,182,212,.22);border-radius:999px;margin-bottom:16px;}
+    h2{font-size:clamp(1.6rem,3.2vw,2.4rem);font-weight:900;letter-spacing:-.04em;line-height:1.12;margin-bottom:12px;}
+    .bajada{font-size:1rem;color:var(--text-secondary);max-width:680px;line-height:1.55;}
+    .centro{text-align:center;}
+    .centro .bajada{margin:0 auto;}
+    @media (max-width:480px){section{padding:44px 0;}h2{font-size:1.5rem;}.bajada{font-size:.92rem;}}
+
+    /* ── Portada ── */
+    .hero{padding:44px 0 24px;text-align:center;}
+    .hero h1{font-size:clamp(2rem,4.6vw,3.4rem);font-weight:900;line-height:1.06;letter-spacing:-.045em;max-width:860px;margin:0 auto 16px;}
+    .hero h1 .grad{background:var(--grad);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;}
+    .hero .bajada{margin:0 auto 22px;font-size:1.08rem;}
+    .hero-puntos{list-style:none;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;margin:0 auto 26px;max-width:860px;}
+    .hero-puntos li{display:flex;align-items:center;gap:8px;font-size:.92rem;font-weight:600;color:#334155;}
+    .hero-puntos i{color:#0891b2;}
+    .hero-nota{margin-top:12px;font-size:.82rem;color:var(--text-muted);}
+    @media (max-width:480px){.hero{padding:28px 0 8px}.hero h1{font-size:clamp(1.75rem,8.4vw,2.2rem);line-height:1.1}.hero .bajada{font-size:.95rem}.hero-puntos{flex-direction:column;align-items:flex-start;gap:8px;max-width:320px}.hero-puntos li{font-size:.88rem}.hero .btn-lg{width:100%;max-width:340px}}
+
+    /* ── Videos: póster + botón de play encima; nada se baja hasta que alguien aprieta play (preload="none") ── */
+    .videos{display:grid;gap:22px;margin-top:30px;justify-content:center;}
+    .videos.dos{grid-template-columns:repeat(2,minmax(0,300px));}
+    .videos.cuatro{grid-template-columns:repeat(4,minmax(0,240px));}
+    .video-card{margin:0;}
+    .video-caja{position:relative;aspect-ratio:9/16;border-radius:18px;overflow:hidden;background:#0f172a;box-shadow:0 14px 40px rgba(15,23,42,.16);}
+    .video-caja video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:#0f172a;}
+    .video-play{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;border:0;background:linear-gradient(180deg,rgba(15,23,42,0) 55%,rgba(15,23,42,.35));cursor:pointer;}
+    .video-play span{display:flex;align-items:center;justify-content:center;width:64px;height:64px;border-radius:50%;background:rgba(255,255,255,.94);color:#0f172a;font-size:22px;box-shadow:0 8px 26px rgba(0,0,0,.3);transition:transform .2s;}
+    .video-play span i{margin-left:4px;}
+    .video-play:hover span{transform:scale(1.08);}
+    .video-card.andando .video-play{display:none;}
+    .video-card figcaption{margin-top:10px;font-size:.84rem;line-height:1.4;color:var(--text-secondary);}
+    .video-card figcaption b{display:block;color:var(--text-primary);font-weight:800;font-size:.9rem;}
+    .nota-videos{margin-top:18px;font-size:.84rem;color:var(--text-muted);text-align:center;}
+    .nota-videos a{color:#0891b2;font-weight:700;}
+    @media (max-width:900px){.videos.cuatro{grid-template-columns:repeat(2,minmax(0,260px));}}
+    @media (max-width:480px){.videos{gap:14px}.videos.dos,.videos.cuatro{grid-template-columns:repeat(2,minmax(0,1fr));}.video-caja{border-radius:14px}.video-play span{width:52px;height:52px;font-size:18px}.video-card figcaption{font-size:.76rem}.video-card figcaption b{font-size:.8rem}}
+
+    /* ── Qué trae cada video ── */
+    .gris{background:#f8fafc;border-top:1px solid rgba(0,0,0,.05);border-bottom:1px solid rgba(0,0,0,.05);}
+    .trae{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px;}
+    .trae-item{background:#fff;border:1px solid rgba(15,23,42,.08);border-radius:16px;padding:20px 20px 18px;}
+    .trae-item i{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:12px;background:rgba(6,182,212,.1);color:#0891b2;font-size:17px;margin-bottom:12px;}
+    .trae-item h3{font-size:1rem;font-weight:800;letter-spacing:-.02em;margin-bottom:4px;}
+    .trae-item p{font-size:.88rem;color:var(--text-secondary);line-height:1.5;}
+    @media (max-width:900px){.trae{grid-template-columns:repeat(2,1fr);}}
+    @media (max-width:560px){.trae{grid-template-columns:1fr;gap:10px}.trae-item{display:grid;grid-template-columns:40px 1fr;column-gap:14px;padding:14px 16px}.trae-item i{grid-row:span 2;margin-bottom:0}}
+
+    /* ── El plan ── */
+    .plan{max-width:520px;margin:30px auto 0;background:#fff;border:2px solid transparent;border-radius:22px;padding:30px 30px 26px;background-image:linear-gradient(#fff,#fff),var(--grad);background-origin:border-box;background-clip:padding-box,border-box;box-shadow:0 18px 50px rgba(15,23,42,.12);text-align:left;}
+    .plan-nombre{font-size:.78rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#0891b2;margin-bottom:6px;}
+    .plan-precio{font-size:2.6rem;font-weight:900;letter-spacing:-.05em;line-height:1.05;}
+    .plan-precio small{font-size:.95rem;font-weight:700;color:var(--text-secondary);letter-spacing:0;}
+    .plan-cuantos{margin:6px 0 18px;font-size:1rem;font-weight:700;color:#334155;}
+    .plan ul{list-style:none;margin-bottom:22px;}
+    .plan li{display:flex;gap:10px;align-items:flex-start;font-size:.92rem;padding:6px 0;color:#1e293b;}
+    .plan li i{color:#059669;margin-top:4px;}
+    .plan .btn{width:100%;}
+    .plan-nota{margin-top:12px;font-size:.8rem;color:var(--text-muted);text-align:center;}
+    @media (max-width:480px){.plan{padding:22px 18px 20px}.plan-precio{font-size:2.2rem}}
+
+    /* ── Cómo partimos ── */
+    .pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:30px;counter-reset:paso;}
+    .paso{position:relative;padding:22px 20px 18px;border-radius:16px;background:#fff;border:1px solid rgba(15,23,42,.08);}
+    .paso::before{counter-increment:paso;content:counter(paso);display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:50%;background:var(--grad);color:#fff;font-weight:900;font-size:.9rem;margin-bottom:10px;}
+    .paso h3{font-size:1rem;font-weight:800;margin-bottom:4px;letter-spacing:-.02em;}
+    .paso p{font-size:.88rem;color:var(--text-secondary);line-height:1.5;}
+    @media (max-width:760px){.pasos{grid-template-columns:1fr;gap:12px}}
+
+    /* ── Además automatizamos el WhatsApp ── */
+    .ademas{background:#0f172a;color:#e2e8f0;}
+    .ademas h2{color:#fff;}
+    .ademas .bajada{color:#cbd5e1;}
+    .ademas .etiqueta{color:#67e8f9;background:rgba(34,211,238,.1);border-color:rgba(34,211,238,.3);}
+    .cifras{display:grid;grid-template-columns:repeat(2,minmax(0,260px));gap:16px;justify-content:center;margin:30px 0 10px;}
+    .cifra{padding:22px 20px;border-radius:16px;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);text-align:center;}
+    .cifra b{display:block;font-size:2.3rem;font-weight:900;letter-spacing:-.04em;line-height:1.1;color:#fff;}
+    .cifra span{font-size:.88rem;color:#cbd5e1;}
+    .cifras-fuente{font-size:.78rem;color:#94a3b8;margin-bottom:22px;}
+    .link-claro{color:#67e8f9;font-weight:800;text-decoration:none;}
+    .link-claro:hover{text-decoration:underline;}
+    @media (max-width:480px){.cifras{grid-template-columns:1fr 1fr;gap:10px}.cifra{padding:16px 10px}.cifra b{font-size:1.7rem}.cifra span{font-size:.78rem}}
+
+    /* ── La reunión: formulario y, al confirmar, el calendario (agenda.js) ── */
+    #reunion{scroll-margin-top:80px;}
+    .reunion-head{margin-bottom:22px;}
+    #vcCalendario{display:none;}
+    body.con-calendario #vcDatos{display:none;}
+    body.con-calendario #vcCalendario{display:block;}
+    .o-whatsapp{margin-top:16px;font-size:.86rem;color:var(--text-secondary);text-align:center;}
+    .o-whatsapp a{color:#0891b2;font-weight:800;}
+
+    /* ── Preguntas ── */
+    .preguntas{max-width:760px;margin:26px auto 0;}
+    .preguntas details{border-bottom:1px solid rgba(15,23,42,.1);padding:16px 4px;}
+    .preguntas summary{cursor:pointer;font-weight:800;font-size:.98rem;list-style:none;display:flex;justify-content:space-between;gap:14px;align-items:center;}
+    .preguntas summary::-webkit-details-marker{display:none;}
+    .preguntas summary::after{content:'+';font-size:1.3rem;color:#0891b2;font-weight:700;}
+    .preguntas details[open] summary::after{content:'–';}
+    .preguntas p{margin-top:8px;font-size:.9rem;color:var(--text-secondary);line-height:1.55;}
+
+    /* ── Pie ── */
+    .pie{border-top:1px solid rgba(0,0,0,.06);padding:26px 16px 30px;text-align:center;font-size:.78rem;color:var(--text-muted);background:#f8fafc;}
+    .pie a{color:var(--text-secondary);text-decoration:none;}
+    .pie a:hover{color:var(--cyan);}
+    .pie-links{display:flex;flex-wrap:wrap;justify-content:center;gap:8px 18px;margin-bottom:10px;font-size:.84rem;}
+  </style>
+
+  <!-- ══ Modo prueba (21-10-2026), igual que en la portada. Abrir con ?prueba lo prende en este navegador
+       (localStorage waly_prueba) y ?prueba=0 lo apaga. Prendido: el pixel no se carga y agenda.js manda prueba:true
+       a la app (no se lo avisa a Meta ni lo cuenta en «Formularios»). Tiene que ir ANTES del pixel. ══ -->
+  <script>
+  (function(){var p=null,g=null;
+  try{var q=new URLSearchParams(location.search);if(q.has('prueba'))p=q.get('prueba')!=='0';}catch(e){}
+  try{if(p===true)localStorage.setItem('waly_prueba','1');else if(p===false)localStorage.removeItem('waly_prueba');g=localStorage.getItem('waly_prueba')==='1';}catch(e){}
+  window.WALY_PRUEBA=p!==null?p:g===true;
+  if(!window.WALY_PRUEBA)return;
+  function cartel(){if(!document.body||document.getElementById('walyPrueba'))return;var c=document.createElement('div');c.id='walyPrueba';c.setAttribute('role','status');c.textContent='Modo prueba · no cuenta para Meta';
+  c.style.cssText='position:fixed;left:10px;bottom:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:2147483000;pointer-events:none;max-width:calc(100vw - 110px);padding:5px 10px;border-radius:999px;background:rgba(120,53,15,.92);color:#fff;font:600 12px/1.25 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:0;text-transform:none;box-shadow:0 2px 10px rgba(0,0,0,.3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis';
+  document.body.appendChild(c);}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',cartel);else cartel();
+  })();
+  </script>
+  <!-- ══ Meta Pixel — el mismo de la portada, con carga inmediata ══ -->
+  <script>
+  if(!window.WALY_PRUEBA){ /* modo prueba (ver arriba): sin pixel, ni PageView ni nada */
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init','933244542517098');
+  fbq('track','PageView');
+  }
+  /* helper global para eventos de conversión (agenda.js lo usa para 'Schedule' al reservar) */
+  window.oTrack=function(ev,params){try{if(window.fbq){fbq('track',ev,params||{});}}catch(e){}};
+  /* mide clics a WhatsApp en cualquier <a> wa.me como evento Contact */
+  document.addEventListener('click',function(e){
+    try{
+      var a=e.target&&e.target.closest?e.target.closest('a[href*="wa.me"],a[href*="api.whatsapp.com"],a[href*="wa.link"]'):null;
+      if(a){window.oTrack('Contact',{method:'whatsapp'});}
+    }catch(_){}
+  },true);
+  </script>
+  <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=933244542517098&ev=PageView&noscript=1"/></noscript>
+  <script defer src="/_vercel/insights/script.js"></script>
+  <!-- ══ Fin Meta Pixel ══ -->
+</head>
+<body>
+
+<header class="cabecera">
+  <div class="cabecera-inner">
+    <a href="/" class="logo"><span class="logo-text">Waly<span class="AI">.IA</span></span><img src="/logo-waly.svg" alt="" class="logo-mark" width="26" height="26"></a>
+    <a class="btn btn-primary" href="#reunion"><i class="fas fa-calendar-check" aria-hidden="true"></i><span>Agendar<span class="largo"> reunión gratis</span></span></a>
+  </div>
+</header>
+
+<main>
+
+<!-- ══ PORTADA ══ -->
+<section class="hero">
+  <div class="wrap">
+    <span class="etiqueta"><i class="fas fa-film" aria-hidden="true"></i> Videos para tu clínica</span>
+    <h1>Videos animados con la marca de tu clínica, <span class="grad">para que más pacientes te escriban</span></h1>
+    <p class="bajada">Cada mes te hacemos 8 videos cortos que cuentan una historia y terminan invitando a agendar contigo. Tú no grabas nada.</p>
+    <ul class="hero-puntos">
+      <li><i class="fas fa-check-circle" aria-hidden="true"></i>Con tu logo y tu nombre</li>
+      <li><i class="fas fa-check-circle" aria-hidden="true"></i>Voz profesional</li>
+      <li><i class="fas fa-check-circle" aria-hidden="true"></i>Temas que tus pacientes preguntan</li>
+    </ul>
+    <a class="btn btn-primary btn-lg" href="#reunion"><i class="fas fa-calendar-check" aria-hidden="true"></i>Agendar reunión gratis</a>
+    <p class="hero-nota">45 minutos por videollamada. Sin costo.</p>
+
+    <!-- Los 2 de muestra con una clínica inventada («Dental Lumen»): mismos videos y misma voz que los sellados para
+         Yaber y Anpalex, solo cambia la tarjeta final. Recomprimidos para la web (crf 23, audio copiado sin tocar). -->
+    <div class="videos dos" aria-label="Videos de muestra con la marca de una clínica">
+      <figure class="video-card">
+        <div class="video-caja">
+          <video preload="none" playsinline poster="/img/videos-clinicas/muestra-dental-lumen-caries.jpg" src="/redes/muestra-dental-lumen-caries.mp4" aria-label="Video de muestra: ¿Tienes una manchita café?"></video>
+          <button class="video-play" type="button" aria-label="Ver el video «¿Tienes una manchita café?»"><span><i class="fas fa-play" aria-hidden="true"></i></span></button>
+        </div>
+        <figcaption><b>«¿Tienes una manchita café?»</b>Caries · plasticina · 29 segundos</figcaption>
+      </figure>
+      <figure class="video-card">
+        <div class="video-caja">
+          <video preload="none" playsinline poster="/img/videos-clinicas/muestra-dental-lumen-encias.jpg" src="/redes/muestra-dental-lumen-encias.mp4" aria-label="Video de muestra: ¿Te sangran las encías?"></video>
+          <button class="video-play" type="button" aria-label="Ver el video «¿Te sangran las encías?»"><span><i class="fas fa-play" aria-hidden="true"></i></span></button>
+        </div>
+        <figcaption><b>«¿Te sangran las encías?»</b>Encías · acuarela · 28 segundos</figcaption>
+      </figure>
+    </div>
+    <p class="nota-videos">«Dental Lumen» es una clínica de ejemplo. Tus videos terminan con tu logo y tu nombre.</p>
+  </div>
+</section>
+
+<!-- ══ QUÉ TRAE CADA VIDEO ══ -->
+<section class="gris">
+  <div class="wrap centro">
+    <span class="etiqueta">Qué trae cada video</span>
+    <h2>Hechos para que los vean hasta el final</h2>
+    <p class="bajada">Videos de 25 a 30 segundos, verticales, listos para Instagram, Facebook y TikTok.</p>
+    <div class="trae" style="text-align:left">
+      <div class="trae-item"><i class="fas fa-tooth" aria-hidden="true"></i><h3>Tu marca</h3><p>Tu logo y el nombre de tu clínica al final de cada video.</p></div>
+      <div class="trae-item"><i class="fas fa-book-open" aria-hidden="true"></i><h3>Una historia</h3><p>Engancha en el primer segundo y cuenta algo que tu paciente quiere saber.</p></div>
+      <div class="trae-item"><i class="fas fa-microphone" aria-hidden="true"></i><h3>Voz profesional</h3><p>Una voz clara y cercana que cuenta la historia.</p></div>
+      <div class="trae-item"><i class="fas fa-calendar-plus" aria-hidden="true"></i><h3>Invita a agendar</h3><p>Cada video termina diciendo qué hacer: agendar su evaluación contigo.</p></div>
+      <div class="trae-item"><i class="fab fa-whatsapp" aria-hidden="true"></i><h3>Temas de tus pacientes</h3><p>Los sacamos de lo que tus pacientes preguntan por WhatsApp.</p></div>
+      <div class="trae-item"><i class="fas fa-video-slash" aria-hidden="true"></i><h3>Tú no grabas nada</h3><p>Todo es animado. No necesitas cámara, ni tiempo, ni salir en el video.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ LOS DE @waly_ia ══ -->
+<section>
+  <div class="wrap centro">
+    <span class="etiqueta"><i class="fab fa-instagram" aria-hidden="true"></i> @waly_ia</span>
+    <h2>Un estilo distinto en cada video</h2>
+    <p class="bajada">Estos los hicimos para nuestra cuenta de Instagram, donde Waly, nuestra mascota, cuenta datos de salud. Para tu clínica hacemos lo mismo, con tu marca.</p>
+    <!-- Los 4 vienen de walybot.cl/redes/ (los mismos archivos que se publican en Instagram). OJO: AGW29, AGW31, AGW36-v3
+         y AGW40-v3 todavía dicen «Síguenos @agente.waly» al final; cuando salgan las versiones con @waly_ia, cambiar acá
+         el nombre del archivo. -->
+    <div class="videos cuatro" aria-label="Videos de la cuenta @waly_ia">
+      <figure class="video-card">
+        <div class="video-caja">
+          <video preload="none" playsinline poster="/img/videos-clinicas/agente-waly-agw29-sorbo-agua.jpg" src="/redes/agente-waly-agw29-sorbo-agua.mp4" aria-label="Video: ¿Te enjuagas después de lavarte los dientes?"></video>
+          <button class="video-play" type="button" aria-label="Ver el video «¿Te enjuagas después de lavarte los dientes?»"><span><i class="fas fa-play" aria-hidden="true"></i></span></button>
+        </div>
+        <figcaption><b>«¿Te enjuagas después de lavarte los dientes?»</b>Pixel · 27 segundos</figcaption>
+      </figure>
+      <figure class="video-card">
+        <div class="video-caja">
+          <video preload="none" playsinline poster="/img/videos-clinicas/agente-waly-AGW36-v3.jpg" src="/redes/agente-waly-AGW36-v3.mp4" aria-label="Video: ¿Dónde guardarías un diente que se salió?"></video>
+          <button class="video-play" type="button" aria-label="Ver el video «¿Dónde guardarías un diente que se salió?»"><span><i class="fas fa-play" aria-hidden="true"></i></span></button>
+        </div>
+        <figcaption><b>«¿Dónde guardarías un diente que se salió?»</b>Láminas de fútbol · 29 segundos</figcaption>
+      </figure>
+      <figure class="video-card">
+        <div class="video-caja">
+          <video preload="none" playsinline poster="/img/videos-clinicas/agente-waly-AGW40-v3.jpg" src="/redes/agente-waly-AGW40-v3.mp4" aria-label="Video: Tus dientes no son tijeras"></video>
+          <button class="video-play" type="button" aria-label="Ver el video «Tus dientes no son tijeras»"><span><i class="fas fa-play" aria-hidden="true"></i></span></button>
+        </div>
+        <figcaption><b>«Tus dientes no son tijeras»</b>Vitral · 29 segundos</figcaption>
+      </figure>
+      <figure class="video-card">
+        <div class="video-caja">
+          <video preload="none" playsinline poster="/img/videos-clinicas/agente-waly-agw31-atencion-dentistas.jpg" src="/redes/agente-waly-agw31-atencion-dentistas.mp4" aria-label="Video: ¿Hay alguien que conteste el WhatsApp?"></video>
+          <button class="video-play" type="button" aria-label="Ver el video «¿Hay alguien que conteste el WhatsApp?»"><span><i class="fas fa-play" aria-hidden="true"></i></span></button>
+        </div>
+        <figcaption><b>«¿Hay alguien que conteste el WhatsApp?»</b>Ilustración · 28 segundos</figcaption>
+      </figure>
+    </div>
+    <p class="nota-videos">Más videos en Instagram: <a href="https://www.instagram.com/waly_ia/" target="_blank" rel="noopener">@waly_ia</a></p>
+  </div>
+</section>
+
+<!-- ══ EL PLAN ══ -->
+<section class="gris" id="plan">
+  <div class="wrap centro">
+    <span class="etiqueta">El plan</span>
+    <h2>Un precio fijo, todos los meses</h2>
+    <div class="plan">
+      <div class="plan-nombre">Plan Videos</div>
+      <div class="plan-precio">$89.000 <small>+ IVA al mes</small></div>
+      <div class="plan-cuantos">8 videos al mes, 2 por semana</div>
+      <ul>
+        <li><i class="fas fa-check" aria-hidden="true"></i>Con el logo y el nombre de tu clínica</li>
+        <li><i class="fas fa-check" aria-hidden="true"></i>Voz profesional y un guion con historia</li>
+        <li><i class="fas fa-check" aria-hidden="true"></i>Cada video termina invitando a agendar contigo</li>
+        <li><i class="fas fa-check" aria-hidden="true"></i>Temas sacados de lo que preguntan tus pacientes</li>
+        <li><i class="fas fa-check" aria-hidden="true"></i>Listos para Instagram, Facebook y TikTok</li>
+      </ul>
+      <a class="btn btn-primary btn-lg" href="#reunion"><i class="fas fa-calendar-check" aria-hidden="true"></i>Agendar reunión gratis</a>
+      <p class="plan-nota">En la reunión vemos tu clínica y te contamos cómo serían tus videos.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══ CÓMO PARTIMOS ══ -->
+<section>
+  <div class="wrap centro">
+    <span class="etiqueta">Cómo partimos</span>
+    <h2>Tres pasos y tienes tus videos</h2>
+    <div class="pasos" style="text-align:left">
+      <div class="paso"><h3>Agendas la reunión</h3><p>45 minutos por videollamada, gratis. Eliges el día y la hora más abajo.</p></div>
+      <div class="paso"><h3>Conocemos tu clínica</h3><p>Qué tratamientos quieres llenar y qué te preguntan más tus pacientes.</p></div>
+      <div class="paso"><h3>Te llegan tus videos</h3><p>8 al mes, con tu marca. Tú los ves antes de que salgan.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══ ADEMÁS: EL WHATSAPP (el puente a lo que Waly hace de fondo: automatizar la clínica) ══ -->
+<section class="ademas">
+  <div class="wrap centro">
+    <span class="etiqueta">Y cuando te escriban</span>
+    <h2>¿Quién les contesta a las 11 de la noche?</h2>
+    <p class="bajada">Los videos son una parte. Lo que hacemos en Waly es automatizar clínicas: una inteligencia artificial que contesta el WhatsApp a cualquier hora, agenda, confirma y recuerda las horas.</p>
+    <div class="cifras">
+      <div class="cifra"><b>+5.900</b><span>conversaciones respondidas por la IA</span></div>
+      <div class="cifra"><b>+900</b><span>horas agendadas por la IA</span></div>
+    </div>
+    <p class="cifras-fuente">En 4 clínicas que usan Waly, medido al 23 de noviembre de 2026.</p>
+    <a class="link-claro" href="/">Ver cómo funciona el WhatsApp con IA <i class="fas fa-arrow-right" aria-hidden="true"></i></a>
+  </div>
+</section>
+
+<!-- ══ LA REUNIÓN: el formulario (nombre, correo, WhatsApp) y después el calendario, con agenda.js ══ -->
+<section id="reunion">
+  <div class="wrap centro">
+    <div class="reunion-head">
+      <span class="etiqueta"><i class="fas fa-calendar-check" aria-hidden="true"></i> Reunión gratis</span>
+      <h2>Agenda tu reunión gratis</h2>
+      <p class="bajada">45 minutos por videollamada. Conocemos tu clínica, vemos qué videos te sirven y te contamos qué más podemos automatizar.</p>
+    </div>
+    <noscript><p class="bajada">Para agendar necesitas activar JavaScript. También puedes escribirnos por <a href="https://wa.me/56999066071?text=Hola,%20quiero%20saber%20de%20los%20videos%20para%20mi%20cl%C3%ADnica" rel="nofollow">WhatsApp</a>.</p></noscript>
+    <div class="reunion-card" id="vcDatos"></div>
+    <div class="reunion-card ancha" id="vcCalendario"></div>
+    <p class="o-whatsapp">¿Prefieres escribirnos? <a href="https://wa.me/56999066071?text=Hola,%20quiero%20saber%20de%20los%20videos%20para%20mi%20cl%C3%ADnica" target="_blank" rel="noopener nofollow"><i class="fab fa-whatsapp" aria-hidden="true"></i> +56 9 9906 6071</a></p>
+  </div>
+</section>
+
+<!-- ══ PREGUNTAS ══ -->
+<section class="gris">
+  <div class="wrap centro">
+    <h2>Preguntas</h2>
+    <div class="preguntas" style="text-align:left">
+      <details><summary>¿Tengo que grabar algo?</summary><p>No. Los videos son animados y llevan voz profesional. Tú solo nos cuentas de tu clínica en la reunión.</p></details>
+      <details><summary>¿De dónde salen los temas?</summary><p>De lo que tus pacientes preguntan por WhatsApp y de los tratamientos que quieres llenar.</p></details>
+      <details><summary>¿Sirve para clínicas médicas, o solo dentales?</summary><p>Para las dos. Trabajamos con clínicas dentales y médicas.</p></details>
+      <details><summary>¿Cuánto cuesta?</summary><p>$89.000 + IVA al mes por 8 videos. La reunión es gratis.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="pie">
+  <div class="pie-links">
+    <a href="/">Inicio</a>
+    <a href="#reunion">Agendar reunión gratis</a>
+    <a href="https://www.instagram.com/waly_ia/" target="_blank" rel="noopener"><i class="fab fa-instagram" aria-hidden="true"></i> @waly_ia</a>
+    <a href="https://wa.me/56999066071?text=Hola,%20quiero%20saber%20de%20los%20videos%20para%20mi%20cl%C3%ADnica" target="_blank" rel="noopener nofollow"><i class="fab fa-whatsapp" aria-hidden="true"></i> +56 9 9906 6071</a>
+    <a href="/privacidad.html">Política de privacidad</a>
+  </div>
+  © <span id="year">2026</span> Waly.IA · Automatización con IA para clínicas dentales y médicas
+</footer>
+
+<script src="/agenda.js"></script>
+<script>
+'use strict';
+document.getElementById('year').textContent=new Date().getFullYear();
+
+/* ─── VIDEOS ─── nada se baja hasta que alguien aprieta play (preload="none" + póster). Al apretar: controles del
+   navegador y suena; si había otro andando, se pausa (uno a la vez, como los testimonios de la portada). */
+(function(){
+  var cards=[].slice.call(document.querySelectorAll('.video-card'));
+  var videos=cards.map(function(c){return c.querySelector('video');});
+  function pausarOtros(v){videos.forEach(function(o){if(o!==v&&!o.paused)o.pause();});}
+  cards.forEach(function(card){
+    var v=card.querySelector('video'),b=card.querySelector('.video-play');
+    b.addEventListener('click',function(){
+      card.classList.add('andando');
+      v.controls=true;
+      pausarOtros(v);
+      var p=v.play();if(p&&p.catch)p.catch(function(){});
+    });
+    v.addEventListener('play',function(){card.classList.add('andando');v.controls=true;pausarOtros(v);});
+  });
+})();
+
+/* ─── LA REUNIÓN ─── el mismo formulario de la portada (revisa que el número tenga WhatsApp y le avisa el contacto a
+   la app Conejeros) y, al confirmar, el mismo calendario de /metodologia. La reserva llega a la app con
+   plan «Videos para clínicas» (la app lo anota como «Interesado en: Videos para clínicas»). */
+(function(){
+  var W=window.WalyAgenda;
+  if(!W)return;
+  var body=document.body;
+  var cajaDatos=document.getElementById('vcDatos');
+  var cajaCal=document.getElementById('vcCalendario');
+  var cal=null, yaContado=false;
+  function mostrarCalendario(){
+    body.classList.add('con-calendario');
+    if(!cal) cal=W.calendario({contenedor:cajaCal,datos:W.leerDatos,alCambiarDatos:editarDatos,plan:'Videos para clínicas'});
+    else cal.actualizarDatos();
+  }
+  function editarDatos(){
+    body.classList.remove('con-calendario');
+    form.cambiarTextos({titulo:'Corrige tus datos',textoBoton:'Elegir día y hora'});
+    form.rellenar(W.leerDatos());
+    form.mostrarCampos();
+    try{cajaDatos.scrollIntoView({behavior:'smooth',block:'center'});}catch(e){}
+    form.enfocar();
+  }
+  var form=W.formulario({
+    contenedor:cajaDatos,
+    titulo:'¿Con quién hablamos?',
+    textoBoton:'Elegir día y hora',
+    contenidoMeta:'Formulario videos',
+    /* Un Lead por visita: corregir los datos no es otra persona. */
+    contarLead:function(){return !yaContado;},
+    alConfirmar:function(d,eventoId){
+      if(!yaContado){
+        yaContado=true;
+        /* Meta: el Lead con el MISMO id que la app ya le mandó a Meta (igual que la portada), para que lo cuente una vez. */
+        try{if(typeof fbq==='function')fbq('track','Lead',{content_name:'Formulario videos'},eventoId?{eventID:eventoId}:{});}catch(e){}
+      }
+      mostrarCalendario();
+      try{cajaCal.scrollIntoView({behavior:'smooth',block:'start'});}catch(e){}
+    }
+  });
+  /* Si ya dejó sus datos antes (en esta página, la portada o /metodologia), quedan escritos. */
+  form.rellenar(W.leerDatos());
+})();
+</script>
+</body>
+</html>

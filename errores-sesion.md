@@ -444,3 +444,18 @@ errores de la página; con `?prueba` el pixel no se carga (0 pedidos a Meta).
 - Acierto: al sacar el Esencial, el Pro decía «Todo lo del Esencial» → se le pasaron esas 4 cosas al Pro. En /waly la
   pregunta del software y el cierre («reunión de diagnóstico sin costo») chocaban con el diagnóstico de $10.000: corregidos.
 - Ojo: las ~30 guías todavía muestran el esquema viejo (Plan Pro $244.000 / Business Pro $313.000). No se tocaron.
+
+## 03-12-2026 — Landing nueva walybot.cl/videos-para-clinicas (videos con la marca de la clínica)
+- Pedido de Lukas: vender a clínicas NUEVAS 8 videos al mes a $89.000 + IVA (sin mes gratis), con una sola acción: la
+  reunión gratis. Se reusó agenda.js tal cual (formulario → calendario en la misma página); la reserva llega a la app
+  con `plan:'Videos para clínicas'` («Interesado en: …» en la nota). Lead con content_name «Formulario videos».
+- Videos: 2 de muestra con una clínica inventada («Dental Lumen», AGW20 y AGW21 Lumen sellados, recomprimidos a crf 23
+  con el audio copiado, ~15 MB) + 4 de @waly_ia desde /redes/ (agw29, AGW36-v3, AGW40-v3, agw31). Todos con
+  `preload="none"` y póster en `img/videos-clinicas/` (al cargar la página se bajan 0 bytes de video).
+- Ojo: los 4 de /redes/ todavía dicen «Síguenos @agente.waly» al final. Cuando salgan las versiones con @waly_ia,
+  cambiar el nombre del archivo en la página. De paso: el pie de /waly apuntaba a instagram.com/agente.waly → @waly_ia.
+- Lección: en un calendario que se vuelve a dibujar al elegir un día, la prueba tiene que buscar el día por su
+  atributo (`[data-dia="…"]`) cada vez; el elemento guardado de antes queda suelto del DOM.
+- Pruebas: Playwright con Edge a 390, 360 y 1366, app reemplazada por un doble: 60/0 (rewrite, sin desborde, 0 videos
+  al cargar, play y uno a la vez, formulario → calendario → reserva con prueba:true, sin pixel con ?prueba y con
+  pixel sin él, / y /waly con el enlace nuevo). Único 404: /_vercel/insights (solo existe en Vercel).

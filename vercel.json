@@ -183,6 +183,10 @@
     {
       "source": "/waly-vs-dentipilot",
       "destination": "/waly-vs-dentipilot.html"
+    },
+    {
+      "source": "/videos-para-clinicas",
+      "destination": "/videos-para-clinicas.html"
     }
   ],
   "headers": [
