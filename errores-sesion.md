@@ -436,3 +436,11 @@ afuera queda de **150 px de alto** (alto por defecto del navegador): se veía un
 celular, capturar por secciones con escala 1.
 **Pruebas:** Playwright iPhone 13 / 820 / 1440 sin desborde horizontal (ancho de página = ancho de pantalla) y sin
 errores de la página; con `?prueba` el pixel no se carga (0 pedidos a Meta).
+
+## 03-12-2026 — Planes nuevos en la portada y en /waly
+- Pedido de Lukas: se elimina el Esencial ($200.000), Pro pasa de $310.000 a $320.000 y entra «Diagnóstico» $10.000
+  (después de la 1.ª reunión sin costo: propuesta a la medida con 2 opciones, presentada en una 2.ª reunión). Logo de
+  CDS Diagnóstico agregado a /waly (dibujado en azul oscuro igual que los otros, a partir de su cabecera).
+- Acierto: al sacar el Esencial, el Pro decía «Todo lo del Esencial» → se le pasaron esas 4 cosas al Pro. En /waly la
+  pregunta del software y el cierre («reunión de diagnóstico sin costo») chocaban con el diagnóstico de $10.000: corregidos.
+- Ojo: las ~30 guías todavía muestran el esquema viejo (Plan Pro $244.000 / Business Pro $313.000). No se tocaron.

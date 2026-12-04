@@ -33,19 +33,19 @@
     "offers": [
       {
         "@type": "Offer",
-        "name": "Esencial",
-        "price": "200000",
+        "name": "Diagnóstico",
+        "price": "10000",
         "priceCurrency": "CLP",
-        "priceSpecification": { "@type": "UnitPriceSpecification", "price": "200000", "priceCurrency": "CLP", "valueAddedTaxIncluded": true, "unitText": "MONTH" },
-        "description": "Contesta el WhatsApp de tu clínica a toda hora, responde las preguntas frecuentes con la información de tu clínica, pasa la conversación a tu secretaria cuando hace falta y trae un panel para ver y tomar cada chat. Sin conexión al software de agenda."
+        "priceSpecification": { "@type": "UnitPriceSpecification", "price": "10000", "priceCurrency": "CLP", "valueAddedTaxIncluded": true },
+        "description": "Después de una primera reunión sin costo, armamos una propuesta hecha para tu clínica con dos opciones (una más completa y otra más barata), las dos con un plan de inteligencia artificial, y te la presentamos en una segunda reunión la semana siguiente."
       },
       {
         "@type": "Offer",
         "name": "Pro",
-        "price": "310000",
+        "price": "320000",
         "priceCurrency": "CLP",
-        "priceSpecification": { "@type": "UnitPriceSpecification", "price": "310000", "priceCurrency": "CLP", "valueAddedTaxIncluded": true, "unitText": "MONTH" },
-        "description": "Todo lo del Esencial. Conectado a Dentalink, Dentalsoft o Reservo: agenda, cancela y cambia horas solo, y confirma las horas el día antes por WhatsApp."
+        "priceSpecification": { "@type": "UnitPriceSpecification", "price": "320000", "priceCurrency": "CLP", "valueAddedTaxIncluded": true, "unitText": "MONTH" },
+        "description": "Contesta el WhatsApp de tu clínica a toda hora, responde las preguntas frecuentes, pasa la conversación a tu secretaria cuando hace falta y trae un panel para ver y tomar cada chat. Conectado a Dentalink, Dentalsoft o Reservo: agenda, cancela y cambia horas solo, y confirma las horas el día antes por WhatsApp."
       },
       {
         "@type": "Offer",
@@ -1264,24 +1264,27 @@ function irAlFormulario(ev){
     <h2 class="planes-title">Planes</h2>
     <div class="precios-grid">
       <div class="precio-card">
-        <div class="precio-nombre">Esencial</div>
-        <div class="precio-monto">$200.000 <span>al mes</span></div>
-        <p class="precio-impl">+ <b>$200.000</b> de implementación, una sola vez</p>
-        <p class="precio-linea">Sin conexión al software de agenda</p>
+        <div class="precio-nombre">Diagnóstico</div>
+        <div class="precio-monto">$10.000 <span>una sola vez</span></div>
+        <p class="precio-impl">Después de la primera reunión, que es sin costo</p>
+        <p class="precio-linea">Una propuesta hecha para tu clínica</p>
+        <ul class="precio-lista">
+          <li>Con lo que nos contaste de tu clínica, armamos una propuesta solo para ti</li>
+          <li>Dos opciones, una más completa y otra más barata</li>
+          <li>Las dos traen un plan de inteligencia artificial y lo que tu clínica necesite aparte</li>
+          <li>Te la presentamos en una segunda reunión, la semana siguiente</li>
+        </ul>
+      </div>
+      <div class="precio-card">
+        <div class="precio-nombre">Pro</div>
+        <div class="precio-monto">$320.000 <span>al mes</span></div>
+        <p class="precio-impl">+ <b>$346.000</b> de implementación, una sola vez</p>
+        <p class="precio-linea">Conectado a Dentalink, Dentalsoft o Reservo</p>
         <ul class="precio-lista">
           <li>Contesta el WhatsApp de tu clínica a toda hora</li>
           <li>Responde las preguntas frecuentes con la información de tu clínica</li>
           <li>Pasa la conversación a tu secretaria cuando hace falta</li>
           <li>Panel para ver y tomar cada chat</li>
-        </ul>
-      </div>
-      <div class="precio-card">
-        <div class="precio-nombre">Pro</div>
-        <div class="precio-monto">$310.000 <span>al mes</span></div>
-        <p class="precio-impl">+ <b>$346.000</b> de implementación, una sola vez</p>
-        <p class="precio-linea">Todo lo del Esencial</p>
-        <ul class="precio-lista">
-          <li>Conectado a Dentalink, Dentalsoft o Reservo</li>
           <li>Agenda, cancela y cambia horas solo</li>
           <li>Confirma las horas el día antes por WhatsApp</li>
         </ul>
@@ -1298,7 +1301,7 @@ function irAlFormulario(ev){
         </ul>
       </div>
     </div>
-    <p class="precios-nota">Valores con IVA incluido. La implementación se paga una sola vez, al principio.</p>
+    <p class="precios-nota">Valores con IVA incluido. La implementación se paga una sola vez, al principio. El valor final de tu propuesta depende de lo que necesite tu clínica.</p>
     <!-- 19-10-2026: un solo llamado en toda la página («Ver el video», el mismo del formulario). Antes este botón
          decía «Reservar reunión» y bajaba igual al formulario de «Ver el video»: dos nombres para lo mismo. -->
     <button type="button" class="video-cta" onclick="irAlFormulario()"><i class="fas fa-play" aria-hidden="true"></i> Ver el video y reservar la reunión</button>
