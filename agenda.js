@@ -136,9 +136,38 @@ function cookie(nombre){
 /* La etiqueta del anuncio (20-10-2026, apartado «Formularios» de la app): el link del anuncio trae utm_source,
    utm_medium y utm_campaign. Se guarda en la pestaña al llegar, así se sabe aunque la persona pase a otra página.
    Con eso la app dice «Anuncio de Meta · reel_sabado_anpalex» en vez de «Entró directo». */
+/* El clic de Google Ads (09-12-2026): el anuncio de Google agrega solo ?gclid=… al link (en iPhone puede venir
+   gbraid o wbraid en vez de gclid). Ese código es el que deja decirle a Google «este clic terminó en formulario o
+   reunión». Se guarda en el navegador 90 días (lo que Google acepta para subir conversiones), así sirve aunque la
+   persona pase a otra página o vuelva otro día antes de llenar el formulario. Va a la app dentro de `meta`. */
+const CLAVE_GOOGLE='waly_google_clic';
+const DIAS_GOOGLE=90;
+function clicDeGoogle(){
+  let ahora=null;
+  try{
+    const q=new URLSearchParams(location.search);const o={};
+    ['gclid','gbraid','wbraid'].forEach(k=>{const v=(q.get(k)||'').replace(/[^A-Za-z0-9_-]/g,'').slice(0,300);if(v)o[k]=v;});
+    if(o.gclid||o.gbraid||o.wbraid){o.guardado=Date.now();ahora=o;}
+  }catch(e){}
+  try{
+    if(ahora){localStorage.setItem(CLAVE_GOOGLE,JSON.stringify(ahora));return ahora;}
+    const g=JSON.parse(localStorage.getItem(CLAVE_GOOGLE)||'null');
+    if(g&&typeof g.guardado==='number'&&Date.now()-g.guardado<=DIAS_GOOGLE*86400000)return g;
+    if(g)localStorage.removeItem(CLAVE_GOOGLE);
+  }catch(e){}
+  return ahora;
+}
+clicDeGoogle();
+/* Aviso a Google Tag Manager (GTM-5QHMW8PS) de un formulario o una reunión, sin datos de la persona. En modo prueba
+   no se avisa (igual que el pixel de Meta). En GTM se usan como activadores: waly_formulario y waly_reunion. */
+function avisoGoogle(evento){
+  try{if(window.WALY_PRUEBA===true)return;window.dataLayer=window.dataLayer||[];window.dataLayer.push({event:evento});}catch(e){}
+}
 function utmDeLaVisita(){
   let ahora=null;
-  try{const q=new URLSearchParams(location.search);const u={source:(q.get('utm_source')||'').slice(0,50),medium:(q.get('utm_medium')||'').slice(0,50),campaign:(q.get('utm_campaign')||'').slice(0,50)};if(u.source)ahora=u;}catch(e){}
+  try{const q=new URLSearchParams(location.search);const u={source:(q.get('utm_source')||'').slice(0,50),medium:(q.get('utm_medium')||'').slice(0,50),campaign:(q.get('utm_campaign')||'').slice(0,50)};if(u.source)ahora=u;
+    /* Llegó por un anuncio de Google sin etiqueta utm: igual se marca «google» (antes quedaba «entró directo»). */
+    else if(q.get('gclid')||q.get('gbraid')||q.get('wbraid'))ahora={source:'google',medium:'cpc',campaign:''};}catch(e){}
   try{
     if(ahora){sessionStorage.setItem('waly_utm',JSON.stringify(ahora));return ahora;}
     const g=JSON.parse(sessionStorage.getItem('waly_utm')||'null');
@@ -149,7 +178,9 @@ utmDeLaVisita();
 function datosMeta(eventoId,contenido){
   let fbc=cookie('_fbc');
   if(!fbc){try{const id=new URLSearchParams(location.search).get('fbclid');if(id)fbc='fb.1.'+Date.now()+'.'+id;}catch(e){}}
-  return {evento_id:eventoId,fbp:cookie('_fbp'),fbc:fbc,url:location.origin+location.pathname,contenido:contenido||'',utm:utmDeLaVisita()};
+  const g=clicDeGoogle()||{};
+  return {evento_id:eventoId,fbp:cookie('_fbp'),fbc:fbc,url:location.origin+location.pathname,contenido:contenido||'',utm:utmDeLaVisita(),
+    gclid:g.gclid||'',gbraid:g.gbraid||'',wbraid:g.wbraid||'',google_clic_fecha:g.guardado?new Date(g.guardado).toISOString():''};
 }
 /* Modo prueba (21-10-2026). Lukas: «que estas pruebas no cuenten para el estudio de Meta». Lo decide cada página
    ANTES del pixel (window.WALY_PRUEBA, en el <head> o justo antes del pixel): con ?prueba no carga el pixel, así que
@@ -352,6 +383,7 @@ function formulario(op){
     tomar(true,'Un momento…');
     avisarContacto(guardados,meta).then(()=>{
       tomar(false);
+      if(meta) avisoGoogle('waly_formulario');
       if(op.alConfirmar) op.alConfirmar(guardados,meta?meta.evento_id:'');
     });
   }
@@ -554,6 +586,7 @@ function calendario(op){
       $('agSuccessDetail').innerHTML=detail;
       btn.innerHTML=originalHtml;
       avisoPixel('Schedule',{content_name:plan},idReserva);
+      avisoGoogle('waly_reunion');
       $('agStep2').hidden=true;
       $('agStepFinal').hidden=false;
       if(op.alReservar) op.alReservar();

@@ -459,3 +459,20 @@ errores de la página; con `?prueba` el pixel no se carga (0 pedidos a Meta).
 - Pruebas: Playwright con Edge a 390, 360 y 1366, app reemplazada por un doble: 60/0 (rewrite, sin desborde, 0 videos
   al cargar, play y uno a la vez, formulario → calendario → reserva con prueba:true, sin pixel con ?prueba y con
   pixel sin él, / y /waly con el enlace nuevo). Único 404: /_vercel/insights (solo existe en Vercel).
+
+## 09-12-2026 — Etiqueta de Google (GTM-5QHMW8PS) y el clic de Google Ads (gclid)
+- Etiqueta en las 35 páginas que tienen el pixel de Meta (las mismas que cargan agenda.js; /waly incluida). Va justo
+  después de `<meta charset>` (no antes: el charset tiene que quedar en los primeros 1024 bytes) y el `<noscript>` justo
+  después de `<body>`. Con modo prueba (`?prueba` o `waly_prueba` guardado) GTM no carga, igual que el pixel.
+- agenda.js guarda `gclid`/`gbraid`/`wbraid` en localStorage (`waly_google_clic`) 90 días y los manda dentro de `meta`
+  (`meta.gclid`, `meta.gbraid`, `meta.wbraid`, `meta.google_clic_fecha`) al contacto y a la reserva. Si llega con gclid
+  y sin utm, el utm queda `google/cpc` (antes «entró directo»). Avisos a GTM sin datos de la persona: `waly_formulario`
+  y `waly_reunion` en el dataLayer (en GTM hay que crear los activadores con esos nombres).
+- ⚠️ La app (whatsapp-conejeros) todavía NO guarda el gclid: solo guarda `origen` (utm.source + campaign, 50 + 50
+  caracteres, sin «=», máximo 80) y un gclid real tiene ~90-100. Meterlo ahí lo cortaba y no servía para Google. Hace
+  falta una columna `gclid` en `seguimiento_web` (y en la reserva) leída de `meta.gclid`.
+- Lección: el repo local `main` estaba DIVERGIDO (3 commits viejos de la landing /auditoria del 04-11 sin subir + 142
+  de atraso). Se trabajó en un worktree limpio desde `origin/main` para no subir trabajo ajeno.
+- Prueba: Playwright con la app interceptada (nada llegó a la app ni a Meta): localStorage con el gclid tras llegar,
+  sigue en /privacidad, el cuerpo del contacto lleva `gclid`, dataLayer recibe `waly_formulario`, con `?prueba` 0
+  pedidos a gtm.js.
