@@ -62,8 +62,8 @@ section{padding:110px 0}
 /* ── NAV ── */
 .nav{position:fixed;top:14px;left:0;right:0;z-index:50}
 .nav-in{display:flex;align-items:center;gap:22px;background:rgba(255,255,255,.88);backdrop-filter:blur(14px);border:1px solid rgba(15,33,64,.08);border-radius:18px;padding:10px 12px 10px 20px;box-shadow:0 8px 30px rgba(15,33,64,.08)}
-.logo{display:flex;align-items:center;gap:6px;font-weight:800;font-size:18px;line-height:1;letter-spacing:-.02em;color:#0F172A} /* igual que el panel de Anpalex/Yaber: «Waly» 18 px + isotipo 20 px */
-.logo img{width:20px;height:20px;flex:none}
+.logo{display:flex;align-items:center;gap:6px;font-weight:800;font-size:18px;line-height:1;letter-spacing:-.02em;color:#0F172A} /* «Waly» 18 px + isotipo 14 px (09-12, Lukas lo pidió más chico) */
+.logo img{width:14px;height:14px;flex:none}
 .nav-links{display:flex;gap:4px;margin-left:12px}
 .nav-links a{padding:9px 13px;border-radius:10px;font-weight:600;font-size:15px;color:#33425E}
 .nav-links a:hover{background:var(--sky50);color:var(--blue7)}
@@ -402,7 +402,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;font-size:15px}
   .chip-agenda{right:-4px;top:-8px}
   .bento,.big3,.fast,.reasons{grid-template-columns:1fr}
   .tall,.rs.wide{grid-column:auto}
-  .card.row{grid-template-columns:1fr;gap:20px;padding:26px 26px 22px}
+  .card.row{grid-column:auto;grid-template-columns:1fr;gap:20px;padding:26px 26px 22px} /* 09-12: sin grid-column:auto heredaba «span 2» y partía el teléfono en 2 columnas (52 px + 294 px) */
   .pill{font-size:11px;text-align:left}
   .tgrid{grid-template-columns:minmax(0,360px)}
   .final-box{padding:50px 22px}
@@ -485,7 +485,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;font-size:15px}
 <header class="nav">
   <div class="wrap">
     <nav class="nav-in" aria-label="Principal">
-      <a href="#inicio" class="logo" aria-label="Waly, inicio">Waly<img src="/logo-waly.svg" alt="" width="20" height="20"></a>
+      <a href="#inicio" class="logo" aria-label="Waly, inicio">Waly<img src="/logo-waly.svg" alt="" width="14" height="14"></a>
       <div class="nav-links">
         <a href="#como-funciona">Cómo funciona</a>
         <a href="#producto">Producto</a>
@@ -848,7 +848,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;font-size:15px}
   <div class="wrap">
     <div class="fgrid">
       <div>
-        <a href="#inicio" class="logo">Waly<img src="/logo-waly.svg" alt="" width="20" height="20"></a>
+        <a href="#inicio" class="logo">Waly<img src="/logo-waly.svg" alt="" width="14" height="14"></a>
         <p class="about">La única agencia de IA dedicada a clínicas y centros médicos. Hecho en Chile.</p>
       </div>
       <div>
