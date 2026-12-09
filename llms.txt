@@ -40,34 +40,30 @@ Se conecta con los sistemas de gestión más usados en clínicas dentales, médi
 Chile, entre ellos **Dentalink**, **Dentalsoft** y **Reservo**. En el diagnóstico gratuito se revisa
 el caso puntual de cada clínica y se confirma la integración.
 
-## Planes y precios
+## Cómo se cotiza
 
-Valores en pesos chilenos, no incluyen IVA.
+Waly no publica planes ni precios de lista. Cada clínica es distinta y sus problemas se atacan de
+forma distinta. El primer paso es una reunión de 45 minutos por videollamada, sin costo y sin
+compromiso; después se arma una propuesta hecha para esa clínica.
 
-### Plan Pro — $346.000 de implementación + $244.000 al mes
-Chatbot de IA conversacional 24/7, IA multimodal (fotos y audios), agendamiento y cancelación
-automática, derivación automática, kill-switch, seguimiento a leads y métricas base.
-Canales: WhatsApp incluido + 1 canal social a elección.
-Instalado y funcionando en 5 a 7 días hábiles.
+Lo que puede incluir, según lo que necesite cada clínica:
 
-### Business Pro — $530.000 de implementación + $313.000 al mes
-Todo lo del Plan Pro, más recordatorios de 48, 24 y 3 horas, pestaña de Llamadas en el panel (a
-quién llamar hoy), separación de pacientes que llegan por Meta y por la página web, fidelización
-posventa (Google Maps, Instagram) y algoritmo de retargeting de leads.
-Canales: WhatsApp, Instagram y Messenger.
-Instalado y funcionando en 7 a 10 días hábiles.
+- **Asistente de IA en WhatsApp:** chatbot conversacional 24/7, IA multimodal (fotos y audios),
+  agendamiento y cancelación automática, derivación automática a una persona, kill-switch,
+  seguimiento a leads y métricas.
+- **Recordatorios y seguimiento:** recordatorios de 48, 24 y 3 horas, pestaña de Llamadas en el
+  panel (a quién llamar hoy), separación de pacientes que llegan por Meta y por la página web,
+  fidelización posventa (Google Maps, Instagram) y retargeting de leads. Canales: WhatsApp,
+  Instagram y Messenger.
+- **Secretaria con IA por teléfono:** contesta el teléfono y llama: atiende las llamadas que hoy se
+  pierden y agenda en el momento, llama a los pacientes que cancelaron para rellenar el hueco, llama
+  a los interesados que nunca agendaron, recuerda por llamada 3 horas antes a quien no confirmó y
+  reactiva por voz a pacientes inactivos de 3 a 6 meses. En cada llamada la asistente se presenta
+  como asistente virtual de la clínica y avisa que la conversación queda grabada, tal como exige la
+  ley de protección de datos.
 
-### Secretaria Business Pro — $690.000 de implementación + $650.000 al mes
-Todo lo del Business Pro, más una secretaria con IA que contesta el teléfono y llama: atiende las
-llamadas que hoy se pierden y agenda en el momento, llama a los pacientes que cancelaron para
-rellenar el hueco, llama a los interesados que nunca agendaron, recuerda por llamada 3 horas antes
-a quien no confirmó y reactiva por voz a pacientes inactivos de 3 a 6 meses.
-Incluye 400 minutos de llamada y 800 conversaciones de mensajería al mes.
-Instalado y funcionando en 13 a 15 días hábiles.
-En cada llamada la asistente se presenta como asistente virtual de la clínica y avisa que la
-conversación queda grabada, tal como exige la ley de protección de datos.
-
-Todos los planes incluyen 30 días de marcha blanca para dejar el sistema afinado en la clínica real.
+Queda funcionando en unos 10 días. Los primeros 30 días son de marcha blanca para dejar el sistema
+afinado en la clínica real.
 
 ## Preguntas frecuentes
 
@@ -75,9 +71,12 @@ Todos los planes incluyen 30 días de marcha blanca para dejar el sistema afinad
 Sí. Waly se conecta con los sistemas de gestión más usados en clínicas dentales, médicas y
 estéticas. En el diagnóstico gratuito revisamos tu caso puntual y confirmamos la integración.
 
+**¿Cuánto cuesta?**
+Depende de cada clínica: no hay precio de lista. Se ve en una primera reunión de 45 minutos, sin
+costo y sin compromiso, y después se arma una propuesta hecha para esa clínica.
+
 **¿Cuánto demora la implementación?**
-El Plan Pro queda instalado y funcionando en 5 a 7 días hábiles, el Business Pro en 7 a 10 y la
-Secretaria Business Pro en 13 a 15. Todos incluyen 30 días de marcha blanca.
+Queda funcionando en unos 10 días. Los primeros 30 días son de marcha blanca.
 
 **¿Necesito conocimientos técnicos?**
 No. Nosotros implementamos, conectamos y configuramos todo. Tú solo usas una app simple para
@@ -109,8 +108,8 @@ frecuentes.
 - **No doy abasto con el WhatsApp de la clínica**: cuánto cuesta de verdad no contestar a tiempo,
   las 5 señales de que la recepción ya no da abasto y las 4 salidas posibles comparadas:
   https://walybot.cl/no-doy-abasto-whatsapp-clinica
-- **Cuánto cuesta un chatbot con IA para una clínica en Chile**: los tres rangos de precio del mercado
-  y los valores de Waly, publicados:
+- **Cuánto cuesta un chatbot con IA para una clínica en Chile**: las tres opciones del mercado,
+  qué hace variar el precio y cómo cotiza Waly:
   https://walybot.cl/precio-chatbot-ia-clinica-chile
 - **Secretaria virtual con IA para clínicas**: qué hace, qué no hace y cuánto cuesta:
   https://walybot.cl/secretaria-virtual-ia-clinicas-chile
@@ -175,12 +174,13 @@ frecuentes.
 
 ### Comparaciones con otros proveedores
 
-Escritas con los precios publicados de cada uno, la fecha en que se consultaron y una seccion
+Escritas con los precios que publica cada competidor, la fecha en que se consultaron y una seccion
 diciendo en que casos conviene el otro y no Waly.IA.
 
 - **Waly.IA o Dentipilot**: los dos se conectan a Dentalink por su API; cambian el canal de WhatsApp
-  (numero de siempre contra API oficial), el tipo de clinica y el precio ($244.000 contra $299.990
-  al mes, los dos sin IVA): https://walybot.cl/waly-vs-dentipilot
+  (numero de siempre contra API oficial), el tipo de clinica y la forma de cobrar (Dentipilot publica
+  planes desde $299.990 al mes sin IVA; Waly arma una propuesta para cada clinica):
+  https://walybot.cl/waly-vs-dentipilot
 - **Waly.IA o Clinera**: Clinera reemplaza el software de gestion de la clinica y cobra en dolares
   por creditos; Waly.IA se conecta al software que ya tienes y cobra un fijo en pesos:
   https://walybot.cl/waly-vs-clinera
