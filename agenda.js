@@ -228,7 +228,7 @@ function avisarContacto(d,meta){
   marcarAvisado(tel,true); // antes del fetch: un segundo toque mientras espera no manda otro
   let envio;
   try{
-    envio=fetch(URL_CONTACTO,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(conPrueba({nombre:d.nombre,email:d.email,whatsapp:d.tel,meta:meta||null}))})
+    envio=postConCaptcha(URL_CONTACTO,conPrueba({nombre:d.nombre,email:d.email,whatsapp:d.tel,meta:meta||null}),1500)
       .then(r=>{
         if(!r.ok){ marcarAvisado(tel,false); return false; }
         return r.json().then(j=>{ if(j&&j.prueba===true) pruebaDesdeApp(); return true; },()=>true);
@@ -237,6 +237,48 @@ function avisarContacto(d,meta){
   }catch(e){ marcarAvisado(tel,false); envio=Promise.resolve(false); }
   const tope=new Promise(res=>setTimeout(()=>res(false),ESPERA_CONTACTO_MS));
   return Promise.race([envio,tope]);
+}
+
+/* ─── CAPTCHA SIN CUENTA (medidas de seguridad de Eduardo, 09-12-2026) ───
+   Al cargar la página se pide un desafío a la app Conejeros y se resuelve por detrás (probar números hasta que el
+   SHA-256 calce, ~1 s, sin que la persona vea ni apriete nada). La solución viaja en `captcha` con el contacto y con
+   la reserva. Un robot que no corre JavaScript no la puede mandar. Cada solución sirve una vez: al usarla se prepara
+   otra. Si no alcanzó a estar lista se manda sin ella (la app decide: en la fase 1 solo lo anota). Si la app la
+   rechaza (por ejemplo, la app se reinició y la llave cambió) se resuelve otra al tiro y se reintenta UNA vez.
+   El lado de la app: whatsapp-conejeros/src/lib/prueba-trabajo.ts (mismo protocolo que ALTCHA). */
+const URL_DESAFIO = APP_BASE + '/api/agenda-web/desafio';
+const CAPTCHA_VIGENTE_MS = 90*60*1000; // la app da 2 h; se renueva antes
+let captcha=null; // {promesa, desde}
+function hexDe(buf){ return Array.from(new Uint8Array(buf)).map(b=>b.toString(16).padStart(2,'0')).join(''); }
+async function resolverDesafio(){
+  if(!(window.crypto&&crypto.subtle&&window.TextEncoder&&window.btoa)) return null;
+  const d=await pedirJSON(URL_DESAFIO,{method:'GET'},8000).then(v=>v.j).catch(()=>null);
+  if(!d||typeof d.challenge!=='string'||typeof d.salt!=='string'||!(d.maxnumber>=0)) return null;
+  const enc=new TextEncoder();
+  for(let n=0;n<=d.maxnumber;n++){
+    if(hexDe(await crypto.subtle.digest('SHA-256',enc.encode(d.salt+n)))===d.challenge)
+      return btoa(JSON.stringify({algorithm:d.algorithm,challenge:d.challenge,number:n,salt:d.salt,signature:d.signature}));
+  }
+  return null;
+}
+function prepararCaptcha(){ captcha={promesa:resolverDesafio().catch(()=>null),desde:Date.now()}; }
+/** Una solución (o null si no estuvo en `ms`), y deja la siguiente preparándose. */
+function tomarCaptcha(ms){
+  if(!captcha||Date.now()-captcha.desde>CAPTCHA_VIGENTE_MS) prepararCaptcha();
+  const mia=captcha.promesa;
+  prepararCaptcha();
+  return Promise.race([mia,new Promise(res=>setTimeout(()=>res(null),ms))]);
+}
+/** POST con la solución del captcha; si la app la rechaza, una solución nueva y un solo reintento. */
+async function postConCaptcha(url,cuerpo,ms){
+  const mandar=async espera=>{
+    cuerpo.captcha=await tomarCaptcha(espera);
+    return fetch(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(cuerpo)});
+  };
+  const r=await mandar(ms);
+  if(r.status!==403) return r;
+  const j=await r.clone().json().catch(()=>({}));
+  return j&&j.captcha===true ? mandar(15000) : r;
 }
 
 /* ─── REVISAR QUE EL NÚMERO TENGA WHATSAPP (19-10-2026, 4) ───
@@ -551,7 +593,7 @@ function calendario(op){
     const idReserva=idEventoMeta('reserva');
     const payload=conPrueba({meta:datosMeta(idReserva,plan),type:'agenda_booking',nombre:d.nombre,cargo:'',email:d.email,empresa:'',whatsapp:d.tel,fecha:selDate,fecha_label:dateLabel,hora:selSlot,hora_fin:slotObj?slotObj.end:'',hora_label:slotObj?slotObj.label:selSlot,plan:plan,timezone:Intl.DateTimeFormat().resolvedOptions().timeZone});
     try{
-      const res=await fetch(URL_AGENDA,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+      const res=await postConCaptcha(URL_AGENDA,payload,4000);
       const data=await res.json().catch(()=>({}));
       // La agenda puede rechazar la reserva (hora recién ocupada, datos malos).
       // Sin esto se mostraba "confirmado" aunque no se hubiera agendado nada.
@@ -615,6 +657,9 @@ function calendario(op){
     actualizarDatos: pintarQuien
   };
 }
+
+// El captcha se empieza a resolver al ratito de cargar, para no competir con el video y el pixel.
+setTimeout(()=>{ if(!captcha) prepararCaptcha(); },1200);
 
 window.WalyAgenda={formulario,calendario,leerDatos,guardarDatos,telefonoBonito};
 })();
