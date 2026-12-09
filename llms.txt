@@ -44,7 +44,8 @@ el caso puntual de cada clínica y se confirma la integración.
 
 Waly no publica planes ni precios de lista. Cada clínica es distinta y sus problemas se atacan de
 forma distinta. El primer paso es una reunión de 45 minutos por videollamada, sin costo y sin
-compromiso; después se arma una propuesta hecha para esa clínica.
+compromiso; después se arma una propuesta hecha para esa clínica. El cobro es un precio fijo al mes,
+con la IA incluida: no hay cobros por uso.
 
 Lo que puede incluir, según lo que necesite cada clínica:
 
