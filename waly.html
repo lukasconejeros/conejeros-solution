@@ -314,6 +314,12 @@ section{padding:110px 0}
 .plan.pop li svg{color:var(--yellow)}
 .plan .btn{margin-top:auto}
 .plan .spacer{flex:1;min-height:24px}
+.pasos .plan .base{margin:14px 0 8px;padding-top:0;border-top:0;font-size:20px;line-height:1.25}
+.pasos .plan p{color:var(--muted);font-size:15px}
+.pasos .plan.pop p{color:rgba(255,255,255,.75)}
+.pasos-cta{margin-top:34px}
+.pasos .plan.pop{order:0}
+#planes{position:relative;top:-90px;display:block}
 .plans-note{text-align:center;color:var(--muted);font-size:14px;margin-top:20px}
 
 /* ── FAQ ── */
@@ -484,7 +490,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;font-size:15px}
         <a href="#como-funciona">Cómo funciona</a>
         <a href="#producto">Producto</a>
         <a href="#resultados">Resultados</a>
-        <a href="#planes">Planes</a>
+        <a href="#primera-reunion">Primera reunión</a>
         <a href="#preguntas">Preguntas</a>
       </div>
       <div class="nav-cta">
@@ -497,7 +503,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;font-size:15px}
       <a href="#como-funciona">Cómo funciona</a>
       <a href="#producto">Producto</a>
       <a href="#resultados">Resultados</a>
-      <a href="#planes">Planes</a>
+      <a href="#primera-reunion">Primera reunión</a>
       <a href="#preguntas">Preguntas</a>
       <a class="btn btn-blue" href="/#reservar">Agenda una reunión</a>
     </div>
@@ -515,8 +521,8 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;font-size:15px}
       <div class="hero-grid">
         <div class="hero-copy">
           <span class="pill"><i></i>Dedicados solo a clínicas y centros médicos</span>
-          <h1 id="h1">La única agencia de IA que necesita tu clínica o centro médico <span class="y">en Chile.</span></h1>
-          <p class="sub">Eliminamos los cuellos de botella: WhatsApp, agenda, confirmaciones, anuncios y contenido. Waly le contesta al paciente al tiro, le deja la hora puesta y se la confirma el día antes. De día y de noche.</p>
+          <h1 id="h1">La mejor IA para clínicas <span class="y">de Chile.</span></h1>
+          <p class="sub">Contesta tu WhatsApp, agenda y confirma horas. De día y de noche.</p>
           <div class="hero-ctas">
             <a class="btn btn-white" href="/#reservar">Agenda una reunión <svg><use href="#i-arrow"/></svg></a>
             <a class="btn btn-ghost" href="#como-funciona">Ver cómo funciona</a>
@@ -768,60 +774,36 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;font-size:15px}
   </div>
 </section>
 
-<!-- PLANES -->
-<section id="planes" aria-labelledby="t-planes">
+<!-- PRIMERA REUNIÓN (09-12-2026, pedido de Lukas: fuera los planes con precio; cada clínica es distinta) -->
+<section id="primera-reunion" aria-labelledby="t-reunion">
+  <span id="planes" aria-hidden="true"></span>
   <div class="wrap">
     <div class="center rv">
-      <span class="eyebrow">Planes</span>
-      <h2 class="h2" id="t-planes">Elige cuánto quieres <em>que haga Waly.</em></h2>
+      <span class="eyebrow">Primera reunión</span>
+      <h2 class="h2" id="t-reunion">Cada clínica es distinta. <em>Sus problemas también.</em></h2>
+      <p class="lead" style="margin-top:14px">Por eso no tenemos un plan igual para todos: cada problema se ataca de una forma distinta.</p>
     </div>
-    <div class="plans">
+    <div class="plans pasos">
       <div class="plan rv">
-        <div class="pn">Diagnóstico</div>
-        <div class="price">$10.000 <small>una sola vez</small></div>
-        <div class="impl">Después de la primera reunión, que es sin costo</div>
-        <div class="base">Una propuesta hecha para tu clínica</div>
-        <ul>
-          <li><svg><use href="#i-check"/></svg>Con lo que nos contaste de tu clínica, armamos una propuesta solo para ti</li>
-          <li><svg><use href="#i-check"/></svg>Dos opciones, una más completa y otra más barata</li>
-          <li><svg><use href="#i-check"/></svg>Las dos traen un plan de inteligencia artificial y lo que tu clínica necesite aparte</li>
-          <li><svg><use href="#i-check"/></svg>Te la presentamos en una segunda reunión, la semana siguiente</li>
-        </ul>
-        <div class="spacer"></div>
-        <a class="btn btn-soft" href="/#reservar">Agenda una reunión</a>
+        <div class="pn">Paso 1</div>
+        <div class="base">Nos cuentas tu clínica</div>
+        <p>45 minutos, sin costo y sin compromiso.</p>
       </div>
       <div class="plan pop rv d1">
-        <span class="badge">Recomendado</span>
-        <div class="pn">Pro</div>
-        <div class="price">$320.000 <small>al mes</small></div>
-        <div class="impl">+ $346.000 de implementación, una sola vez</div>
-        <div class="base">Conectado a Dentalink, Dentalsoft o Reservo</div>
-        <ul>
-          <li><svg><use href="#i-check"/></svg>Contesta el WhatsApp de tu clínica a toda hora</li>
-          <li><svg><use href="#i-check"/></svg>Responde las preguntas frecuentes con la información de tu clínica</li>
-          <li><svg><use href="#i-check"/></svg>Pasa la conversación a tu secretaria cuando hace falta</li>
-          <li><svg><use href="#i-check"/></svg>Panel para ver y tomar cada chat</li>
-          <li><svg><use href="#i-check"/></svg>Agenda, cancela y cambia horas solo</li>
-          <li><svg><use href="#i-check"/></svg>Confirma las horas el día antes por WhatsApp</li>
-        </ul>
-        <div class="spacer"></div>
-        <a class="btn btn-yellow" href="/#reservar">Agenda una reunión</a>
+        <div class="pn">Paso 2</div>
+        <div class="base">Encontramos dónde se te van los pacientes</div>
+        <p>WhatsApp sin contestar, horas perdidas, inasistencias o anuncios que no rinden.</p>
       </div>
       <div class="plan rv d2">
-        <div class="pn">Premium</div>
-        <div class="price">$420.000 <small>al mes</small></div>
-        <div class="impl">+ $530.000 de implementación, una sola vez</div>
-        <div class="base">Todo lo del Pro</div>
-        <ul>
-          <li><svg><use href="#i-check"/></svg>Campañas para que vuelvan pacientes antiguos</li>
-          <li><svg><use href="#i-check"/></svg>Medición mensual: clínica cerrada, inasistencias y anuncios</li>
-          <li><svg><use href="#i-check"/></svg>Una reunión al mes para mejorar el sistema</li>
-        </ul>
-        <div class="spacer"></div>
-        <a class="btn btn-soft" href="/#reservar">Agenda una reunión</a>
+        <div class="pn">Paso 3</div>
+        <div class="base">Te mostramos qué cambia la IA</div>
+        <p>Una propuesta hecha para tu clínica, no un plan genérico.</p>
       </div>
     </div>
-    <p class="plans-note">Valores con IVA incluido. La implementación se paga una sola vez, al principio. El valor final de tu propuesta depende de lo que necesite tu clínica.</p>
+    <div class="center pasos-cta rv">
+      <p class="lead" style="margin:0 auto 18px;color:var(--ink,#0f2140);font-weight:700">Agenda una reunión y descubre cómo la IA puede cambiar tu clínica.</p>
+      <a class="btn btn-yellow" href="/#reservar">Agenda una reunión <svg><use href="#i-arrow"/></svg></a>
+    </div>
   </div>
 </section>
 
@@ -871,7 +853,7 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;font-size:15px}
       </div>
       <div>
         <h4>Producto</h4>
-        <ul><li><a href="#como-funciona">Cómo funciona</a></li><li><a href="#producto">Waly Agente, Ads y Misiones</a></li><li><a href="#planes">Planes</a></li><li><a href="#preguntas">Preguntas</a></li><li><a href="/videos-para-clinicas">Videos para tu clínica</a></li></ul>
+        <ul><li><a href="#como-funciona">Cómo funciona</a></li><li><a href="#producto">Waly Agente, Ads y Misiones</a></li><li><a href="#primera-reunion">Primera reunión</a></li><li><a href="#preguntas">Preguntas</a></li><li><a href="/videos-para-clinicas">Videos para tu clínica</a></li></ul>
       </div>
       <div>
         <h4>Guías</h4>

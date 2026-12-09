@@ -36,32 +36,6 @@ if(t)return;
     "description": "Agencia de inteligencia artificial para clínicas y centros médicos de Chile. Responde pacientes 24/7, agenda automáticamente e integra con Dentalink y Dentalsoft.",
     "url": "https://walybot.cl/",
     "inLanguage": "es-CL",
-    "offers": [
-      {
-        "@type": "Offer",
-        "name": "Diagnóstico",
-        "price": "10000",
-        "priceCurrency": "CLP",
-        "priceSpecification": { "@type": "UnitPriceSpecification", "price": "10000", "priceCurrency": "CLP", "valueAddedTaxIncluded": true },
-        "description": "Después de una primera reunión sin costo, armamos una propuesta hecha para tu clínica con dos opciones (una más completa y otra más barata), las dos con un plan de inteligencia artificial, y te la presentamos en una segunda reunión la semana siguiente."
-      },
-      {
-        "@type": "Offer",
-        "name": "Pro",
-        "price": "320000",
-        "priceCurrency": "CLP",
-        "priceSpecification": { "@type": "UnitPriceSpecification", "price": "320000", "priceCurrency": "CLP", "valueAddedTaxIncluded": true, "unitText": "MONTH" },
-        "description": "Contesta el WhatsApp de tu clínica a toda hora, responde las preguntas frecuentes, pasa la conversación a tu secretaria cuando hace falta y trae un panel para ver y tomar cada chat. Conectado a Dentalink, Dentalsoft o Reservo: agenda, cancela y cambia horas solo, y confirma las horas el día antes por WhatsApp."
-      },
-      {
-        "@type": "Offer",
-        "name": "Premium",
-        "price": "420000",
-        "priceCurrency": "CLP",
-        "priceSpecification": { "@type": "UnitPriceSpecification", "price": "420000", "priceCurrency": "CLP", "valueAddedTaxIncluded": true, "unitText": "MONTH" },
-        "description": "Todo lo del Pro. Campañas para que vuelvan pacientes antiguos, medición mensual (clínica cerrada, inasistencias y anuncios) y una reunión al mes para mejorar el sistema."
-      }
-    ],
     "provider": {
       "@type": "Organization",
       "name": "Waly.IA",
@@ -1075,8 +1049,8 @@ try{if(typeof fbq==="function"){fbq("trackCustom","VisitaDesdeIA",{fuente:f,pagi
     <!-- LECTURA FÁCIL (19-10-2026): el título entero en un solo color (el degradado celeste se leía 2,4 a 1) y,
          justo debajo, las 3 cosas que hace Waly (antes recién aparecían en los planes, muy abajo). -->
     <span class="hero-eyebrow">Dedicados solo a clínicas y centros médicos</span>
-    <h1 class="hero-title">La única agencia de IA<br class="solo-pc"> que necesita tu clínica o centro médico en Chile</h1>
-    <p class="hero-subtitle">Eliminamos los cuellos de botella: WhatsApp, agenda, confirmaciones, anuncios y contenido. Partimos por tu WhatsApp:</p>
+    <h1 class="hero-title">La mejor IA para clínicas de Chile</h1>
+    <p class="hero-subtitle">Partimos por tu WhatsApp:</p>
     <ul class="hero-hace" aria-label="Qué hace Waly">
       <li>Contesta a tus pacientes al tiro</li>
       <li>Deja la hora puesta en tu agenda</li>
@@ -1293,54 +1267,30 @@ function irAlFormulario(ev){
 
 
 
-<!-- ══ PLANES — precio, una línea y lo que el producto hace HOY (verificado 29-09-2026). 02-11-2026: se suma el precio de
-     implementación bajo la mensualidad (un lead avisó que no estaba); montos iguales a la propuesta PDF del 28-10. ══ -->
+<!-- ══ PRIMERA REUNIÓN (09-12-2026, pedido de Lukas): fuera los planes con precio. Cada clínica es distinta y sus
+     problemas se atacan de forma distinta; se invita a la primera reunión. Se deja id="planes" para no romper enlaces viejos. ══ -->
 <section class="planes-section" id="planes">
   <div class="planes-wrap">
-    <h2 class="planes-title">Planes</h2>
+    <h2 class="planes-title">Cada clínica es distinta. Sus problemas también.</h2>
+    <p class="precios-nota" style="margin:-8px 0 0;font-size:1rem">Por eso no tenemos un plan igual para todos: cada problema se ataca de una forma distinta.</p>
     <div class="precios-grid">
       <div class="precio-card">
-        <div class="precio-nombre">Diagnóstico</div>
-        <div class="precio-monto">$10.000 <span>una sola vez</span></div>
-        <p class="precio-impl">Después de la primera reunión, que es sin costo</p>
-        <p class="precio-linea">Una propuesta hecha para tu clínica</p>
-        <ul class="precio-lista">
-          <li>Con lo que nos contaste de tu clínica, armamos una propuesta solo para ti</li>
-          <li>Dos opciones, una más completa y otra más barata</li>
-          <li>Las dos traen un plan de inteligencia artificial y lo que tu clínica necesite aparte</li>
-          <li>Te la presentamos en una segunda reunión, la semana siguiente</li>
-        </ul>
+        <div class="precio-nombre">Paso 1</div>
+        <p class="precio-linea" style="border:0;padding:0;font-size:1.1rem;color:#0f172a">Nos cuentas tu clínica</p>
+        <p class="precio-impl" style="margin:0">45 minutos, sin costo y sin compromiso.</p>
       </div>
       <div class="precio-card">
-        <div class="precio-nombre">Pro</div>
-        <div class="precio-monto">$320.000 <span>al mes</span></div>
-        <p class="precio-impl">+ <b>$346.000</b> de implementación, una sola vez</p>
-        <p class="precio-linea">Conectado a Dentalink, Dentalsoft o Reservo</p>
-        <ul class="precio-lista">
-          <li>Contesta el WhatsApp de tu clínica a toda hora</li>
-          <li>Responde las preguntas frecuentes con la información de tu clínica</li>
-          <li>Pasa la conversación a tu secretaria cuando hace falta</li>
-          <li>Panel para ver y tomar cada chat</li>
-          <li>Agenda, cancela y cambia horas solo</li>
-          <li>Confirma las horas el día antes por WhatsApp</li>
-        </ul>
+        <div class="precio-nombre">Paso 2</div>
+        <p class="precio-linea" style="border:0;padding:0;font-size:1.1rem;color:#0f172a">Encontramos dónde se te van los pacientes</p>
+        <p class="precio-impl" style="margin:0">WhatsApp sin contestar, horas perdidas, inasistencias o anuncios que no rinden.</p>
       </div>
       <div class="precio-card">
-        <div class="precio-nombre">Premium</div>
-        <div class="precio-monto">$420.000 <span>al mes</span></div>
-        <p class="precio-impl">+ <b>$530.000</b> de implementación, una sola vez</p>
-        <p class="precio-linea">Todo lo del Pro</p>
-        <ul class="precio-lista">
-          <li>Campañas para que vuelvan pacientes antiguos</li>
-          <li>Medición mensual: clínica cerrada, inasistencias y anuncios</li>
-          <li>Una reunión al mes para mejorar el sistema</li>
-        </ul>
+        <div class="precio-nombre">Paso 3</div>
+        <p class="precio-linea" style="border:0;padding:0;font-size:1.1rem;color:#0f172a">Te mostramos qué cambia la IA</p>
+        <p class="precio-impl" style="margin:0">Una propuesta hecha para tu clínica, no un plan genérico.</p>
       </div>
     </div>
-    <p class="precios-nota">Valores con IVA incluido. La implementación se paga una sola vez, al principio. El valor final de tu propuesta depende de lo que necesite tu clínica.</p>
-    <!-- 19-10-2026: un solo llamado en toda la página («Ver el video», el mismo del formulario). Antes este botón
-         decía «Reservar reunión» y bajaba igual al formulario de «Ver el video»: dos nombres para lo mismo. -->
-    <button type="button" class="video-cta" onclick="irAlFormulario()"><i class="fas fa-play" aria-hidden="true"></i> Ver el video y reservar la reunión</button>
+    <button type="button" class="video-cta" onclick="irAlFormulario()"><i class="fas fa-play" aria-hidden="true"></i> Agenda una reunión y descubre cómo la IA puede cambiar tu clínica</button>
   </div>
 </section>
 
