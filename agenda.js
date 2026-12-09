@@ -255,9 +255,14 @@ async function resolverDesafio(){
   const d=await pedirJSON(URL_DESAFIO,{method:'GET'},8000).then(v=>v.j).catch(()=>null);
   if(!d||typeof d.challenge!=='string'||typeof d.salt!=='string'||!(d.maxnumber>=0)) return null;
   const enc=new TextEncoder();
-  for(let n=0;n<=d.maxnumber;n++){
-    if(hexDe(await crypto.subtle.digest('SHA-256',enc.encode(d.salt+n)))===d.challenge)
-      return btoa(JSON.stringify({algorithm:d.algorithm,challenge:d.challenge,number:n,salt:d.salt,signature:d.signature}));
+  const primeros=parseInt(d.challenge.slice(0,8),16);
+  const TANDA=400; // de a 400 a la vez: uno por uno, el ir y venir de cada promesa lo hacía 3 veces más lento
+  for(let desde=0;desde<=d.maxnumber;desde+=TANDA){
+    const nums=[];
+    for(let n=desde;n<Math.min(desde+TANDA,d.maxnumber+1);n++) nums.push(n);
+    const hashes=await Promise.all(nums.map(n=>crypto.subtle.digest('SHA-256',enc.encode(d.salt+n))));
+    const i=hashes.findIndex(h=>new DataView(h).getUint32(0)===primeros&&hexDe(h)===d.challenge); // 4 bytes primero: mucho más rápido
+    if(i>=0) return btoa(JSON.stringify({algorithm:d.algorithm,challenge:d.challenge,number:nums[i],salt:d.salt,signature:d.signature}));
   }
   return null;
 }
