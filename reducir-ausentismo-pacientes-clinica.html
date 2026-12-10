@@ -9,8 +9,8 @@ if(t)return;
 (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5QHMW8PS');})();</script>
 <!-- End Google Tag Manager -->
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Reducir el Ausentismo de Pacientes en tu Clínica · Guía | Waly.IA</title>
-<meta name="description" content="Por qué los pacientes no llegan y qué automatizaciones lo bajan de verdad: recordatorios escalonados, confirmación que actualiza la agenda y rescate del cupo que se libera.">
+<title>Cómo reducir el ausentismo de pacientes en tu clínica | Waly</title>
+<meta name="description" content="Cómo bajar el ausentismo (inasistencia o no-show) de pacientes: calcula tu tasa, cuánto te cuesta, mensajes de recordatorio para copiar y las 4 automatizaciones que sí funcionan.">
 <link rel="canonical" href="https://walybot.cl/reducir-ausentismo-pacientes-clinica">
 <link rel="alternate" type="text/markdown" href="/llms.txt" title="Resumen para agentes de IA">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
@@ -19,7 +19,7 @@ if(t)return;
 <meta property="og:type" content="article">
 <meta property="og:url" content="https://walybot.cl/reducir-ausentismo-pacientes-clinica">
 <meta property="og:title" content="Cómo reducir el ausentismo de pacientes en una clínica">
-<meta property="og:description" content="Por qué los pacientes no llegan y qué automatizaciones lo bajan de verdad: recordatorios escalonados, confirmación que actualiza la agenda y rescate del cupo que se libera.">
+<meta property="og:description" content="Cómo bajar el ausentismo (inasistencia o no-show) de pacientes: calcula tu tasa, cuánto te cuesta, mensajes de recordatorio para copiar y las 4 automatizaciones que sí funcionan.">
 <meta property="og:image" content="https://walybot.cl/og-image.svg">
 <meta property="og:locale" content="es_CL">
 <meta name="twitter:card" content="summary_large_image">
@@ -94,10 +94,34 @@ footer.pie h4{font-family:var(--pixel);font-size:.68rem;letter-spacing:.06em;col
  "mainEntity": [
   {
    "@type": "Question",
+   "name": "¿Cómo se calcula la tasa de ausentismo de pacientes?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Pacientes que no llegaron y no avisaron, dividido por las citas agendadas del mismo período, por 100. Si agendaste 400 citas en el mes y 48 no llegaron sin avisar, tu tasa es 12 %. Los que cancelaron con aviso se cuentan aparte."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Qué tasa de ausentismo es normal en una clínica?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "No hay un número oficial confiable para clínicas privadas en Chile, y cambia mucho según la especialidad y el tipo de paciente. Más útil que compararte con un promedio es medir tu propia tasa mes a mes y ver si baja."
+   }
+  },
+  {
+   "@type": "Question",
    "name": "¿Cuánto baja el ausentismo con esto?",
    "acceptedAnswer": {
     "@type": "Answer",
     "text": "Depende de tu punto de partida, de tu rubro y de la comuna: no damos un porcentaje de promesa. Lo que sí hacemos es medir tu tasa antes y después dentro del panel, con tus propios datos, para que la respuesta sea tuya y no un número de folleto."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Conviene cobrar una multa por no asistir?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "En general no. Enoja al paciente que falló una vez y no frena al que se olvidó. Funciona mejor hacer fácil avisar y cambiar la hora, y marcar en la ficha al que falta seguido."
    }
   },
   {
@@ -110,10 +134,10 @@ footer.pie h4{font-family:var(--pixel);font-size:.68rem;letter-spacing:.06em;col
   },
   {
    "@type": "Question",
-   "name": "¿Puedo elegir a cuántas horas se manda?",
+   "name": "¿Puedo elegir cuándo se manda el recordatorio?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Sí. 48, 24 y 3 horas es lo que mejor nos ha funcionado, pero se ajusta a cómo trabaja tu clínica."
+    "text": "Sí. El día antes y el mismo día es lo más común, pero se ajusta a cómo trabaja tu clínica."
    }
   },
   {
@@ -145,7 +169,7 @@ footer.pie h4{font-family:var(--pixel);font-size:.68rem;letter-spacing:.06em;col
    "name": "¿Se integra con el software que ya uso en mi clínica?",
    "acceptedAnswer": {
     "@type": "Answer",
-    "text": "Sí. Waly se conecta con los sistemas de gestión más usados en clínicas dentales, médicas y estéticas de Chile, entre ellos Dentalink, Dentalsoft y Reservo. En el diagnóstico gratuito revisamos tu caso puntual y confirmamos la integración antes de que contrates nada."
+    "text": "Sí. Waly se conecta con los sistemas de gestión más usados en clínicas dentales, médicas y estéticas de Chile, entre ellos Dentalink, Dentalsoft y Reservo. En la primera reunión revisamos tu caso puntual y confirmamos la integración antes de que contrates nada."
    }
   },
   {
@@ -180,8 +204,9 @@ footer.pie h4{font-family:var(--pixel);font-size:.68rem;letter-spacing:.06em;col
  "@context": "https://schema.org",
  "@type": "Article",
  "headline": "Cómo reducir el ausentismo de pacientes en una clínica",
- "description": "Por qué los pacientes no llegan y qué automatizaciones lo bajan de verdad: recordatorios escalonados, confirmación que actualiza la agenda y rescate del cupo que se libera.",
+ "description": "Cómo bajar el ausentismo (inasistencia o no-show) de pacientes: calcula tu tasa, cuánto te cuesta, mensajes de recordatorio para copiar y las 4 automatizaciones que sí funcionan.",
  "inLanguage": "es-CL",
+ "dateModified": "2026-12-09",
  "mainEntityOfPage": {
   "@type": "WebPage",
   "@id": "https://walybot.cl/reducir-ausentismo-pacientes-clinica"
@@ -235,41 +260,80 @@ footer.pie h4{font-family:var(--pixel);font-size:.68rem;letter-spacing:.06em;col
   <nav class="miga" aria-label="Ruta"><a href="/">Waly.IA</a> › Cómo reducir el ausentismo de pacientes en una clínica</nav>
   <h1>Cómo reducir el ausentismo de pacientes en una clínica</h1>
 <p class="lede">El paciente que no llega casi nunca es un paciente que no quería ir: es uno que se le olvidó, que no pudo avisar o al que le quedó incómodo cambiar la hora. Bajar el ausentismo es hacer que avisar y cambiar la hora sea más fácil que no aparecer.</p>
-<h2>Primero: medir el ausentismo real de tu clínica</h2>
-<p>Antes de comprar nada hay que saber el número. La mayoría de las clínicas lo estima «como un 20%» y nunca lo ha medido por profesional, por día de la semana ni por tipo de prestación.</p>
-<p>Sirve mirar tres cortes: <strong>qué día de la semana falta más gente</strong>, <strong>a qué hora</strong> y <strong>si falla más el paciente nuevo o el de siempre</strong>. Casi siempre aparece un patrón claro, y ese patrón dice dónde poner el esfuerzo.</p>
-<p>Waly entrega la tasa de ausentismo dentro del panel, para que deje de ser una impresión.</p>
+<div class="caja">
+<h3>En resumen: 5 pasos para reducir el ausentismo de pacientes</h3>
+<ol>
+<li><strong>Mide tu tasa real</strong> separando a quien avisó de quien simplemente no llegó.</li>
+<li><strong>Calcula cuánto te cuesta</strong> en plata cada mes; con ese número decides cuánto esfuerzo vale.</li>
+<li><strong>Manda dos recordatorios</strong> por WhatsApp: uno el día antes y otro el mismo día.</li>
+<li><strong>Deja cambiar la hora en el mismo chat</strong>, en dos mensajes, y que la respuesta quede escrita en la agenda.</li>
+<li><strong>Rescata el cupo que se libera</strong> ofreciéndoselo a otro paciente ese mismo día.</li>
+</ol>
+</div>
+<h2>Ausentismo, inasistencia o no-show: es lo mismo</h2>
+<p>En las clínicas se le dice de varias formas: <strong>ausentismo de pacientes</strong>, <strong>inasistencia a citas médicas</strong>, <strong>no-show</strong> o simplemente «el paciente que no llegó». Todas hablan de lo mismo: una hora agendada que quedó vacía sin que nadie avisara a tiempo para dársela a otro. Esta guía sirve igual para una clínica dental, un centro médico, una consulta estética o un consultorio de kinesiología.</p>
+<h2>Cómo calcular la tasa de ausentismo de tu clínica</h2>
+<p>Antes de comprar nada hay que saber el número. La mayoría de las clínicas lo estima «como un 20 %» y nunca lo ha medido por profesional, por día de la semana ni por tipo de prestación. La cuenta es simple:</p>
+<div class="caja">
+<p><strong>Tasa de ausentismo = pacientes que no llegaron y no avisaron ÷ citas agendadas del período × 100</strong></p>
+<p>Ejemplo con números inventados: si en noviembre agendaste 400 citas y 48 pacientes no llegaron sin avisar, tu tasa es 48 ÷ 400 × 100 = <strong>12 %</strong>.</p>
+</div>
+<p>Dos cuidados para que el número sirva:</p>
+<ul><li><strong>Separa al que canceló con aviso del que no llegó.</strong> El que avisó con tiempo te dejó la hora para otro; el que no llegó te la dejó vacía. Son problemas distintos con arreglos distintos.</li><li><strong>Usa siempre la misma ventana de tiempo</strong>, por ejemplo mes a mes. Un total desde que abriste la clínica no te dice si estás mejorando.</li></ul>
+<p>Después mira tres cortes: <strong>qué día de la semana falta más gente</strong>, <strong>a qué hora</strong> y <strong>si falla más el paciente nuevo o el de siempre</strong>. Casi siempre aparece un patrón claro, y ese patrón dice dónde poner el esfuerzo.</p>
+<h2>Cuánto le cuesta el ausentismo a tu clínica</h2>
+<p>El ausentismo se ve chico en porcentaje y grande en plata. Para verlo, multiplica las horas perdidas del mes por lo que vale una hora en tu clínica.</p>
+<div class="caja">
+<p>Siguiendo el ejemplo: 48 horas perdidas al mes × $35.000 por consulta = <strong>$1.680.000 al mes</strong> que no entraron, con el profesional sentado esperando y la secretaria llamando para ver qué pasó.</p>
+<p>Haz la misma cuenta con tus números. Ese total es el techo de lo que tiene sentido gastar para bajarlo.</p>
+</div>
 <h2>Las cuatro automatizaciones que sí mueven la aguja</h2>
-<h3>1. Recordatorios escalonados, no uno solo</h3><p>Uno a 48 horas (todavía se puede reorganizar el día), otro a 24 (se agenda mentalmente) y otro a 3 horas (se acuerda de salir). Un solo recordatorio la semana anterior se olvida.</p>
-<h3>2. Confirmación que actualiza la agenda sola</h3><p>Si la respuesta del paciente no cambia el estado de la cita, la clínica igual llega a ciegas al día siguiente.</p>
+<h3>1. Recordatorios en el momento justo, no uno solo</h3><p>Uno el día antes (todavía se puede reorganizar el día y cambiar la hora) y otro el mismo día, unas horas antes (se acuerda de salir). Un solo recordatorio la semana anterior se olvida. En un centro médico de Temuco que usa Waly salieron <strong>1.524 recordatorios en 44 días</strong>: 1.028 el día antes y 496 el mismo día (detalle y de dónde sale cada número en <a href="/resultados-reales-bot-whatsapp-clinica-chile">resultados reales de un bot en una clínica chilena</a>).</p>
+<h3>2. Confirmación que actualiza la agenda sola</h3><p>Si la respuesta del paciente no cambia el estado de la cita, la clínica igual llega a ciegas al día siguiente. Cuando el «sí, voy» queda escrito en el sistema, la secretaria llama solo a los que no contestaron. Más en <a href="/confirmar-horas-whatsapp-clinica">cómo confirmar horas por WhatsApp</a>.</p>
 <h3>3. Cambiar la hora en dos mensajes</h3><p>Esta es la que más se subestima. El paciente que no puede ir y no encuentra cómo avisar, simplemente no aparece. Si puede reagendar respondiendo el mismo WhatsApp, la clínica no pierde al paciente: mueve la hora.</p>
 <h3>4. Rescatar el cupo que se libera</h3><p>Una cancelación avisada a tiempo no es una pérdida si esa hora se le ofrece a otro paciente el mismo día. Ahí es donde la cancelación deja de doler.</p>
+<h2>Mensajes de recordatorio para copiar</h2>
+<p>Tres mensajes de ejemplo que puedes adaptar. Lo que importa: que lleven el nombre, la hora y el profesional, y que digan cómo cambiar la hora sin llamar.</p>
+<div class="caja">
+<h3>El día antes</h3>
+<p>«Hola [Nombre], te recordamos tu hora mañana [día] a las [hora] con [profesional] en [clínica], [dirección]. ¿Nos confirmas si vienes? Si no puedes, respóndenos por acá y te buscamos otra hora.»</p>
+<h3>El mismo día</h3>
+<p>«Hola [Nombre], te esperamos hoy a las [hora] con [profesional]. Si te atrasas o no alcanzas a llegar, avísanos por acá y lo vemos.»</p>
+<h3>Si pide cambiar la hora</h3>
+<p>«Sin problema, [Nombre]. Tenemos [opción 1] o [opción 2] con [profesional]. ¿Cuál te acomoda?»</p>
+</div>
+<p>Evita mandar el mismo texto a todos, todos los días, y no mandes en ráfagas: el paciente deja de leerlo y el número de la clínica queda expuesto a un bloqueo de WhatsApp. Más en <a href="/recordatorios-citas-whatsapp-clinica">recordatorios de citas por WhatsApp</a>.</p>
+<h2>Qué hacer con el paciente que falta seguido</h2>
+<ul><li><strong>Márcalo en su ficha.</strong> Si faltó dos veces sin avisar, el equipo lo tiene que saber antes de darle la próxima hora.</li><li><strong>Confírmale por teléfono</strong> además del WhatsApp, el día antes.</li><li><strong>Dale horas con menos demanda</strong>, para que si falta no se pierda la hora más pedida de la semana.</li><li><strong>Pregúntale qué pasó</strong>, sin retarlo. Muchas veces es el horario, la distancia o el transporte, y se arregla cambiando el día.</li></ul>
 <h2>Lo que no funciona</h2>
 <ul><li><strong>Cobrar por no asistir.</strong> Enoja al paciente bueno y no frena al que se olvidó.</li><li><strong>Sobreagendar.</strong> El día que llegan todos, la sala de espera se transforma en el problema.</li><li><strong>Mandar el mismo mensaje a todos, todos los días.</strong> El paciente lo deja de leer y el número queda expuesto a bloqueo.</li></ul>
 <h2>Dónde entra Waly</h2>
-<p>Los recordatorios de 48, 24 y 3 horas, la confirmación que escribe en el sistema, el reagendamiento por el mismo chat y la métrica de ausentismo se arman según lo que necesite tu clínica, después de una primera reunión sin costo. Si hace falta, se suma <strong>la secretaria con IA por teléfono</strong>, que cubre la parte que WhatsApp no alcanza: llamar por teléfono a quien no contestó y llamar a otros pacientes para rellenar el hueco que dejó una cancelación.</p>
+<p>Los recordatorios, la confirmación que escribe en el sistema, el reagendamiento por el mismo chat y la métrica de ausentismo se arman según lo que necesite tu clínica, después de una primera reunión sin costo. Si hace falta, se suma <strong>la secretaria con IA por teléfono</strong>, que cubre la parte que WhatsApp no alcanza: llamar por teléfono a quien no contestó y llamar a otros pacientes para rellenar el hueco que dejó una cancelación.</p>
 <h2>Qué ataca cada cosa</h2>
 <div class="tabla"><table><thead><tr>
 <th>Motivo por el que no llegó</th>
 <th>Qué lo ataca</th>
 <th>¿Lo cubre Waly?</th>
 </tr></thead><tbody>
-<tr><td><strong>Se le olvidó</strong></td><td>Recordatorios a 48, 24 y 3 horas</td><td><span class='si'>Sí</span></td></tr>
+<tr><td><strong>Se le olvidó</strong></td><td>Recordatorio el día antes y el mismo día</td><td><span class='si'>Sí</span></td></tr>
 <tr><td><strong>No podía y no supo cómo avisar</strong></td><td>Cancelar o reagendar respondiendo el chat</td><td><span class='si'>Sí</span></td></tr>
-<tr><td><strong>Confirmó pero igual no fue</strong></td><td>Recordatorio de 3 horas antes</td><td><span class='si'>Sí</span></td></tr>
+<tr><td><strong>Confirmó pero igual no fue</strong></td><td>Recordatorio del mismo día</td><td><span class='si'>Sí</span></td></tr>
 <tr><td><strong>No contesta WhatsApp</strong></td><td>Llamada telefónica automática</td><td><span class='si'>Sí, con llamadas</span></td></tr>
 <tr><td><strong>Canceló y el cupo quedó vacío</strong></td><td>Ofrecer esa hora a otro paciente</td><td><span class='si'>Sí, con llamadas</span></td></tr>
 <tr><td><strong>Nunca supo bien dónde era</strong></td><td>Mensaje con dirección y detalle</td><td><span class='si'>Sí</span></td></tr>
 </tbody></table></div>
 <h2>Preguntas frecuentes</h2>
 <div class="faq">
+<details><summary>¿Cómo se calcula la tasa de ausentismo de pacientes?</summary><p>Pacientes que no llegaron y no avisaron, dividido por las citas agendadas del mismo período, por 100. Si agendaste 400 citas en el mes y 48 no llegaron sin avisar, tu tasa es 12 %. Los que cancelaron con aviso se cuentan aparte.</p></details>
+<details><summary>¿Qué tasa de ausentismo es normal en una clínica?</summary><p>No hay un número oficial confiable para clínicas privadas en Chile, y cambia mucho según la especialidad y el tipo de paciente. Más útil que compararte con un promedio es medir tu propia tasa mes a mes y ver si baja.</p></details>
 <details><summary>¿Cuánto baja el ausentismo con esto?</summary><p>Depende de tu punto de partida, de tu rubro y de la comuna: no damos un porcentaje de promesa. Lo que sí hacemos es medir tu tasa antes y después dentro del panel, con tus propios datos, para que la respuesta sea tuya y no un número de folleto.</p></details>
+<details><summary>¿Conviene cobrar una multa por no asistir?</summary><p>En general no. Enoja al paciente que falló una vez y no frena al que se olvidó. Funciona mejor hacer fácil avisar y cambiar la hora, y marcar en la ficha al que falta seguido.</p></details>
 <details><summary>¿Los recordatorios molestan a los pacientes?</summary><p>Van con el nombre del paciente, su hora y su profesional, no como publicidad, y el paciente puede pedir que no le escriban más. Un mensaje útil no molesta; una cadena de mensajes iguales sí.</p></details>
-<details><summary>¿Puedo elegir a cuántas horas se manda?</summary><p>Sí. 48, 24 y 3 horas es lo que mejor nos ha funcionado, pero se ajusta a cómo trabaja tu clínica.</p></details>
+<details><summary>¿Puedo elegir cuándo se manda el recordatorio?</summary><p>Sí. El día antes y el mismo día es lo más común, pero se ajusta a cómo trabaja tu clínica.</p></details>
 <details><summary>¿Sirve para clínicas médicas y estéticas, o solo dentales?</summary><p>Sirve para las tres. Cambian las prestaciones y el tono, no el mecanismo.</p></details>
 <details><summary>¿Y si el paciente cancela a último minuto?</summary><p>El cupo se libera igual en la agenda. Si la clínica suma las llamadas con IA, además se llama a otros pacientes para intentar rellenarlo.</p></details>
 <details><summary>¿Cómo sé que está funcionando?</summary><p>En el panel queda la tasa de ausentismo, cuántos confirmaron, cuántos reagendaron y cuántos no contestaron nunca.</p></details>
-<details><summary>¿Se integra con el software que ya uso en mi clínica?</summary><p>Sí. Waly se conecta con los sistemas de gestión más usados en clínicas dentales, médicas y estéticas de Chile, entre ellos Dentalink, Dentalsoft y Reservo. En el diagnóstico gratuito revisamos tu caso puntual y confirmamos la integración antes de que contrates nada.</p></details>
+<details><summary>¿Se integra con el software que ya uso en mi clínica?</summary><p>Sí. Waly se conecta con los sistemas de gestión más usados en clínicas dentales, médicas y estéticas de Chile, entre ellos Dentalink, Dentalsoft y Reservo. En la primera reunión revisamos tu caso puntual y confirmamos la integración antes de que contrates nada.</p></details>
 <details><summary>¿Necesito saber de tecnología?</summary><p>No. Nosotros implementamos, conectamos y configuramos todo. Tú usas una app simple para encender o apagar el asistente cuando quieras.</p></details>
 <details><summary>¿Qué pasa si el asistente no sabe responder algo?</summary><p>Deriva la conversación a una persona de tu equipo y avisa. Ningún paciente queda sin respuesta, y el equipo entra solo en lo que de verdad necesita a una persona.</p></details>
 <details><summary>¿Cuánto demora la implementación?</summary><p>En unos 10 días queda funcionando. Los primeros 30 días son de marcha blanca para afinar el sistema en la clínica real.</p></details>
