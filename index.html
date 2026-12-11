@@ -527,44 +527,6 @@ footer{border-top:1px solid var(--line);padding:56px 0 40px;font-size:15px}
   .msg,.chip{opacity:1;transform:none}
   .bars i,.adbar .tr i{transform:none}
 }
-/* ── Las 5 herramientas: menú, tarjetas y Waly Web (10-12-2026) ── */
-.nav-links{gap:2px}
-.nav-links a{display:flex;flex-direction:column;line-height:1.2;padding:6px 14px}
-.nav-links b{font-weight:700;font-size:15px;color:var(--ink);white-space:nowrap}
-.nav-links em,.mobile-menu em,.hr em{font-style:normal;color:var(--blue)}
-.nav-links small{font-size:12.5px;font-weight:500;color:var(--muted);margin-top:2px}
-.mobile-menu a:not(.btn){display:grid;grid-template-columns:40px 1fr auto;align-items:center;gap:12px;padding:9px 10px}
-.mobile-menu .ic{width:40px;height:40px;border-radius:12px;background:var(--sky50);color:var(--blue7);display:grid;place-items:center}
-.mobile-menu .ic svg{width:20px;height:20px}
-.mobile-menu b{font-size:17px;font-weight:800}.mobile-menu small{font-size:14px;font-weight:500;color:var(--muted)}
-#herramientas{padding:130px 0 0}
-#apps,#herramientas{scroll-margin-top:0}
-.piece,.cc-box{scroll-margin-top:104px}
-@media (min-width:1021px){.piece{scroll-margin-top:350px}}
-.herr{display:grid;grid-template-columns:repeat(5,1fr);gap:16px;margin-top:48px}
-.hr{display:flex;flex-direction:column;border-radius:var(--r);padding:22px 20px 24px;min-height:250px;background:var(--sky50);transition:transform .25s ease,box-shadow .25s ease}
-.hr:hover{transform:translateY(-6px);box-shadow:0 22px 44px rgba(15,33,64,.14)}
-.hr .ic{width:48px;height:48px;border-radius:14px;background:#fff;color:var(--blue7);display:grid;place-items:center;margin-bottom:auto;flex:none}
-.hr .ic svg{width:24px;height:24px}
-.hr .tx{display:flex;flex-direction:column;margin-top:26px}
-.hr small{font-size:14px;font-weight:700;color:var(--muted)}
-.hr b{font-size:25px;font-weight:800;letter-spacing:-.02em;line-height:1.2}
-.hr .tx>span{font-size:15px;line-height:1.45;color:#33425E;margin-top:8px}
-.hr-apps{background:var(--blue6);color:#fff}.hr-apps small,.hr-apps .tx>span{color:rgba(255,255,255,.92)}.hr-apps em{color:var(--yellow)}
-.hr-call{background:var(--navy);color:#fff}.hr-call small,.hr-call .tx>span{color:rgba(255,255,255,.82)}.hr-call em{color:var(--sky)}
-.hr-work{background:var(--yellow);color:var(--navy)}.hr-work small,.hr-work .tx>span,.hr-work em{color:var(--navy)}
-.hr-ads{background:var(--sky100)}
-.ui-web{padding:0!important;overflow:hidden;display:flex;flex-direction:column}
-.wb{display:flex;align-items:center;gap:5px;padding:10px 14px;background:#F1F5FB}
-.wb i{width:8px;height:8px;border-radius:50%;background:#C9D5E8}.wb span{margin-left:8px;font-size:12px;color:var(--muted);background:#fff;border-radius:999px;padding:2px 12px;flex:1}
-.wh{flex:1;background:linear-gradient(150deg,#DCEBFF,#F5F8FE);padding:18px 16px;display:flex;flex-direction:column;align-items:flex-start}
-.wh small{order:-1;font-weight:700;color:var(--blue7);font-size:12px}.wh b{font-size:18px;line-height:1.2;letter-spacing:-.01em;margin-top:2px}
-.wbtn{display:inline-flex;align-items:center;gap:6px;margin-top:12px;background:#15803D;color:#fff;font-weight:700;font-size:13px;border-radius:999px;padding:7px 14px}.wbtn svg{width:15px;height:15px}
-.ws{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px 14px}.ws span{background:var(--soft);border-radius:8px;padding:7px 4px;text-align:center;font-size:12px;font-weight:700}
-@media (max-width:1180px){.nav-links a{padding:6px 9px}.nav-in{gap:12px}}
-@media (max-width:1020px){#herramientas{padding-top:76px}.herr{grid-template-columns:1fr;gap:12px;margin-top:32px;max-width:560px;margin-inline:auto}
-  .hr{flex-direction:row;align-items:center;gap:16px;min-height:0;padding:18px}.hr .ic{margin:0}.hr .tx{margin:0}.hr b{font-size:21px}.hr .tx>span{margin-top:4px}}
-@media (prefers-reduced-motion:reduce){.hr:hover{transform:none}}
 </style>
 <!-- Modo prueba + Meta Pixel: copiado igual de las guías (confirmar-horas-whatsapp-clinica.html). -->
   <!-- ══ Modo prueba (21-10-2026). Lukas: «que estas pruebas no cuenten para el estudio de Meta». Abrir cualquier página
@@ -643,8 +605,6 @@ try{if(typeof fbq==="function"){fbq("trackCustom","VisitaDesdeIA",{fuente:f,pagi
   <symbol id="i-rocket" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 0 5 0M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5"/></symbol>
   <symbol id="i-flag" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 22V4a1 1 0 0 1 .4-.8A6 6 0 0 1 8 2c3 0 5 2 7.33 2q2 0 3.67-1.2a1 1 0 0 1 1.6.8v9.6a1 1 0 0 1-.4.8A6 6 0 0 1 16.67 15c-2.33 0-4.33-2-7.33-2-1.5 0-2.67.4-3.6 1"/></symbol>
   <symbol id="i-menu" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
-  <symbol id="i-globe" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10Z"/></symbol>
-  <symbol id="i-call" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.8 19.8 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.12 4.18 2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></symbol>
   <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></symbol>
   <symbol id="i-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2a9.9 9.9 0 0 0-8.5 15l-1.4 5.1 5.24-1.37A9.9 9.9 0 1 0 12.04 2Zm5.8 14.06c-.24.68-1.42 1.3-1.95 1.35-.5.05-1.12.07-1.8-.11a16 16 0 0 1-1.63-.6c-2.87-1.24-4.75-4.13-4.89-4.32-.14-.19-1.17-1.56-1.17-2.97s.74-2.1 1-2.39a1.06 1.06 0 0 1 .77-.36h.55c.18 0 .42-.07.65.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.37-.43.5-.14.14-.29.3-.12.58.17.29.75 1.24 1.6 2 1.1.98 2.03 1.28 2.32 1.43.29.14.46.12.63-.07.17-.2.72-.84.92-1.13.19-.29.38-.24.65-.14.26.1 1.68.79 1.97.93.29.15.48.22.55.34.07.12.07.7-.17 1.38Z"/></symbol>
 </svg>
@@ -655,23 +615,24 @@ try{if(typeof fbq==="function"){fbq("trackCustom","VisitaDesdeIA",{fuente:f,pagi
     <nav class="nav-in" aria-label="Principal">
       <a href="#inicio" class="logo" aria-label="Waly, inicio">Waly<img src="/logo-waly.svg" alt="" width="14" height="14"></a>
       <div class="nav-links">
-        <a href="#apps"><b>Waly <em>Apps</em></b><small>Ventas</small></a>
-        <a href="#web"><b>Waly <em>Web</em></b><small>Tu página</small></a>
-        <a href="#ads"><b>Waly <em>Ads</em></b><small>Marketing</small></a>
-        <a href="#call"><b>Waly <em>Call</em></b><small>Llamadas</small></a>
-        <a href="#work"><b>Waly <em>Work</em></b><small>Tu equipo</small></a>
+        <a href="#como-funciona">Cómo funciona</a>
+        <a href="#producto">Producto</a>
+        <a href="#resultados">Resultados</a>
+        <a href="#primera-reunion">Primera reunión</a>
+        <a href="#preguntas">Preguntas</a>
       </div>
       <div class="nav-cta">
+        <a class="btn btn-soft" href="/reunion">Ver el video</a>
         <a class="btn btn-blue" href="/reunion">Agenda una reunión</a>
       </div>
       <button class="menu-btn" id="menuBtn" aria-label="Abrir menú" aria-expanded="false" aria-controls="mobileMenu"><svg><use href="#i-menu"/></svg></button>
     </nav>
     <div class="mobile-menu" id="mobileMenu">
-      <a href="#apps"><span class="ic"><svg><use href="#i-wa"/></svg></span><b>Waly <em>Apps</em></b><small>Ventas</small></a>
-      <a href="#web"><span class="ic"><svg><use href="#i-globe"/></svg></span><b>Waly <em>Web</em></b><small>Tu página</small></a>
-      <a href="#ads"><span class="ic"><svg><use href="#i-chart"/></svg></span><b>Waly <em>Ads</em></b><small>Marketing</small></a>
-      <a href="#call"><span class="ic"><svg><use href="#i-call"/></svg></span><b>Waly <em>Call</em></b><small>Llamadas</small></a>
-      <a href="#work"><span class="ic"><svg><use href="#i-hand"/></svg></span><b>Waly <em>Work</em></b><small>Tu equipo</small></a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#producto">Producto</a>
+      <a href="#resultados">Resultados</a>
+      <a href="#primera-reunion">Primera reunión</a>
+      <a href="#preguntas">Preguntas</a>
       <a class="btn btn-blue" href="/reunion">Agenda una reunión</a>
     </div>
   </div>
@@ -689,10 +650,10 @@ try{if(typeof fbq==="function"){fbq("trackCustom","VisitaDesdeIA",{fuente:f,pagi
         <div class="hero-copy">
           <span class="pill"><i></i>Dedicados solo a clínicas y centros médicos</span>
           <h1 id="h1">La mejor IA para clínicas <span class="y">de Chile.</span></h1>
-          <p class="sub">Contesta tu WhatsApp y tu teléfono, agenda y confirma horas. De día y de noche.</p>
+          <p class="sub">Contesta tu WhatsApp, agenda y confirma horas. De día y de noche.</p>
           <div class="hero-ctas">
             <a class="btn btn-white" href="/reunion">Agenda una reunión <svg><use href="#i-arrow"/></svg></a>
-            <a class="btn btn-ghost" href="#herramientas">Ver qué hace Waly</a>
+            <a class="btn btn-ghost" href="#como-funciona">Ver cómo funciona</a>
           </div>
           <div class="hero-checks">
             <span><svg><use href="#i-check"/></svg>Clínicas</span>
@@ -748,43 +709,11 @@ try{if(typeof fbq==="function"){fbq("trackCustom","VisitaDesdeIA",{fuente:f,pagi
   </div>
 </div>
 
-<!-- LAS 5 HERRAMIENTAS (10-12-2026, idea de Lukas: Waly Apps, Web, Ads, Call y Work en vez de «Cómo funciona» y «Producto») -->
-<section id="herramientas" aria-labelledby="t-herr">
+<!-- CÓMO FUNCIONA -->
+<section id="como-funciona" aria-labelledby="t-como">
   <div class="wrap">
     <div class="center rv">
-      <h2 class="h2" id="t-herr">Todo lo que tu clínica necesita, <em>en un solo lugar.</em></h2>
-    </div>
-    <div class="herr">
-      <a class="hr hr-apps rv" href="#apps">
-        <span class="ic"><svg><use href="#i-wa"/></svg></span>
-        <span class="tx"><small>Ventas</small><b>Waly <em>Apps</em></b><span>Contesta tu WhatsApp y deja la hora agendada.</span></span>
-      </a>
-      <a class="hr hr-web rv" href="#web">
-        <span class="ic"><svg><use href="#i-globe"/></svg></span>
-        <span class="tx"><small>Tu página</small><b>Waly <em>Web</em></b><span>Una página web hecha para que te pidan hora.</span></span>
-      </a>
-      <a class="hr hr-ads rv" href="#ads">
-        <span class="ic"><svg><use href="#i-chart"/></svg></span>
-        <span class="tx"><small>Marketing</small><b>Waly <em>Ads</em></b><span>Te dice qué anuncio te trajo pacientes de verdad.</span></span>
-      </a>
-      <a class="hr hr-call rv" href="#call">
-        <span class="ic"><svg><use href="#i-call"/></svg></span>
-        <span class="tx"><small>Llamadas</small><b>Waly <em>Call</em></b><span>Contesta el teléfono de tu clínica, a toda hora.</span></span>
-      </a>
-      <a class="hr hr-work rv" href="#work">
-        <span class="ic"><svg><use href="#i-hand"/></svg></span>
-        <span class="tx"><small>Tu equipo</small><b>Waly <em>Work</em></b><span>Le muestra a tu equipo a quién llamar hoy.</span></span>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- WALY APPS (antes «Cómo funciona») -->
-<section id="apps" aria-labelledby="t-como">
-  <span id="como-funciona" aria-hidden="true"></span>
-  <div class="wrap">
-    <div class="center rv">
-      <span class="eyebrow">Waly Apps · Ventas</span>
+      <span class="eyebrow">Cómo funciona</span>
       <h2 class="h2" id="t-como">Del primer mensaje a la hora en la agenda, <em>sin que nadie toque el teléfono.</em></h2>
     </div>
     <div class="bento">
@@ -865,21 +794,22 @@ try{if(typeof fbq==="function"){fbq("trackCustom","VisitaDesdeIA",{fuente:f,pagi
 <section class="dark" id="producto" aria-labelledby="t-prod">
   <div class="wrap">
     <div class="center rv">
-      <span class="eyebrow">Marketing y equipo</span>
-      <h2 class="h2" id="t-prod">Más pacientes llegando, <em style="color:var(--sky)">y tu equipo en orden.</em></h2>
-      <p class="lead" style="margin-top:14px">Tu página los trae, tus anuncios se miden y tu equipo sabe a quién llamar hoy.</p>
+      <span class="eyebrow">Una plataforma, tres piezas</span>
+      <h2 class="h2" id="t-prod">Todo lo que pasa con tus pacientes, <em style="color:var(--sky)">en un solo lugar.</em></h2>
+      <p class="lead" style="margin-top:14px">Waly no es solo un bot que contesta: también te dice qué anuncio te trajo pacientes y qué tiene que hacer tu equipo hoy.</p>
     </div>
     <div class="pieces">
-      <article class="piece rv" id="web">
-        <div class="name">Waly <span>Web</span></div>
-        <p>La que atrae. Una página para tu clínica que se ve bien en el teléfono y deja al paciente a un toque de pedir su hora por WhatsApp.</p>
-        <div class="ui ui-web" aria-hidden="true">
-          <div class="wb"><i></i><i></i><i></i><span>tuclinica.cl</span></div>
-          <div class="wh"><b>Tu sonrisa, en buenas manos</b><small>Clínica Sonrisa</small><span class="wbtn"><svg><use href="#i-wa"/></svg>Pide tu hora</span></div>
-          <div class="ws"><span>Implantes</span><span>Limpieza</span><span>Ortodoncia</span></div>
+      <article class="piece rv">
+        <div class="name">Waly <span>Agente</span></div>
+        <p>El que conversa. Contesta, agenda, confirma y le pasa el chat a tu equipo cuando hace falta. Tu secretaria ve todo desde el panel y puede tomar cualquier conversación.</p>
+        <div class="ui" aria-hidden="true">
+          <div class="ui-title">Conversaciones de hoy <small>panel</small></div>
+          <div class="ui-row"><span class="ui-av" style="background:#7C9CF5">CR</span><span class="grow"><b>Carolina R.</b><small>Quedó agendada el jueves 10:30</small></span><span class="tag ok">Agendó</span></div>
+          <div class="ui-row"><span class="ui-av" style="background:#F59E8B">MV</span><span class="grow"><b>Matías V.</b><small>Confirmó su hora de mañana</small></span><span class="tag ok">Confirmó</span></div>
+          <div class="ui-row"><span class="ui-av" style="background:#9AD0A8">JP</span><span class="grow"><b>Javiera P.</b><small>Pide un presupuesto especial</small></span><span class="tag re">Para tu equipo</span></div>
         </div>
       </article>
-      <article class="piece rv d1" id="ads">
+      <article class="piece rv d1">
         <div class="name">Waly <span>Ads</span></div>
         <p>El que mide. Cruza tus anuncios de Instagram y Facebook con tu agenda y tu caja: sabes qué anuncio trajo pacientes que sí llegaron y pagaron.</p>
         <div class="ui" aria-hidden="true">
@@ -891,8 +821,8 @@ try{if(typeof fbq==="function"){fbq("trackCustom","VisitaDesdeIA",{fuente:f,pagi
           <div class="ui-note">Cada barra = pacientes que llegaron a la clínica, no clics.</div>
         </div>
       </article>
-      <article class="piece rv d2" id="work">
-        <div class="name">Waly <span>Work</span></div>
+      <article class="piece rv d2">
+        <div class="name">Misiones <span>de hoy</span></div>
         <p>El que ordena. Cada mañana tu equipo ve a quién llamar: los que no confirmaron, los que faltaron y los presupuestos que quedaron en el aire.</p>
         <div class="ui" aria-hidden="true">
           <div class="ui-title">Misiones de hoy <small>ejemplo</small></div>
@@ -910,9 +840,9 @@ try{if(typeof fbq==="function"){fbq("trackCustom","VisitaDesdeIA",{fuente:f,pagi
      toma los datos, graba y deja resumen en el panel). El audio es una llamada de EJEMPLO con clínica y paciente inventados. -->
 <section id="call-center" aria-labelledby="t-cc">
   <div class="wrap">
-    <div class="cc-box rv" id="call">
+    <div class="cc-box rv">
       <div>
-        <span class="eyebrow">Waly Call · Llamadas</span>
+        <span class="eyebrow">Call center con IA</span>
         <h2 class="h2" id="t-cc">¿Suena el teléfono y nadie alcanza? <em>Contesta Waly.</em></h2>
         <p class="lead">También somos el call center de tu clínica: una IA que conversa por teléfono con tus pacientes.</p>
         <ul class="cc-list">
@@ -1084,8 +1014,8 @@ try{if(typeof fbq==="function"){fbq("trackCustom","VisitaDesdeIA",{fuente:f,pagi
         <p class="about">La mejor IA para clínicas y centros médicos. Hecho en Chile.</p>
       </div>
       <div>
-        <h4>Qué hace Waly</h4>
-        <ul><li><a href="#apps">Waly Apps · Ventas</a></li><li><a href="#web">Waly Web · Tu página</a></li><li><a href="#ads">Waly Ads · Marketing</a></li><li><a href="#call">Waly Call · Llamadas</a></li><li><a href="#work">Waly Work · Tu equipo</a></li><li><a href="/videos-para-clinicas">Videos para tu clínica</a></li><li><a href="#preguntas">Preguntas</a></li></ul>
+        <h4>Producto</h4>
+        <ul><li><a href="#como-funciona">Cómo funciona</a></li><li><a href="#producto">Waly Agente, Ads y Misiones</a></li><li><a href="#call-center">Call center con IA</a></li><li><a href="#primera-reunion">Primera reunión</a></li><li><a href="#preguntas">Preguntas</a></li><li><a href="/videos-para-clinicas">Videos para tu clínica</a></li></ul>
       </div>
       <div>
         <h4>Guías</h4>

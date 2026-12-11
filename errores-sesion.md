@@ -489,7 +489,7 @@ errores de la página; con `?prueba` el pixel no se carga (0 pedidos a Meta).
 - **Call center:** solo dice lo que el agente telefónico hace hoy (contesta, resuelve dudas, toma datos, graba). No decir que
   agenda solo por teléfono ni que llama a confirmar hasta que esté funcionando en una clínica.
 
-## 10-12-2026 · Menú de la portada: Waly Apps, Web, Ads, Call y Work
-- Lukas: «se ve mal que dice cómo funciona, producto». El menú y la sección #herramientas muestran las 5 (ventas, tu
-  página, marketing, llamadas, tu equipo). Anclas nuevas #apps #web #ads #call #work; siguen vivas #como-funciona,
-  #producto y #call-center (las usan enlaces viejos). «Agente» = Waly Apps y «Misiones» = Waly Work.
+## 10-12-2026 · Menú de la portada: las llamadas van abajo, no arriba
+- Se probó un menú con Waly Apps/Web/Ads/Call/Work y Lukas lo devolvió el mismo día («al final es todo 1», «no me gusta
+  venderlo así»). El menú queda: Cómo funciona, Producto, Resultados, Primera reunión, Preguntas. El call center vive solo
+  en su sección de más abajo: no ponerlo en el menú ni en la frase de la portada.
