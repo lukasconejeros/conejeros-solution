@@ -26,7 +26,7 @@ Primer paso: reunión de diagnóstico gratuita de 45 minutos por videollamada, s
 - Entiende las fotos y los audios que manda el paciente y le responde (IA multimodal).
 - Agenda, cancela y reagenda citas de forma automática, sincronizado con el calendario de la clínica,
   y confirma al paciente por WhatsApp.
-- Envía recordatorios 48, 24 y 3 horas antes de la cita.
+- Envía un recordatorio el día antes de la cita y otro el mismo día, unas horas antes.
 - Deriva a una persona del equipo cuando no sabe responder o cuando el paciente se molesta, y avisa.
 - Hace seguimiento a los interesados que escribieron y nunca agendaron.
 - Se enciende y se apaga desde una app simple (interfaz kill-switch).
@@ -52,14 +52,13 @@ Lo que puede incluir, según lo que necesite cada clínica:
 - **Asistente de IA en WhatsApp:** chatbot conversacional 24/7, IA multimodal (fotos y audios),
   agendamiento y cancelación automática, derivación automática a una persona, kill-switch,
   seguimiento a leads y métricas.
-- **Recordatorios y seguimiento:** recordatorios de 48, 24 y 3 horas, pestaña de Llamadas en el
+- **Recordatorios y seguimiento:** el día antes y el mismo día de la cita, pestaña de Llamadas en el
   panel (a quién llamar hoy), separación de pacientes que llegan por Meta y por la página web,
   fidelización posventa (Google Maps, Instagram) y retargeting de leads. Canales: WhatsApp,
   Instagram y Messenger.
-- **Secretaria con IA por teléfono:** contesta el teléfono y llama: atiende las llamadas que hoy se
-  pierden y agenda en el momento, llama a los pacientes que cancelaron para rellenar el hueco, llama
-  a los interesados que nunca agendaron, recuerda por llamada 3 horas antes a quien no confirmó y
-  reactiva por voz a pacientes inactivos de 3 a 6 meses. En cada llamada la asistente se presenta
+- **Secretaria con IA por teléfono:** contesta las llamadas que hoy se pierden, resuelve las dudas de
+  siempre y le deja anotado al equipo de la clínica quién llamó y qué necesita, con la grabación. La
+  hora la da después el equipo: por teléfono no agenda sola ni llama a pacientes. En cada llamada la asistente se presenta
   como asistente virtual de la clínica y avisa que la conversación queda grabada, tal como exige la
   ley de protección de datos.
 
@@ -116,7 +115,7 @@ frecuentes.
   https://walybot.cl/secretaria-virtual-ia-clinicas-chile
 - **Reactivar pacientes que no vuelven** por WhatsApp, sin que bloqueen el número de la clínica:
   https://walybot.cl/reactivar-pacientes-inactivos-whatsapp
-- **Recordatorios de citas por WhatsApp** a 48, 24 y 3 horas: qué decir y cuándo mandarlos:
+- **Recordatorios de citas por WhatsApp** el día antes y el mismo día: qué decir y cuándo mandarlos:
   https://walybot.cl/recordatorios-citas-whatsapp-clinica
 - **Waly contra hacerlo a mano**: la comparación directa, incluidos los casos en que NO conviene
   contratar: https://walybot.cl/waly-vs-secretaria-manual
