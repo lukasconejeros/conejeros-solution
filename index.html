@@ -174,8 +174,6 @@ section{padding:110px 0}
 .msg.in{background:#fff;align-self:flex-start;border-top-left-radius:2px}
 .msg.out{background:#D9FDD3;align-self:flex-end;border-top-right-radius:2px}
 .msg .ticks{color:#53BDEB;font-size:11px;letter-spacing:-3px}
-.slots{display:flex;gap:5px;margin-top:6px;flex-wrap:wrap}
-.slots b{font-weight:600;background:#fff;border:1px solid #BDE7C0;border-radius:7px;padding:2px 7px;font-size:12px}
 .typing{align-self:flex-end;background:#D9FDD3;border-radius:10px;padding:10px 12px;display:none;gap:4px}
 .typing.show{display:flex}
 .typing i{width:6px;height:6px;border-radius:50%;background:#5f8f63;animation:dot 1s infinite}
@@ -674,9 +672,9 @@ try{if(typeof fbq==="function"){fbq("trackCustom","VisitaDesdeIA",{fuente:f,pagi
               </div>
               <div class="wa-body" id="waBody">
                 <div class="msg in" data-step="0">Hola! cuánto sale una limpieza? y tienen hora esta semana?<span class="t">23:47</span></div>
-                <div class="msg out" data-step="1">¡Hola! La limpieza dental cuesta $35.000. Esta semana hay estas horas:<div class="slots"><b>Jue 10:30</b><b>Jue 16:00</b><b>Vie 09:00</b></div><span class="t">23:47 <span class="ticks">✓✓</span></span></div>
+                <div class="msg out" data-step="1">¡Hola! 😊 El valor se lo damos en la evaluación, que es sin costo. Esta semana tengo el jueves a las 10:30 o a las 16:00 con la Dra. Paz. ¿Cuál le acomoda?<span class="t">23:47 <span class="ticks">✓✓</span></span></div>
                 <div class="msg in" data-step="2">jueves 10:30 porfa 🙏<span class="t">23:48</span></div>
-                <div class="msg out" data-step="3">Listo, quedó agendada para el jueves a las 10:30 con la Dra. Paz. El miércoles le escribimos para confirmar.<span class="t">23:48 <span class="ticks">✓✓</span></span></div>
+                <div class="msg out" data-step="3">Listo, quedó agendada para el jueves a las 10:30. El miércoles le escribimos para confirmar.<span class="t">23:48 <span class="ticks">✓✓</span></span></div>
                 <div class="typing" id="typing"><i></i><i></i><i></i></div>
               </div>
             </div>
@@ -739,7 +737,7 @@ try{if(typeof fbq==="function"){fbq("trackCustom","VisitaDesdeIA",{fuente:f,pagi
             </div>
             <div class="core"><svg data-pix="waly" data-blink="1"></svg></div>
           </div>
-          <div class="agenda-done"><svg><use href="#i-check"/></svg>Agendado · Jueves 10:30 · Limpieza</div>
+          <div class="agenda-done"><svg><use href="#i-check"/></svg>Agendado · Jueves 10:30 · Evaluación</div>
         </div>
       </article>
       <article class="card c-navy rv d2">
@@ -861,9 +859,9 @@ try{if(typeof fbq==="function"){fbq("trackCustom","VisitaDesdeIA",{fuente:f,pagi
           <div class="cc-onda" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
           <div class="cc-dice" id="ccDice"><b>Waly</b><span>Clínica Sonrisa, buenas noches. Soy Waly, la asistente virtual…</span></div>
           <button type="button" class="btn cc-play" id="ccPlay"><svg><use href="#i-play"/></svg><span>Escucha una llamada</span></button>
-          <p class="cc-nota">Llamada de ejemplo, 26 segundos. Waly siempre avisa que es una asistente virtual y que la llamada queda grabada.</p>
+          <p class="cc-nota">Llamada de ejemplo, 28 segundos. Waly siempre avisa que es una asistente virtual y que la llamada queda grabada.</p>
         </div>
-        <audio id="ccAudio" src="/video/llamada-ejemplo.mp3" preload="none"></audio>
+        <audio id="ccAudio" src="/video/llamada-ejemplo.mp3?v=2" preload="none"></audio>
       </div>
     </div>
   </div>
@@ -1105,9 +1103,9 @@ try{if(typeof fbq==="function"){fbq("trackCustom","VisitaDesdeIA",{fuente:f,pagi
   var a=document.getElementById('ccAudio'),b=document.getElementById('ccPlay'),t=document.getElementById('ccTel'),
       d=document.getElementById('ccDice'),r=document.getElementById('ccTiempo'),u=b.querySelector('use'),x=b.querySelector('span'),ult=-1;
   var L=[[0,'W','Clínica Sonrisa, buenas noches. Soy Waly, la asistente virtual. Esta llamada queda grabada. ¿En qué le ayudo?'],
-    [6.4,'P','Hola, eh… ¿cuánto sale una limpieza dental?'],[9.5,'W','Sale treinta y cinco mil pesos. ¿Quiere que le busquemos una hora?'],
-    [12.9,'P','Sí, ojalá el jueves en la mañana.'],[15,'W','Perfecto, el jueves en la mañana. ¿A nombre de quién la dejo?'],
-    [18.6,'P','Matías Vera.'],[19.4,'W','Listo, Matías. Mañana a primera hora le confirmamos su hora por WhatsApp. ¡Que tenga buena noche!']];
+    [6.8,'P','Hola, eh… ¿cuánto sale una limpieza dental?'],[9.9,'W','El valor se lo dan en la evaluación, que no tiene costo. ¿Quiere que le busquemos una hora?'],
+    [14.8,'P','Sí, ojalá el jueves en la mañana.'],[17.3,'W','Perfecto, el jueves en la mañana. ¿A nombre de quién la dejo?'],
+    [21.4,'P','Matías Vera.'],[22.7,'W','Listo, Matías. Mañana a primera hora le confirmamos su hora por WhatsApp. ¡Que tenga buena noche!']];
   function pon(i){if(i===ult)return;ult=i;d.className='cc-dice'+(L[i][1]==='P'?' pac':'');d.firstChild.textContent=L[i][1]==='P'?'Paciente':'Waly';d.lastChild.textContent=L[i][2];}
   function reloj(){var s=Math.floor(a.currentTime);r.textContent='00:'+(s<10?'0':'')+s;}
   function estado(on){t.classList.toggle('sonando',on);x.textContent=on?'Cortar':'Escucha una llamada';u.parentNode.style.display=on?'none':'';}

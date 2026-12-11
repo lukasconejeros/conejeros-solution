@@ -493,3 +493,8 @@ errores de la página; con `?prueba` el pixel no se carga (0 pedidos a Meta).
 - Se probó un menú con Waly Apps/Web/Ads/Call/Work y Lukas lo devolvió el mismo día («al final es todo 1», «no me gusta
   venderlo así»). El menú queda: Cómo funciona, Producto, Resultados, Primera reunión, Preguntas. El call center vive solo
   en su sección de más abajo: no ponerlo en el menú ni en la frase de la portada.
+
+## 11-12-2026 · Los ejemplos de conversación hablan como el bot de verdad
+- Lukas: la limpieza no se contesta con un precio («$35.000») y Waly no entrega las horas en cuadritos. Medido en Yaber, Anpalex
+  y Medifis: el valor se da en la evaluación sin costo y las horas van en una frase («tengo el jueves a las 10:30 o a las 16:00
+  con la Dra. Paz. ¿Cuál le acomoda?»). Arreglado en el chat de la portada y en la llamada de ejemplo (audio nuevo, `?v=2`).
