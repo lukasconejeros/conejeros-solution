@@ -501,3 +501,9 @@ errores de la página; con `?prueba` el pixel no se carga (0 pedidos a Meta).
 
 ## 11-12-2026 · En walybot.cl nunca «al tiro»
 - Lukas: en la página se dice «responde enseguida». Vale para todo texto visible y descripciones de Google.
+
+## 11-12-2026 — Guía publicada que daba 404 (/no-doy-abasto-whatsapp-clinica)
+- Estaba en el mapa del sitio y con 32 enlaces, pero sin su línea en `rewrites` de vercel.json: con `.html` abría, sin
+  `.html` (como la enlaza todo el sitio) daba 404. Por eso Google la tenía como «descubierta, sin guardar».
+- Lección: página nueva = 4 lugares (archivo, vercel.json, sitemap.xml, enlaces), y al publicar se prueba el código de
+  respuesta de TODAS las direcciones del mapa, no solo la nueva.

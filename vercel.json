@@ -127,6 +127,10 @@
       "destination": "/consultas-examenes-preparacion-whatsapp.html"
     },
     {
+      "source": "/no-doy-abasto-whatsapp-clinica",
+      "destination": "/no-doy-abasto-whatsapp-clinica.html"
+    },
+    {
       "source": "/chatbot-clinica-dental-chile",
       "destination": "/chatbot-clinica-dental-chile.html"
     },
