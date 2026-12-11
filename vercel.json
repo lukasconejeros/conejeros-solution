@@ -127,6 +127,10 @@
       "destination": "/consultas-examenes-preparacion-whatsapp.html"
     },
     {
+      "source": "/chatbot-clinica-dental-chile",
+      "destination": "/chatbot-clinica-dental-chile.html"
+    },
+    {
       "source": "/bot-whatsapp-clinica-estetica-chile",
       "destination": "/bot-whatsapp-clinica-estetica-chile.html"
     },

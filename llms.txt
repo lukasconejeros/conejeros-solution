@@ -131,6 +131,11 @@ frecuentes.
 - **Dudas de exámenes por WhatsApp**: ayuno, orden médica y qué traer (y por qué los resultados no salen por ahí):
   https://walybot.cl/consultas-examenes-preparacion-whatsapp
 
+### Clínicas dentales
+
+- **Chatbot de WhatsApp con IA para clínicas dentales**: agenda en Dentalink o Dentalsoft, precios y urgencias:
+  https://walybot.cl/chatbot-clinica-dental-chile
+
 ### Clínicas y centros de estética
 
 - **Bot de WhatsApp con IA para clínicas y centros de estética**: volumen de Instagram, precios y sesiones:
