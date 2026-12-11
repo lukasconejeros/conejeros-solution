@@ -1,0 +1,122 @@
+/* ══ waly-landing.css (10-12-2026) — le pone a /reunion (formulario) y a /metodologia (video largo + calendario) la misma
+   cara que la portada (index.html): letra Plus Jakarta Sans, letra pixel, azul #2196F3, marino y amarillo, y la mascota.
+   Se carga al final: solo pisa colores y formas, no toca los textos ni el formulario (agenda.js).
+   Ojo: en estas páginas 1rem = 18 px, por eso acá todo va en px. ══ */
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Silkscreen:wght@400;700&display=swap');
+:root{--cyan:#2196F3;--cyan-bright:#5BBCFF;--primary:#1976D2;--accent:#1257B8;--electric:#2196F3;
+  --font:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;--pixel:'Silkscreen',monospace;
+  --navy:#0F2140;--yellow:#FFD84A;--soft:#F5F8FE;--line:#E3EAF5;--sky50:#EEF6FF;--muted2:#53627D;}
+body.waly{font-family:var(--font);color:#0B1630}
+body.waly h1,body.waly h2{font-family:var(--font);font-weight:800!important}
+
+/* Barra: el mismo «Waly» con el isotipo chico de la portada */
+.waly .logo,.waly .footer-logo{font-size:18px;gap:6px;letter-spacing:-.02em;font-weight:800;line-height:1}
+.waly .logo-text,.waly .footer-logo-text{background:none;-webkit-text-fill-color:#0F172A;color:#0F172A;font-size:18px;font-weight:800}
+.waly .logo-text .AI,.waly .footer-logo-text span{display:none}
+.waly .logo-mark,.waly .footer-logo-mark{width:14px;height:14px}
+.waly nav{padding:14px 20px}
+.waly .nav-inner{width:min(100%,1200px);border-radius:18px;padding:10px 12px 10px 20px;box-shadow:0 8px 30px rgba(15,33,64,.08)!important}
+.waly .nav-conoce{font-weight:600;font-size:15px;color:#33425E;text-decoration:none;padding:12px 12px;border-radius:10px}
+.waly .nav-conoce:hover{background:var(--sky50);color:#1257B8}
+.waly .btn-primary,.waly .ag-boton,.waly .agcal-confirm-btn{background:#2196F3;box-shadow:0 10px 26px rgba(33,150,243,.35)}
+.waly .btn-primary:hover,.waly .ag-boton:hover,.waly .agcal-confirm-btn:hover:not(:disabled){background:#1976D2;box-shadow:0 14px 30px rgba(33,150,243,.42)}
+.waly .btn-primary{border-radius:12px;font-size:15px}
+.waly .ag-boton{border-radius:14px;font-weight:700}
+
+/* Entrada: la caja azul de la portada, con el video y el formulario adentro */
+.waly .hero-section{display:block;min-height:0;padding:0 20px 40px}
+.waly .hero-content{max-width:1200px;padding:0}
+.waly .hero-azul{position:relative;border-radius:32px;padding:36px 44px 44px;color:#fff;overflow:hidden;
+  background:linear-gradient(rgba(255,255,255,.06) 1px,transparent 1px) 0 0/28px 28px,linear-gradient(90deg,rgba(255,255,255,.06) 1px,transparent 1px) 0 0/28px 28px,radial-gradient(120% 90% at 85% 10%,#7CCBFF 0%,rgba(124,203,255,0) 55%),linear-gradient(165deg,#43A8FA 0%,#2196F3 38%,#1460C9 100%)}
+.waly .hero-eyebrow{display:inline-flex;align-items:center;gap:8px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.35);color:#fff;font-family:var(--pixel);font-weight:400;font-size:12.5px;letter-spacing:.06em;margin:0 0 16px;padding:7px 14px}
+.waly .hero-eyebrow::before{content:"";width:8px;height:8px;background:var(--yellow)}
+.waly .hero-title{color:#fff;font-size:clamp(36px,4.5vw,58px)!important;letter-spacing:-.035em;line-height:1.04;margin:0 auto 14px}
+.waly .hero-title .y{color:var(--yellow)}
+.waly .hero-subtitle{color:rgba(255,255,255,.92)!important;font-size:19px;margin-bottom:12px}
+.waly .hero-hace li{color:#fff;font-size:16.5px}
+.waly .hero-hace li::before{background:var(--yellow);color:var(--navy)}
+.waly .hero-hace{margin-bottom:38px}
+.waly .reunion-col{position:relative;width:100%;min-width:0}
+.waly .waly-asoma{position:absolute;right:6px;top:-51px;width:84px;z-index:1;filter:drop-shadow(0 10px 14px rgba(6,26,70,.3))}
+.waly .reunion-col .reunion-card{position:relative;z-index:2;margin:0;max-width:none}
+.waly .reunion-card{border:0;border-radius:24px;box-shadow:0 30px 60px rgba(6,26,70,.28);animation:none}
+.waly .ag-titulo{font-weight:800;letter-spacing:-.02em;text-align:center}
+.waly .ag-campo{border-radius:12px;border-color:#DCE5F2;background:#F8FAFE}
+.waly .video-frame{border-radius:24px;box-shadow:0 30px 60px rgba(6,26,70,.35)}
+.waly .hero-video.sin-video + .reunion-col{grid-column:1/-1;max-width:560px;margin:0 auto}
+
+/* Cifras: las 3 tarjetas azules de la portada */
+.waly .cifras{flex-direction:row;max-width:none;gap:16px;margin-top:16px!important}
+.waly .cifra{flex:1;flex-direction:column;align-items:flex-start;gap:8px;border:0;border-radius:24px;padding:28px;background:linear-gradient(170deg,#4AA9F7,#1F6FE0);box-shadow:none}
+.waly .cifra-n{flex:none;color:#fff;font-weight:800;font-size:54px;line-height:1}
+.waly .cifra-n span{display:inline;font-size:22px;font-weight:800}
+.waly .cifra-t{color:#fff;font-size:17px;font-weight:700;line-height:1.35}
+.waly .cifras-nota{max-width:none;color:var(--muted2);font-size:14px}
+
+/* Secciones */
+.waly .integra-bar{background:#fff;border:0;border-top:1px solid var(--line);margin:0 auto;max-width:1200px;padding:34px 20px}
+.waly .integra-label{font-family:var(--pixel);font-weight:400;font-size:12.5px;letter-spacing:.06em;color:var(--muted2)}
+.waly .integra-logos img{filter:none;opacity:.9}
+.waly .integra-wa span{color:#25D366;opacity:1}
+.waly .procesos-section,.waly .testi-section,.waly .planes-section,.waly .ley-section{padding:76px 20px}
+.waly .procesos-title,.waly .testi-title,.waly .planes-title,.waly .ley-title{font-size:clamp(29px,3.6vw,44px)!important;letter-spacing:-.025em!important;line-height:1.1;font-weight:800!important;color:#0B1630;max-width:860px;margin-left:auto;margin-right:auto}
+.waly .procesos-sub,.waly .testi-sub,.waly .ley-sub{font-size:18px;color:var(--muted2);margin-top:12px}
+.waly .procesos{max-width:1200px;gap:16px;margin-top:40px}
+.waly .proceso{border:0;border-radius:24px;padding:26px;min-height:220px;background:var(--sky50)}
+.waly .proceso-n{font-size:20px;font-weight:800;letter-spacing:-.01em;color:inherit}
+.waly .proceso-t{font-size:15px;color:inherit;opacity:.85;margin-top:8px}
+.waly .proceso-i{background:#fff;color:#1257B8;margin-bottom:22px}
+.waly .proceso:nth-child(2){background:#2196F3;color:#fff}
+.waly .proceso:nth-child(3){background:var(--navy);color:#fff}
+.waly .proceso:nth-child(4){background:var(--yellow);color:var(--navy)}
+.waly .testi-section{background:var(--soft)}
+.waly .testi-card{border-radius:24px;border:0;box-shadow:0 20px 50px rgba(15,33,64,.09)}
+.waly .testi-play{background:rgba(255,255,255,.95);color:#1257B8}
+.waly .testi-play:hover{background:#fff}
+.waly .plazos-section{background:var(--soft);padding:0 20px 76px}
+.waly .plazos{max-width:780px;gap:16px}
+.waly .plazo{background:#fff;border:1px solid var(--line);border-radius:24px;padding:22px 24px}
+.waly .plazo-i{display:none}
+.waly .plazo-n{color:#2196F3;font-size:30px;font-weight:800}
+.waly .plazo-t{color:var(--muted2);font-size:16px}
+.waly .planes-section{background:#fff}
+.waly .planes-wrap{max-width:1200px}
+.waly .precios-nota{font-size:18px!important;font-weight:500;color:var(--muted2)}
+.waly .precio-card{border:1px solid var(--line);border-radius:24px;padding:30px 28px;box-shadow:none}
+.waly .precio-nombre{font-family:var(--pixel);font-weight:400;font-size:14px;letter-spacing:.06em;color:#2196F3}
+.waly .precio-linea{font-size:20px!important;line-height:1.25;font-weight:800;letter-spacing:-.01em}
+.waly .precio-impl{font-size:15px;font-weight:500;color:var(--muted2);line-height:1.5}
+.waly .precio-card:nth-child(2){background:var(--navy);border-color:var(--navy);box-shadow:0 30px 60px rgba(15,33,64,.25)}
+.waly .precio-card:nth-child(2) .precio-nombre{color:#5BBCFF}
+.waly .precio-card:nth-child(2) .precio-linea{color:#fff!important}
+.waly .precio-card:nth-child(2) .precio-impl{color:rgba(255,255,255,.75)}
+.waly .video-cta{background:var(--yellow)!important;color:var(--navy)!important;box-shadow:0 10px 26px rgba(255,216,74,.4)!important;font-family:var(--font);font-weight:700;border:0}
+.waly .ley-section{background:var(--soft)}
+.waly .ley-lista{gap:14px;margin-top:28px}
+.waly .ley-lista li{background:#fff;border-color:var(--line);border-radius:20px;padding:20px;font-size:15.5px}
+.waly .ley-lista i{background:var(--sky50);color:#1257B8;width:40px;height:40px;font-size:16px}
+.waly .ley-lista a{color:#1257B8}
+.waly footer{background:#fff;border-top:1px solid var(--line)}
+.waly .footer-col h4,.waly .footer-grupo summary{font-family:var(--pixel);font-weight:400;letter-spacing:.04em}
+
+@media (max-width:900px){.waly .waly-asoma{top:-52px;width:84px}.waly .reunion-col{margin-top:60px}.waly .hero-azul{padding:40px 28px 34px}}
+@media (max-width:640px){
+  .waly nav{padding:12px 14px}
+  .waly .nav-conoce{display:none}
+  .waly .hero-section{padding:0 14px 28px}
+  .waly .hero-azul{padding:34px 16px 18px;border-radius:26px}
+  .waly .hero-eyebrow{font-size:9.5px;letter-spacing:0;padding:6px 10px}
+  .waly .hero-hace{margin-bottom:22px}
+  .waly .video-frame{border-radius:16px}
+  .waly .reunion-col{margin-top:54px}
+  .waly .reunion-card{border-radius:20px}
+  .waly .cifras{flex-direction:column;max-width:none;gap:12px}
+  .waly .cifra{padding:22px}
+  .waly .cifra-n{font-size:46px}
+  .waly .procesos-section,.waly .testi-section,.waly .planes-section,.waly .ley-section{padding:56px 16px}
+  .waly .procesos{margin-top:26px;max-width:none;gap:12px}
+  .waly .proceso{min-height:0;padding:22px}
+  .waly .proceso-i{margin-bottom:14px}
+  .waly .plazos-section{padding:0 16px 56px}
+  .waly .plazos{max-width:none}
+}

@@ -476,3 +476,15 @@ errores de la página; con `?prueba` el pixel no se carga (0 pedidos a Meta).
 - Prueba: Playwright con la app interceptada (nada llegó a la app ni a Meta): localStorage con el gclid tras llegar,
   sigue en /privacidad, el cuerpo del contacto lleva `gclid`, dataLayer recibe `waly_formulario`, con `?prueba` 0
   pedidos a gtm.js.
+
+---
+
+## 10-12-2026 · La web de Waly pasó a ser la portada y el formulario vive en /reunion
+
+- **Qué cambió:** `waly.html` → `index.html` (portada) y la portada vieja → `reunion.html` (walybot.cl/reunion, fuera de Google).
+  `/waly` redirige a `/`. Los enlaces viejos `walybot.cl/#reservar` los ataja un script al principio de `index.html`.
+- **Ojo:** la portada lleva lo que sostiene Google (datos JSON-LD, canonical y las 27 guías en el pie). Si se rehace, no perderlo.
+- **Vista previa en WhatsApp/Instagram:** la imagen era SVG y esas apps no la muestran; ahora `img/og-waly.png`.
+- **waly-landing.css** viste /reunion y /metodologia igual que la portada; no toca el formulario.
+- **Call center:** solo dice lo que el agente telefónico hace hoy (contesta, resuelve dudas, toma datos, graba). No decir que
+  agenda solo por teléfono ni que llama a confirmar hasta que esté funcionando en una clínica.

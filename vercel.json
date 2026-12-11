@@ -35,6 +35,16 @@
       "permanent": true
     },
     {
+      "source": "/waly",
+      "destination": "/",
+      "permanent": false
+    },
+    {
+      "source": "/waly.html",
+      "destination": "/",
+      "permanent": false
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -49,8 +59,8 @@
   ],
   "rewrites": [
     {
-      "source": "/waly",
-      "destination": "/waly.html"
+      "source": "/reunion",
+      "destination": "/reunion.html"
     },
     {
       "source": "/index.md",
@@ -191,20 +201,20 @@
   ],
   "headers": [
     {
-      "source": "/waly",
+      "source": "/reunion",
       "headers": [
         {
           "key": "X-Robots-Tag",
-          "value": "noindex"
+          "value": "noindex, follow"
         }
       ]
     },
     {
-      "source": "/waly.html",
+      "source": "/reunion.html",
       "headers": [
         {
           "key": "X-Robots-Tag",
-          "value": "noindex"
+          "value": "noindex, follow"
         }
       ]
     },
