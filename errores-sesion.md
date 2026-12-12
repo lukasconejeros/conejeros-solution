@@ -507,3 +507,11 @@ errores de la página; con `?prueba` el pixel no se carga (0 pedidos a Meta).
   `.html` (como la enlaza todo el sitio) daba 404. Por eso Google la tenía como «descubierta, sin guardar».
 - Lección: página nueva = 4 lugares (archivo, vercel.json, sitemap.xml, enlaces), y al publicar se prueba el código de
   respuesta de TODAS las direcciones del mapa, no solo la nueva.
+
+## 11-12-2026 · Etiqueta de Google en TODAS las páginas y el gclid llega a la app
+- Faltaba en `eliminar-datos.html` (la única sin pixel): ahora las 37 páginas la tienen (fuera queda solo
+  `google990f0f0b9bafff45.html`, que es la verificación de Search Console y no se toca).
+- No hay plantilla ni script que genere las páginas: cada guía nueva se hace copiando una existente, así que trae el bloque GTM.
+  Chequeo antes de subir una página nueva: `for f in *.html; do grep -c GTM-5QHMW8PS $f; done` → 2 en cada una (head + noscript).
+- La app (whatsapp-conejeros) ya guarda el gclid entero (columnas `gclid/gbraid/wbraid` de `seguimiento_web`, 11-12): se cerró lo
+  que quedó abierto el 09-12.
