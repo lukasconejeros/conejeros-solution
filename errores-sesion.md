@@ -533,3 +533,4 @@ Pestaña (16 y 32 px) al 72 %, porque a la mitad los ojos se borran; de 48 px pa
 ## 17-12-2026 — Calendario: dos semanas para elegir y las horas las dice la app
 - Corrige lo del 16-12 (4 días): Lukas quería dos semanas abiertas. Los días siguen viniendo de la app (`DIAS_WEB`); el respaldo son 10 días de lunes a viernes.
 - Cada día se dibujan las horas que manda la app en `slots` (antes la lista fija de agenda.js): 5 que se reservan, desde las 10:30, más 2 o 3 ocupadas en horas que Lukas no atiende.
+**Forma final (15:48):** Lukas eligió el triángulo suave (forma 1) con el centro TRANSPARENTE: el blanco se notaba en la pestaña y la forma anterior se veía redonda.
