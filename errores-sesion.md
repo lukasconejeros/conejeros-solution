@@ -519,3 +519,8 @@ errores de la página; con `?prueba` el pixel no se carga (0 pedidos a Meta).
 ## 16-12-2026 · El calendario muestra solo los próximos 4 días hábiles
 - Pedido de Lukas, junto con sacar las horas ocupadas falsas (eso vive en la app). Los días los dice la app (`GET /api/agenda-web?dias=1`, con feriados);
   si no contesta, agenda.js usa los 4 hábiles desde mañana. Cambiar la cantidad = `DIAS_HABILES_WEB` en whatsapp-conejeros/src/lib/agenda-web.ts.
+
+## 17-12-2026 — El ícono de Google se veía enorme
+**Causa:** la gota llenaba el 87 % del lienzo en favicon.svg/.ico/.png, y Google lo recorta en un círculo.
+**Arreglo:** los 10 íconos con la gota al 50 % del ancho (viewBox `96.6 86 340 340`), mismas direcciones de archivo. `logo-waly.svg` (encabezado) no se tocó.
+**Regla:** todo ícono nuevo de Waly lleva la gota a la mitad del lienzo, nunca a sangre.
