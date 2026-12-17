@@ -515,3 +515,7 @@ errores de la página; con `?prueba` el pixel no se carga (0 pedidos a Meta).
   Chequeo antes de subir una página nueva: `for f in *.html; do grep -c GTM-5QHMW8PS $f; done` → 2 en cada una (head + noscript).
 - La app (whatsapp-conejeros) ya guarda el gclid entero (columnas `gclid/gbraid/wbraid` de `seguimiento_web`, 11-12): se cerró lo
   que quedó abierto el 09-12.
+
+## 16-12-2026 · El calendario muestra solo los próximos 4 días hábiles
+- Pedido de Lukas, junto con sacar las horas ocupadas falsas (eso vive en la app). Los días los dice la app (`GET /api/agenda-web?dias=1`, con feriados);
+  si no contesta, agenda.js usa los 4 hábiles desde mañana. Cambiar la cantidad = `DIAS_HABILES_WEB` en whatsapp-conejeros/src/lib/agenda-web.ts.

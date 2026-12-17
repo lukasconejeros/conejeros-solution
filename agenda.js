@@ -455,8 +455,8 @@ function formulario(op){
 
 /* ═══ CALENDARIO ═══
    calendario({contenedor, datos(), alCambiarDatos(), plan})
-   El mismo calendario de la ventana vieja: días hábiles, las 6 horas, las ocupadas que trae el GET y, hoy,
-   solo las horas que parten en 1 hora o más. «Confirmar reunión» manda la reserva a la app Conejeros. */
+   Los próximos 4 días hábiles (los dice la app, GET ?dias=1; Lukas 16-12-2026), las 6 horas, las ocupadas que trae
+   el GET y, hoy, solo las horas que parten en 1 hora o más. «Confirmar reunión» manda la reserva a la app Conejeros. */
 function calendario(op){
   const raiz=op.contenedor;
   const plan=op.plan||'General';
@@ -493,6 +493,26 @@ function calendario(op){
   const now=new Date();
   let calYear=now.getFullYear(), calMonth=now.getMonth(), selDate=null, selSlot=null;
   let busyCache={}, loadingCal=false;
+  let dias=diasDeRespaldo();
+
+  /** Si la app no contesta: los 4 días hábiles desde mañana, sin saber de feriados (la app igual los rechaza). */
+  function diasDeRespaldo(){
+    const r=[];const f=new Date();f.setHours(12,0,0,0);
+    while(r.length<4){f.setDate(f.getDate()+1);if(f.getDay()!==0&&f.getDay()!==6)r.push(toDateStr(f));}
+    return r;
+  }
+  function irAlPrimerDia(){ const [y,m]=dias[0].split('-').map(Number);calYear=y;calMonth=m-1; }
+  async function cargarDias(){
+    try{
+      const res=await fetch(`${URL_AGENDA}?dias=1`,{method:'GET'});
+      const data=await res.json();
+      if(!Array.isArray(data.dias)||!data.dias.length)return;
+      dias=data.dias;
+      if(selDate&&!dias.includes(selDate)){selDate=null;selSlot=null;updateConfirmBtn();$('agcalDateTitle').textContent='Elige una fecha';$('agcalSlotsList').innerHTML='<p class="agcal-placeholder">👆 Selecciona un día</p>';}
+      if(!selDate)irAlPrimerDia();
+      renderCal();
+    }catch(e){}
+  }
 
   function setTZ(){
     try{
@@ -520,14 +540,13 @@ function calendario(op){
     for(let d=1;d<=daysInMonth;d++){
       const date=new Date(calYear,calMonth,d);
       const ds=toDateStr(date);
-      const isPast=date<today;
       const isToday=date.getTime()===today.getTime();
-      const isWknd=date.getDay()===0||date.getDay()===6;
+      const abierto=dias.includes(ds);
       let cls='agcal-day';
-      if(isPast||isWknd) cls+=' past unavailable'; else cls+=' available';
+      cls+=abierto?' available':' past unavailable';
       if(isToday) cls+=' today';
       if(ds===selDate) cls+=' selected';
-      const attr=(!isPast&&!isWknd)?` data-dia="${ds}" role="button" tabindex="0"`:'';
+      const attr=abierto?` data-dia="${ds}" role="button" tabindex="0"`:'';
       html+=`<div class="${cls}"${attr}>${d}</div>`;
     }
     $('agcalGrid').innerHTML=html;
@@ -655,7 +674,7 @@ function calendario(op){
   $('agcalNext').addEventListener('click',()=>{calMonth++;if(calMonth>11){calMonth=0;calYear++;}renderCal();});
   $('agcalConfirmBtn').addEventListener('click',confirm);
 
-  setTZ();renderCal();pintarQuien();
+  setTZ();irAlPrimerDia();renderCal();pintarQuien();cargarDias();
 
   return {
     /** Vuelve a leer los datos guardados (después de «Cambiar mis datos»). */
