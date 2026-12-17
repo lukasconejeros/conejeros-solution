@@ -529,3 +529,7 @@ errores de la página; con `?prueba` el pixel no se carga (0 pedidos a Meta).
 Fuente única: `conejeros-lab/logo-waly-buscadores/piezas.py` (SVG) y `web.cjs` (íconos). El hoyo va relleno de blanco para que los ojos se lean sobre fondo oscuro.
 Pestaña (16 y 32 px) al 72 %, porque a la mitad los ojos se borran; de 48 px para arriba (Google, celular) a la mitad. La portada ya no ofrece el SVG como ícono: Chrome lo prefería y en la pestaña quedaba ilegible.
 **Corrección 15:26 del mismo día:** Lukas no quiere lo negro: el logo va SIN ojos en todas partes. Los ojos (celestes) salen solo en la animación final de los videos (`CierreWaly`).
+
+## 17-12-2026 — Calendario: dos semanas para elegir y las horas las dice la app
+- Corrige lo del 16-12 (4 días): Lukas quería dos semanas abiertas. Los días siguen viniendo de la app (`DIAS_WEB`); el respaldo son 10 días de lunes a viernes.
+- Cada día se dibujan las horas que manda la app en `slots` (antes la lista fija de agenda.js): 5 que se reservan, desde las 10:30, más 2 o 3 ocupadas en horas que Lukas no atiende.

@@ -16,7 +16,7 @@
 'use strict';
 
 /* La agenda del diagnóstico la lleva la app de Lukas (07-08-2026), no n8n ni Google Calendar.
-   GET ?date=YYYY-MM-DD -> {busy:[...]}, POST -> {ok, meet_link}. */
+   GET ?date=YYYY-MM-DD -> {busy:[...], slots:[{start,end,label}...]}, POST -> {ok, meet_link}. */
 const APP_BASE    = 'https://waly-conejeros.bvil2a.easypanel.host';
 const URL_AGENDA  = APP_BASE + '/api/agenda-web';
 /* El contacto (19-10-2026, 2): al apretar «Ver el video» la app guarda a la persona, le avisa a Lukas y le programa
@@ -30,13 +30,14 @@ const CLAVE_DATOS = 'waly_datos_reunion';
 const DIAS_RESPALDO = 30;
 
 const SLOTS = [
-  {start:'09:00',end:'09:45',label:'9:00 - 9:45 AM'},
   {start:'10:30',end:'11:15',label:'10:30 - 11:15 AM'},
   {start:'12:00',end:'12:45',label:'12:00 - 12:45 PM'},
   {start:'14:00',end:'14:45',label:'2:00 - 2:45 PM'},
   {start:'15:00',end:'15:45',label:'3:00 - 3:45 PM'},
   {start:'18:30',end:'19:15',label:'6:30 - 7:15 PM'}
-]; /* 17-11-2026, Lukas: salen 16:30 y 18:00 (de 16 a 18 ve a su bebé), entran 14:00 y 18:30. Igual que SLOTS_WEB de la app. */
+]; /* 17-11-2026, Lukas: salen 16:30 y 18:00 (de 16 a 18 ve a su bebé), entran 14:00 y 18:30. Igual que SLOTS_WEB de la app.
+      17-12-2026, Lukas: sale 9:00 («de las 10:30 en adelante»). Estas 5 son el respaldo: cada día manda lo que diga la app
+      (GET ?date=), que suma 2 o 3 horas en que Lukas no atiende y las trae ocupadas. */
 const MONTHS = ['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
 const DOW    = ['Lu','Ma','Mi','Ju','Vi','Sá','Do'];
 
@@ -455,8 +456,8 @@ function formulario(op){
 
 /* ═══ CALENDARIO ═══
    calendario({contenedor, datos(), alCambiarDatos(), plan})
-   Los próximos 4 días hábiles (los dice la app, GET ?dias=1; Lukas 16-12-2026), las 6 horas, las ocupadas que trae
-   el GET y, hoy, solo las horas que parten en 1 hora o más. «Confirmar reunión» manda la reserva a la app Conejeros. */
+   Las próximas dos semanas de lunes a viernes (los días los dice la app, GET ?dias=1; Lukas 17-12-2026), las horas y
+   las ocupadas que trae el GET y, hoy, solo las horas que parten en 1 hora o más. «Confirmar reunión» manda la reserva a la app Conejeros. */
 function calendario(op){
   const raiz=op.contenedor;
   const plan=op.plan||'General';
@@ -492,13 +493,13 @@ function calendario(op){
   const $=id=>raiz.querySelector('#'+id);
   const now=new Date();
   let calYear=now.getFullYear(), calMonth=now.getMonth(), selDate=null, selSlot=null;
-  let busyCache={}, loadingCal=false;
+  let busyCache={}, slotsCache={}, loadingCal=false;
   let dias=diasDeRespaldo();
 
-  /** Si la app no contesta: los 4 días hábiles desde mañana, sin saber de feriados (la app igual los rechaza). */
+  /** Si la app no contesta: dos semanas de lunes a viernes desde mañana, sin saber de feriados (la app igual los rechaza). */
   function diasDeRespaldo(){
     const r=[];const f=new Date();f.setHours(12,0,0,0);
-    while(r.length<4){f.setDate(f.getDate()+1);if(f.getDay()!==0&&f.getDay()!==6)r.push(toDateStr(f));}
+    while(r.length<10){f.setDate(f.getDate()+1);if(f.getDay()!==0&&f.getDay()!==6)r.push(toDateStr(f));}
     return r;
   }
   function irAlPrimerDia(){ const [y,m]=dias[0].split('-').map(Number);calYear=y;calMonth=m-1; }
@@ -568,6 +569,7 @@ function calendario(op){
       const res=await fetch(`${URL_AGENDA}?date=${ds}`,{method:'GET'});
       const data=await res.json();
       busyCache[ds]=Array.isArray(data)?data:(data.busy||data.occupied||[]);
+      if(Array.isArray(data.slots)&&data.slots.length) slotsCache[ds]=data.slots;
     }catch(e){busyCache[ds]=[];}
     loadingCal=false;
     // Si mientras cargaba eligió otro día, se pintan las horas del día que quedó elegido.
@@ -584,14 +586,14 @@ function calendario(op){
   function renderSlots(ds){
     const busy=busyCache[ds]||[];
     let html='';
-    SLOTS.forEach(s=>{
+    (slotsCache[ds]||SLOTS).forEach(s=>{
       const isBusy=busy.includes(s.start)||yaPaso(ds,s.start);
       const isSel=s.start===selSlot;
       let cls='agcal-slot';
       if(isBusy) cls+=' slot-busy'; else if(isSel) cls+=' slot-sel';
       const badge=isBusy?`<span class="agcal-slot-badge">Ocupado</span>`:(isSel?`<span class="agcal-slot-badge">✓</span>`:'');
       const attr=isBusy?'':` data-hora="${s.start}" role="button" tabindex="0"`;
-      html+=`<div class="${cls}"${attr}><span>${s.label}</span>${badge}</div>`;
+      html+=`<div class="${cls}"${attr}><span>${esc(s.label)}</span>${badge}</div>`;
     });
     $('agcalSlotsList').innerHTML=html||`<p class="agcal-placeholder">Sin disponibilidad</p>`;
   }
