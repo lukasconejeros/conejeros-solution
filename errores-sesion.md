@@ -528,3 +528,4 @@ errores de la página; con `?prueba` el pixel no se carga (0 pedidos a Meta).
 ## 17-12-2026 — Logo nuevo: anillo fino con los ojos del robotito
 Fuente única: `conejeros-lab/logo-waly-buscadores/piezas.py` (SVG) y `web.cjs` (íconos). El hoyo va relleno de blanco para que los ojos se lean sobre fondo oscuro.
 Pestaña (16 y 32 px) al 72 %, porque a la mitad los ojos se borran; de 48 px para arriba (Google, celular) a la mitad. La portada ya no ofrece el SVG como ícono: Chrome lo prefería y en la pestaña quedaba ilegible.
+**Corrección 15:26 del mismo día:** Lukas no quiere lo negro: el logo va SIN ojos en todas partes. Los ojos (celestes) salen solo en la animación final de los videos (`CierreWaly`).
