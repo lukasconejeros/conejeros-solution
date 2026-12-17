@@ -524,3 +524,7 @@ errores de la página; con `?prueba` el pixel no se carga (0 pedidos a Meta).
 **Causa:** la gota llenaba el 87 % del lienzo en favicon.svg/.ico/.png, y Google lo recorta en un círculo.
 **Arreglo:** los 10 íconos con la gota al 50 % del ancho (viewBox `96.6 86 340 340`), mismas direcciones de archivo. `logo-waly.svg` (encabezado) no se tocó.
 **Regla:** todo ícono nuevo de Waly lleva la gota a la mitad del lienzo, nunca a sangre.
+
+## 17-12-2026 — Logo nuevo: anillo fino con los ojos del robotito
+Fuente única: `conejeros-lab/logo-waly-buscadores/piezas.py` (SVG) y `web.cjs` (íconos). El hoyo va relleno de blanco para que los ojos se lean sobre fondo oscuro.
+Pestaña (16 y 32 px) al 72 %, porque a la mitad los ojos se borran; de 48 px para arriba (Google, celular) a la mitad. La portada ya no ofrece el SVG como ícono: Chrome lo prefería y en la pestaña quedaba ilegible.
