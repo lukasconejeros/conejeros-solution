@@ -534,3 +534,7 @@ Pestaña (16 y 32 px) al 72 %, porque a la mitad los ojos se borran; de 48 px pa
 - Corrige lo del 16-12 (4 días): Lukas quería dos semanas abiertas. Los días siguen viniendo de la app (`DIAS_WEB`); el respaldo son 10 días de lunes a viernes.
 - Cada día se dibujan las horas que manda la app en `slots` (antes la lista fija de agenda.js): 5 que se reservan, desde las 10:30, más 2 o 3 ocupadas en horas que Lukas no atiende.
 **Forma final (15:48):** Lukas eligió el triángulo suave (forma 1) con el centro TRANSPARENTE: el blanco se notaba en la pestaña y la forma anterior se veía redonda.
+
+## 18-12-2026 · Página nueva daba 404 sin .html
+- Error: se agregó waly-vs-alexia-agendapro.html (sitemap y pie de 30 guías) pero /waly-vs-alexia-agendapro daba 404: cada página necesita su rewrite en vercel.json (no hay cleanUrls).
+- Arreglo: rewrite agregado (ea759c9). Regla: página nueva = html + vercel.json + sitemap + pies, y probar la URL limpia con curl antes de avisar a IndexNow.
