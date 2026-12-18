@@ -538,3 +538,7 @@ Pestaña (16 y 32 px) al 72 %, porque a la mitad los ojos se borran; de 48 px pa
 ## 18-12-2026 · Página nueva daba 404 sin .html
 - Error: se agregó waly-vs-alexia-agendapro.html (sitemap y pie de 30 guías) pero /waly-vs-alexia-agendapro daba 404: cada página necesita su rewrite en vercel.json (no hay cleanUrls).
 - Arreglo: rewrite agregado (ea759c9). Regla: página nueva = html + vercel.json + sitemap + pies, y probar la URL limpia con curl antes de avisar a IndexNow.
+
+## 18-12-2026 · Google mostraba la foto del robot viejo con franjas grises, y «chatbot clínicas» sin aparecer
+- Foto: og:image era 1200x630 con el robot pixelado; Google la mete en un cuadrado con franjas. Ahora img/waly-cuadrada.png (1200x1200, todo lo importante en la franja central para que el recorte de Facebook/WhatsApp no corte nada) + primaryImageOfPage en la portada. Las 31 guías usaban og-image.svg, formato que las redes no leen.
+- Chatbot: medido el 18-12, puesto 81 a 98, 12 de 35 páginas «rastreada, no indexada» (incluida chatbot-clinica-dental-chile) y ninguna página apuntaba a «chatbot para clínicas». Se reescribió bot-whatsapp-clinica-medica-chile (ya indexada) y no se creó otra, para no competir entre páginas propias.

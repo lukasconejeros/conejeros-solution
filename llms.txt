@@ -122,7 +122,7 @@ frecuentes.
 
 ### Clínicas médicas y centros médicos
 
-- **Bot de WhatsApp con IA para clínicas y centros médicos**: qué hace, qué no hace y con qué sistemas se conecta:
+- **Chatbot para clínicas y centros médicos en Chile**: tipos, qué tiene que hacer, qué preguntar antes de contratar y con qué sistemas se conecta:
   https://walybot.cl/bot-whatsapp-clinica-medica-chile
 - **Agendar consultas médicas por WhatsApp con Reservo**, contra la disponibilidad real por profesional:
   https://walybot.cl/agendar-consultas-medicas-whatsapp-reservo
