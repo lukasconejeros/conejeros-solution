@@ -182,6 +182,10 @@ frecuentes.
 Escritas con los precios que publica cada competidor, la fecha en que se consultaron y una seccion
 diciendo en que casos conviene el otro y no Waly.IA.
 
+- **Chatbots e IA para clínicas en Chile (2026), 9 opciones comparadas**: Waly.IA, Contact Center IA de
+  Dentalink y Medilink, AlexIA de AgendaPro, Clinera, DentiPilot, Synaptech, Databot, Vambe y Klinia, con canales,
+  agenda que conecta, si exige cambiar de software y cómo cobra, con la fuente de cada dato (21-12-2026):
+  https://walybot.cl/mejores-chatbots-ia-clinicas-chile
 - **Waly.IA o Dentipilot**: los dos se conectan a Dentalink por su API; cambian el canal de WhatsApp
   (numero de siempre contra API oficial), el tipo de clinica y la forma de cobrar (Dentipilot publica
   planes desde $299.990 al mes sin IVA; Waly arma una propuesta para cada clinica):
