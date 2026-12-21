@@ -1,7 +1,7 @@
 # Waly.IA
 
 > Automatización con inteligencia artificial para clínicas dentales, médicas y estéticas en Chile.
-> Un asistente de IA que responde a los pacientes en WhatsApp, Instagram y Facebook, también de noche y los fines de semana,
+> Un asistente de IA que responde a los pacientes en WhatsApp, Instagram y Facebook las 24 horas,
 > agenda y cancela citas directamente en el software de gestión de la clínica, envía recordatorios
 > y hace seguimiento a los pacientes que no llegaron a agendar.
 
@@ -21,7 +21,7 @@ Primer paso: reunión de diagnóstico gratuita de 45 minutos por videollamada, s
 
 ## Qué hace el asistente
 
-- Responde conversaciones en WhatsApp, Instagram y Facebook Messenger, también de noche y los fines de semana, con el contexto de la
+- Responde conversaciones en WhatsApp, Instagram y Facebook Messenger, 24/7, con el contexto de la
   clínica: precios, preguntas frecuentes, convenios y ubicación.
 - Entiende las fotos y los audios que manda el paciente y le responde (IA multimodal).
 - Agenda, cancela y reagenda citas de forma automática, sincronizado con el calendario de la clínica,
@@ -49,7 +49,7 @@ con la IA incluida: no hay cobros por uso.
 
 Lo que puede incluir, según lo que necesite cada clínica:
 
-- **Asistente de IA en WhatsApp:** chatbot conversacional que también contesta de noche y los fines de semana, IA multimodal (fotos y audios),
+- **Asistente de IA en WhatsApp:** chatbot conversacional 24/7, IA multimodal (fotos y audios),
   agendamiento y cancelación automática, derivación automática a una persona, kill-switch,
   seguimiento a leads y métricas.
 - **Recordatorios y seguimiento:** el día antes y el mismo día de la cita, pestaña de Llamadas en el
