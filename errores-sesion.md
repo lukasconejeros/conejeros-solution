@@ -549,3 +549,9 @@ Pestaña (16 y 32 px) al 72 %, porque a la mitad los ojos se borran; de 48 px pa
 - Hecho el mismo día: las 3 comparaciones (Clinera, DentiPilot, Contact Center de Dentalink) se pusieron al día con la fecha 21-12-2026 y dateModified en su JSON-LD; «24/7» y «24 horas» salieron de las 10 páginas y de llms.txt (el bot calla de 3 a 7 AM en una clínica). Error evitado: el script de reemplazos convertía el salto de línea solo en el texto nuevo, así que un texto viejo con salto no calzaba en el archivo CRLF; el conteo esperado por reemplazo lo atajó. Queda fuera, sin tocar: «al tiro» en bot-whatsapp-clinica-medica-chile, «a cualquier hora» en consultas-examenes y «La mejor IA» en index y reunion.
 
 - 21-12 18:35 ERROR: se sacó el «24/7» por una nota vieja (sept, «Medifis calla de 3 a 7»). Lukas confirmó que Waly SÍ contesta toda la noche; revertido en cff6758. Antes de quitar una promesa del sitio, preguntar si sigue siendo cierta.
+
+## 22-12-2026 · Página del estudio de las 55 clínicas (/estudio-whatsapp-clinicas-dentales-chile)
+- Idea del agente de marca, aprobada por Lukas. Números re-contados el mismo día con `video-experimento/scripts/analisis.cjs`: iguales al análisis del 20-10.
+- Acierto: el agente decía «clínicas de Santiago»; eran 47 de Santiago y 8 de regiones. El «17 de 28 automáticos» del análisis no sale del script y quedó fuera; se usó «19 automáticos, ninguno dio precio de noche», que sí.
+- Lección: el repo local `main` seguía divergido (8 adelante, 257 atrás). Se trabajó en el worktree `~/wt-estudio-55` desde `origin/main`.
+- Pruebas: Edge 390/360/1366 sin desborde ni errores; en vivo 200 y las 37 direcciones del mapa en 200; aviso a IndexNow.
