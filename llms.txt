@@ -177,6 +177,14 @@ frecuentes.
   (vigencia 1 de diciembre de 2026):
   https://walybot.cl/ley-21719-datos-pacientes-whatsapp-clinica
 
+### Estudio propio
+
+- **Le escribimos de noche a 55 clínicas dentales de Chile (octubre 2026)**: misma pregunta por WhatsApp
+  (precio de una limpieza y hora esta semana). Solo 8 dieron el precio esa noche y 7 de esas 8 eran una IA; 19
+  contestaron con un mensaje automático sin precio; la mitad de los mensajes nocturnos esperó más de 11,4 horas a
+  una persona; precios informados de $15.990 a $63.000. Con método y límites del estudio:
+  https://walybot.cl/estudio-whatsapp-clinicas-dentales-chile
+
 ### Comparaciones con otros proveedores
 
 Escritas con los precios que publica cada competidor, la fecha en que se consultaron y una seccion
