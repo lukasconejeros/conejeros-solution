@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<!-- Google Tag Manager (09-12-2026, cuenta Google Ads 513-478-4342). Lo más arriba posible, como pide Google.
+     En modo prueba (?prueba o waly_prueba en este navegador, ver más abajo) no carga, igual que el pixel de Meta. -->
+<script>(function(){var t=false;try{var q=new URLSearchParams(location.search);if(q.has('prueba'))t=q.get('prueba')!=='0';else t=localStorage.getItem('waly_prueba')==='1';}catch(e){}
+if(t)return;
+(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-5QHMW8PS');})();</script>
+<!-- End Google Tag Manager -->
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Calculadora: cuánta plata pierde tu clínica por WhatsApp</title>
+<meta name="description" content="Calculadora gratis: pon los mensajes que recibe tu clínica y mira cuántos pacientes y cuánta plata pierdes al mes por los que nadie alcanza a contestar.">
+<link rel="canonical" href="https://walybot.cl/calculadora-pacientes-perdidos-clinica">
+<link rel="alternate" type="text/markdown" href="/llms.txt" title="Resumen para agentes de IA">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://walybot.cl/calculadora-pacientes-perdidos-clinica">
+<meta property="og:title" content="¿Cuánta plata pierde tu clínica por los mensajes que no alcanza a contestar?">
+<meta property="og:description" content="Calculadora gratis: pon los mensajes que recibe tu clínica y mira cuántos pacientes y cuánta plata pierdes al mes por los que nadie alcanza a contestar.">
+<meta property="og:image" content="https://walybot.cl/img/waly-cuadrada.png">
+<meta property="og:locale" content="es_CL">
+<meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Silkscreen:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* Estilo Waly (09-12-2026): mismo look que walybot.cl/waly — fondo blanco, azul y marino, amarillo, letra Plus Jakarta Sans y pixel Silkscreen. Las 30 guías comparten este bloque. */
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--navy:#0F2140;--ink:#0B1630;--blue:#2196F3;--blue6:#1976D2;--blue7:#1257B8;--sky:#5BBCFF;--sky50:#EEF6FF;--sky100:#DCEBFF;
+--yellow:#FFD84A;--green:#16A34A;--danger:#E5484D;--muted:#53627D;--txt2:#33425E;--line:#E3EAF5;--soft:#F5F8FE;
+--font:'Plus Jakarta Sans',system-ui,-apple-system,'Segoe UI',sans-serif;--pixel:'Silkscreen',monospace}
+body{background:#fff;color:var(--ink);font-family:var(--font);font-size:17px;line-height:1.7;-webkit-font-smoothing:antialiased}
+.wrap{max-width:800px;margin:0 auto;padding:0 22px}
+a{color:var(--blue6);text-decoration:none;font-weight:600}
+a:hover{text-decoration:underline}
+header.top{position:sticky;top:12px;z-index:50;margin:12px 0 0}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;max-width:1100px;background:rgba(255,255,255,.9);
+backdrop-filter:blur(14px);border:1px solid rgba(15,33,64,.08);border-radius:18px;box-shadow:0 8px 30px rgba(15,33,64,.08);padding:0 10px 0 20px;width:calc(100% - 28px)}
+.logo{display:flex;align-items:center;gap:6px;font-weight:800;font-size:18px;line-height:1;letter-spacing:-.02em;color:#0F172A}
+.logo:hover{text-decoration:none}
+.logo img{width:14px;height:14px;flex:none}
+.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--blue);color:#fff;font-weight:700;padding:12px 20px;border-radius:14px;font-size:.94rem;box-shadow:0 8px 20px rgba(33,150,243,.28);transition:transform .2s ease}
+.btn:hover{text-decoration:none;transform:translateY(-1px)}
+.btn-l{padding:15px 30px;font-size:1.03rem;background:var(--yellow);color:var(--navy);box-shadow:0 10px 24px rgba(255,216,74,.35)}
+.miga{font-family:var(--pixel);font-size:.68rem;letter-spacing:.06em;color:var(--blue);padding:34px 0 0;text-transform:uppercase}
+.miga a{color:var(--blue);font-weight:400}
+h1{font-size:2.5rem;line-height:1.08;letter-spacing:-.035em;font-weight:800;margin:14px 0 18px;color:var(--ink)}
+h2{font-size:1.55rem;line-height:1.2;letter-spacing:-.025em;font-weight:800;margin:48px 0 12px;color:var(--ink)}
+h3{font-size:1.12rem;font-weight:800;letter-spacing:-.01em;margin:26px 0 6px;color:var(--ink)}
+p{margin:13px 0;color:var(--txt2)}
+strong{color:var(--ink);font-weight:700}
+.lede{font-size:1.15rem;color:var(--ink);background:var(--sky50);border-radius:20px;padding:20px 24px;margin:22px 0 30px}
+ul,ol{margin:14px 0 14px 22px;color:var(--txt2)}
+li{margin:9px 0}
+li::marker{color:var(--blue)}
+.tabla{overflow-x:auto;margin:22px 0;border:1px solid var(--line);border-radius:18px}
+table{width:100%;border-collapse:collapse;font-size:.95rem;min-width:520px}
+th,td{padding:12px 16px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:var(--pixel);font-size:.66rem;letter-spacing:.06em;color:var(--blue7);font-weight:400;background:var(--sky50);text-transform:uppercase}
+td{color:var(--txt2)}
+tr:last-child td{border-bottom:none}
+.si{color:var(--green);font-weight:700}
+.no{color:var(--danger);font-weight:700}
+.caja{background:var(--soft);border:1px solid var(--line);border-radius:20px;padding:20px 24px;margin:24px 0}
+.caja h3{margin-top:0}
+.precio{background:var(--sky50);border:1px solid var(--sky100);border-radius:20px;padding:24px;margin:26px 0}
+.precio .n{font-size:1.5rem;font-weight:800;letter-spacing:-.03em;color:var(--ink);display:block;margin-bottom:2px}
+.precio .p{margin:6px 0 0;font-size:.95rem}
+.faq details{border-bottom:1px solid var(--line);padding:2px 0}
+.faq summary{cursor:pointer;padding:16px 0;font-weight:700;color:var(--ink);font-size:1.02rem;list-style:none;display:flex;justify-content:space-between;gap:14px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';color:var(--blue);font-weight:800;flex:none}
+.faq details[open] summary::after{content:'\2212'}
+.faq details p{margin:0 0 16px}
+.cierre{background:var(--blue);background:linear-gradient(160deg,#2B9BF4,#1257B8);color:#fff;border-radius:26px;padding:38px 28px;margin:52px 0 10px;text-align:center}
+.cierre h2{border:none;padding:0;margin:0 0 10px;font-size:1.7rem;color:#fff}
+.cierre p{margin:0 auto 22px;max-width:52ch;color:rgba(255,255,255,.88)}
+.cierre strong{color:#fff}
+footer.pie{border-top:1px solid var(--line);margin-top:56px;padding:34px 0 46px;font-size:.9rem;background:var(--soft)}
+footer.pie h4{font-family:var(--pixel);font-size:.68rem;letter-spacing:.06em;color:var(--blue);margin-bottom:10px;font-weight:400;text-transform:uppercase}
+.otras{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:8px 26px;margin-bottom:26px}
+.otras a{color:var(--txt2);font-size:.92rem;display:block;padding:3px 0;font-weight:500}
+.otras a:hover{color:var(--blue6)}
+.legal{color:var(--muted);font-size:.85rem;border-top:1px solid var(--line);padding-top:18px}
+@media(max-width:640px){body{font-size:16px}h1{font-size:1.9rem}h2{font-size:1.3rem}.lede{font-size:1.04rem;padding:16px 18px}.top .btn{padding:10px 14px;font-size:.86rem}}
+.fecha{font-size:.9rem;color:var(--muted);margin:-6px 0 0}
+.nota{font-size:.9rem;color:var(--muted)}
+.cifras{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin:8px 0 10px}
+.cifra{background:var(--sky50);border:1px solid var(--sky100);border-radius:18px;padding:16px 18px;font-size:.93rem;color:var(--txt2);line-height:1.45}
+.cifra .n{display:block;font-size:1.7rem;font-weight:800;letter-spacing:-.03em;color:var(--blue7);margin-bottom:4px}
+/* Calculadora */
+.calc{margin:26px 0 8px}
+.calc form{display:grid;grid-template-columns:1fr 1fr;gap:16px;background:var(--soft);border:1px solid var(--line);border-radius:24px;padding:22px}
+.campo{min-width:0;display:flex;flex-direction:column}
+.campo.ancho{grid-column:1/-1}
+.campo label{font-weight:700;color:var(--ink);font-size:1rem;line-height:1.35;margin-bottom:8px;flex:1}
+.entrada{position:relative;display:flex;align-items:center}
+.entrada input{width:100%;min-width:0;height:60px;border:2px solid var(--line);border-radius:16px;background:#fff;color:var(--ink);font-family:var(--font);font-size:1.5rem;font-weight:800;letter-spacing:-.02em;padding:0 46px 0 18px;-webkit-appearance:none;appearance:none}
+.entrada input.con-izq{padding-left:40px}
+.entrada input:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 4px rgba(33,150,243,.16)}
+.uni{position:absolute;right:18px;font-weight:800;font-size:1.2rem;color:var(--muted);pointer-events:none}
+.uni.izq{right:auto;left:18px}
+.ayuda{font-size:.86rem;line-height:1.5;color:var(--muted);margin:8px 0 0}
+.tag{display:inline-block;font-family:var(--pixel);font-size:.6rem;letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:999px;margin-right:4px;vertical-align:1px;white-space:nowrap}
+.tag.dato{background:#DCFCE7;color:#166534}
+.tag.sup{background:#FEF3C7;color:#92400E}
+.resultado{background:var(--navy);color:#fff;border-radius:24px;padding:26px 22px;margin:16px 0 10px;text-align:center}
+.r-tit{color:rgba(255,255,255,.85);margin:0 0 14px;font-weight:600}
+.r-fila{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.r-caja{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:18px;padding:16px 10px;min-width:0}
+.r-caja.grande{grid-column:1/-1;background:rgba(255,216,74,.12);border-color:rgba(255,216,74,.4)}
+.r-n{display:block;font-size:2.1rem;line-height:1.1;font-weight:800;letter-spacing:-.03em;color:#fff;overflow-wrap:anywhere}
+.r-caja.grande .r-n{font-size:3rem;color:var(--yellow)}
+.r-t{display:block;font-size:.95rem;color:rgba(255,255,255,.8);margin-top:4px}
+.r-nota{font-size:.85rem;color:rgba(255,255,255,.65);margin:14px 0 18px}
+.r-botones{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;align-items:center}
+.btn-sec{font-family:var(--font);font-size:1rem;font-weight:700;color:#fff;background:transparent;border:2px solid rgba(255,255,255,.4);border-radius:14px;padding:13px 22px;cursor:pointer}
+.btn-sec:hover{border-color:#fff}
+.r-aviso{font-size:.88rem;color:var(--yellow);margin:10px 0 0;min-height:1.3em;overflow-wrap:anywhere}
+.privado{text-align:center}
+.formula p{margin:8px 0}
+.pasos li{margin:10px 0}
+.lista-origen{list-style:none;margin-left:0}
+.lista-origen li{background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:14px 16px;margin:10px 0}
+.cierre-wa{margin:18px auto 0 !important;font-size:.95rem}
+.cierre-wa a{color:#fff;text-decoration:underline}
+@media(max-width:640px){.calc form{grid-template-columns:1fr;padding:16px;border-radius:20px}.resultado{padding:22px 14px}.r-n{font-size:1.6rem}.r-caja.grande .r-n{font-size:2.2rem}.r-botones .btn,.btn-sec{width:100%}}
+</style>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "WebApplication",
+ "name": "Calculadora de pacientes perdidos por mensajes sin contestar",
+ "url": "https://walybot.cl/calculadora-pacientes-perdidos-clinica",
+ "description": "Calculadora gratis: pon los mensajes que recibe tu clínica y mira cuántos pacientes y cuánta plata pierdes al mes por los que nadie alcanza a contestar.",
+ "applicationCategory": "BusinessApplication",
+ "operatingSystem": "Cualquiera (funciona en el navegador)",
+ "browserRequirements": "Requiere JavaScript",
+ "inLanguage": "es-CL",
+ "isAccessibleForFree": true,
+ "image": "https://walybot.cl/img/waly-cuadrada.png",
+ "datePublished": "2026-12-23",
+ "dateModified": "2026-12-23",
+ "offers": {
+  "@type": "Offer",
+  "price": "0",
+  "priceCurrency": "CLP"
+ },
+ "audience": {
+  "@type": "BusinessAudience",
+  "audienceType": "Dueños de clínicas dentales, médicas y estéticas de Chile"
+ },
+ "author": {
+  "@type": "Organization",
+  "name": "Waly.IA",
+  "url": "https://walybot.cl/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "Waly.IA",
+  "url": "https://walybot.cl/"
+ },
+ "isBasedOn": [
+  "https://walybot.cl/estudio-pacientes-clinica-cerrada",
+  "https://walybot.cl/estudio-whatsapp-clinicas-dentales-chile"
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "FAQPage",
+ "mainEntity": [
+  {
+   "@type": "Question",
+   "name": "¿Cómo se calcula cuánta plata pierde una clínica por los mensajes que no contesta?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Multiplica los mensajes nuevos al día por 30 días, por la parte que llega con la clínica cerrada, por la parte que no recibe respuesta a tiempo y se va a otra clínica, y por la parte que habría agendado. Eso da los pacientes perdidos al mes. Multiplícalo por el valor promedio de una primera atención y tienes la plata perdida al mes. Por 12, la del año. Ejemplo: 20 mensajes al día, 27 % con la clínica cerrada, 20 % que se va, 30 % que habría agendado y $40.000 por atención dan 9,7 pacientes y $388.800 al mes, o $4.665.600 al año."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Qué parte de los mensajes de pacientes llega con la clínica cerrada?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "En un estudio de Waly.IA con 4 centros de salud de Chile, del 23 de noviembre al 20 de diciembre de 2026, 848 de las 3.104 conversaciones que inició un paciente (27,3 %) empezaron con la clínica cerrada. Según el centro, fue entre 15,6 % y 50,8 %. Los cuatro centros son clientes de Waly.IA, no una muestra de todas las clínicas de Chile."
+   }
+  },
+  {
+   "@type": "Question",
+   "name": "¿Los números de la calculadora son reales o son supuestos?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Solo uno es un dato medido: el 27 % de conversaciones que llega con la clínica cerrada, que sale del estudio de Waly.IA en 4 centros de salud de Chile. El 20 % de pacientes que se va a otra clínica y el 30 % que termina agendando son supuestos de partida, y los mensajes al día y el valor de la atención son ejemplos. Todos se pueden cambiar por los números de tu clínica. El resultado es una estimación, no una medición."
+   }
+  }
+ ]
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "Waly.IA",
+   "item": "https://walybot.cl/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "Calculadora: pacientes perdidos por mensajes sin contestar",
+   "item": "https://walybot.cl/calculadora-pacientes-perdidos-clinica"
+  }
+ ]
+}
+</script>
+</head>
+<body>
+<!-- Google Tag Manager (noscript) -->
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5QHMW8PS" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+<!-- End Google Tag Manager (noscript) -->
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="/" aria-label="Waly, inicio">Waly<img src="/logo-waly.svg" alt="" width="14" height="14"></a>
+    <a class="btn" href="/reunion#reservar">Agenda una reunión</a>
+  </div>
+</header>
+
+<main class="wrap">
+<!-- Calculadora de Waly.IA (publicada el 23-12-2026). La cuenta se hace en el navegador: no se manda ni se guarda nada.
+     Solo 2 números salen de nuestros estudios (27 % con la clínica cerrada; datos de contexto del estudio de 55 clínicas).
+     Todo lo demás (mensajes al día, % que se va, % que agenda, valor de la atención) es SUPUESTO editable y así va marcado.
+     Si se cambia un valor por defecto, cambiar también el ejemplo escrito en el HTML (resultado, pasos, FAQ y schema). -->
+  <nav class="miga" aria-label="Ruta"><a href="/">Waly.IA</a> › Calculadora: pacientes perdidos por mensajes sin contestar</nav>
+  <h1>¿Cuánta plata pierde tu clínica por los mensajes que no alcanza a contestar?</h1>
+<p class="fecha">Calculadora gratis de Waly.IA · para clínicas dentales, médicas y estéticas de Chile · publicada el 23 de diciembre de 2026</p>
+<p class="lede">Pon los números de tu clínica y mira <strong>cuántos pacientes y cuánta plata se te van al mes</strong> por los mensajes que llegan con la clínica cerrada y nadie alcanza a contestar a tiempo. Un número sale de nuestro estudio. Los otros son supuestos: <strong>cámbialos por los tuyos</strong>.</p>
+
+<section class="calc" id="calculadora" aria-label="Calculadora de pacientes perdidos">
+<form id="calcForm" onsubmit="return false" novalidate>
+  <div class="campo">
+    <label for="cMensajes">1. Mensajes nuevos de pacientes al día</label>
+    <div class="entrada"><input id="cMensajes" type="text" inputmode="numeric" autocomplete="off" value="20" maxlength="6" aria-describedby="aMensajes"></div>
+    <p class="ayuda" id="aMensajes"><span class="tag sup">Ejemplo</span> Personas que te escriben por primera vez o por algo nuevo, sumando WhatsApp e Instagram. Pon tu promedio diario.</p>
+  </div>
+  <div class="campo">
+    <label for="cCerrada">2. ¿Qué parte llega con la clínica cerrada?</label>
+    <div class="entrada"><input id="cCerrada" type="text" inputmode="decimal" autocomplete="off" value="27" maxlength="5" aria-describedby="aCerrada"><span class="uni">%</span></div>
+    <p class="ayuda" id="aCerrada"><span class="tag dato">Dato medido</span> En <a href="/estudio-pacientes-clinica-cerrada">nuestro estudio</a>, 848 de 3.104 conversaciones (27&nbsp;%) empezaron con la clínica cerrada. Según el centro, fue entre 15,6&nbsp;% y 50,8&nbsp;%.</p>
+  </div>
+  <div class="campo">
+    <label for="cSeVa">3. De esos, ¿cuántos no reciben respuesta a tiempo y se van a otra clínica?</label>
+    <div class="entrada"><input id="cSeVa" type="text" inputmode="decimal" autocomplete="off" value="20" maxlength="5" aria-describedby="aSeVa"><span class="uni">%</span></div>
+    <p class="ayuda" id="aSeVa"><span class="tag sup">Supuesto</span> No lo hemos medido. Partimos con 20&nbsp;%, que es conservador: 1 de cada 5. Ajústalo a lo que ves en tu clínica.</p>
+  </div>
+  <div class="campo">
+    <label for="cAgenda">4. Cuando contestas a tiempo, ¿cuántos terminan agendando?</label>
+    <div class="entrada"><input id="cAgenda" type="text" inputmode="decimal" autocomplete="off" value="30" maxlength="5" aria-describedby="aAgenda"><span class="uni">%</span></div>
+    <p class="ayuda" id="aAgenda"><span class="tag sup">Supuesto</span> Partimos con 30&nbsp;%: 3 de cada 10 conversaciones terminan en una hora agendada. Si conoces tu número, ponlo.</p>
+  </div>
+  <div class="campo ancho">
+    <label for="cValor">5. Valor promedio de una primera atención o tratamiento</label>
+    <div class="entrada"><span class="uni izq">$</span><input id="cValor" class="con-izq" type="text" inputmode="numeric" autocomplete="off" value="40.000" maxlength="11" aria-describedby="aValor"></div>
+    <p class="ayuda" id="aValor"><span class="tag sup">Ejemplo</span> En pesos chilenos. Pon lo que deja en promedio un paciente nuevo en su primera atención o tratamiento.</p>
+  </div>
+</form>
+
+<div class="resultado" id="resultado" role="status" aria-live="polite">
+  <p class="r-tit">Con estos números, tu clínica pierde</p>
+  <div class="r-fila">
+    <div class="r-caja"><span class="r-n" id="rPacientes">9,7</span><span class="r-t">pacientes al mes</span></div>
+    <div class="r-caja"><span class="r-n" id="rMes">$388.800</span><span class="r-t">al mes</span></div>
+    <div class="r-caja grande"><span class="r-n" id="rAnio">$4.665.600</span><span class="r-t">al año</span></div>
+  </div>
+  <p class="r-nota">Es una estimación con tus supuestos, no una medición.</p>
+  <div class="r-botones">
+    <a class="btn btn-l" href="/reunion#reservar">Agenda una reunión</a>
+    <button type="button" class="btn-sec" id="btnCompartir">Compartir la calculadora</button>
+  </div>
+  <p class="r-aviso" id="avisoCompartir" aria-live="polite"></p>
+</div>
+<p class="nota privado">Lo que escribes no sale de tu teléfono ni de tu computador. La cuenta se hace aquí mismo, en tu navegador, y no guardamos nada.</p>
+</section>
+
+<h2>De dónde sale la cuenta</h2>
+<p>La fórmula, en palabras:</p>
+<div class="caja formula">
+<p><strong>Pacientes perdidos al mes</strong> = mensajes nuevos al día × 30 días × la parte que llega con la clínica cerrada × la parte que no recibe respuesta a tiempo y se va × la parte que habría agendado.</p>
+<p><strong>Plata perdida al mes</strong> = pacientes perdidos al mes × valor promedio de la primera atención.</p>
+<p><strong>Plata perdida al año</strong> = plata perdida al mes × 12.</p>
+</div>
+<p>Con los números que tienes puestos arriba, paso a paso:</p>
+<ol class="pasos" id="pasos">
+<li><span id="p1">20 mensajes al día × 30 días = <strong>600 conversaciones nuevas al mes</strong>.</span></li>
+<li><span id="p2">El 27&nbsp;% llega con la clínica cerrada: <strong>162 conversaciones</strong>.</span></li>
+<li><span id="p3">De esas, el 20&nbsp;% no recibe respuesta a tiempo y se va: <strong>32,4 conversaciones</strong>.</span></li>
+<li><span id="p4">De esas, el 30&nbsp;% habría agendado: <strong>9,7 pacientes perdidos al mes</strong>.</span></li>
+<li><span id="p5">9,7 pacientes × $40.000 = <strong>$388.800 al mes</strong>, o <strong>$4.665.600 al año</strong>.</span></li>
+</ol>
+<p class="nota">Usamos 30 días porque los pacientes escriben todos los días, también los domingos y los feriados. La plata se calcula con el número de pacientes sin redondear.</p>
+
+<h2>Qué número es real y cuáles son supuestos</h2>
+<ul class="lista-origen">
+<li><span class="tag dato">Dato medido</span> <strong>27&nbsp;% de las conversaciones llega con la clínica cerrada.</strong> Sale de nuestro <a href="/estudio-pacientes-clinica-cerrada">estudio en 4 centros de salud de Chile</a>: 848 de 3.104 conversaciones (27,3&nbsp;%), del 23 de noviembre al 20 de diciembre de 2026. Los 4 centros son clientes de Waly.IA, no una muestra de todo Chile.</li>
+<li><span class="tag sup">Supuesto</span> <strong>20&nbsp;% no recibe respuesta a tiempo y se va a otra clínica.</strong> No lo hemos medido. Es un punto de partida conservador.</li>
+<li><span class="tag sup">Supuesto</span> <strong>30&nbsp;% de las conversaciones contestadas a tiempo termina en hora agendada.</strong> Cambia mucho según la clínica y el tratamiento.</li>
+<li><span class="tag sup">Ejemplo</span> <strong>20 mensajes nuevos al día y $40.000 por primera atención.</strong> Son solo para que la calculadora parta con algo. Pon los tuyos.</li>
+</ul>
+
+<h2>Lo que sí sabemos, con datos</h2>
+<div class="cifras">
+  <div class="cifra"><span class="n">27,3&nbsp;%</span>de las conversaciones empezó con la clínica cerrada (848 de 3.104)</div>
+  <div class="cifra"><span class="n">21,1&nbsp;%</span>de las horas que agendó la IA se agendaron fuera de horario (130 de 615)</div>
+  <div class="cifra"><span class="n">8 de 55</span>clínicas dentales dieron el precio de noche</div>
+  <div class="cifra"><span class="n">+11 horas</span>esperó la mitad de los mensajes nocturnos que contestó una persona</div>
+</div>
+<ul>
+<li><strong>Los pacientes escriben con la clínica cerrada.</strong> En 4 centros de salud de Chile, el 27,3&nbsp;% de las conversaciones empezó de noche, antes de abrir, un fin de semana o un feriado. <a href="/estudio-pacientes-clinica-cerrada">Ver el estudio de la clínica cerrada</a>.</li>
+<li><strong>Y agendan a esa hora.</strong> En las clínicas con la agenda conectada, el 21,1&nbsp;% de las horas que agendó la IA se agendaron fuera de horario: 130 de 615.</li>
+<li><strong>De noche casi nadie responde lo que el paciente pregunta.</strong> Le escribimos de noche a 55 clínicas dentales de Chile preguntando el precio de una limpieza. Solo 8 de 55 lo dieron esa noche. <a href="/estudio-whatsapp-clinicas-dentales-chile">Ver el estudio de las 55 clínicas</a>.</li>
+<li><strong>Cuando contesta una persona, llega tarde.</strong> En ese mismo estudio, en la mitad de los casos la respuesta de una persona llegó más de 11 horas después.</li>
+</ul>
+
+<div class="caja">
+<h3>Lo que esta calculadora no prueba</h3>
+<ul>
+<li><strong>No sabemos cuántos pacientes se van de verdad</strong> cuando nadie les contesta. Muchos esperan al día siguiente. Por eso ese número es un supuesto y lo puedes bajar o subir.</li>
+<li><strong>No es una medición de tu clínica.</strong> Es una cuenta con tus números. Si los números son malos, el resultado también.</li>
+<li><strong>El 27&nbsp;% viene de 4 centros</strong> que son clientes de Waly.IA. En tu clínica puede ser 15&nbsp;% o puede ser 50&nbsp;%.</li>
+<li><strong>Somos parte interesada:</strong> Waly.IA atiende a clínicas fuera de horario. Por eso te mostramos la fórmula completa y qué número es supuesto.</li>
+</ul>
+</div>
+
+<h2>Cómo sacar tus propios números</h2>
+<ol>
+<li><strong>Mensajes nuevos al día.</strong> Cuenta los chats nuevos de una semana normal en WhatsApp e Instagram y divide por 7.</li>
+<li><strong>Con la clínica cerrada.</strong> Cuenta cuántos mensajes nuevos encuentras al abrir en la mañana y los lunes.</li>
+<li><strong>Los que se van.</strong> De esos mensajes, mira cuántos ya no contestan cuando les respondes al otro día.</li>
+<li><strong>Los que agendan.</strong> De 10 personas que preguntan en horario, cuenta cuántas terminan con una hora.</li>
+<li><strong>El valor.</strong> Suma lo que dejaron tus pacientes nuevos el mes pasado en su primera atención y divide por cuántos fueron.</li>
+</ol>
+
+<h2>Cómo se recuperan esos pacientes</h2>
+<p>La cuenta cambia cuando alguien contesta a la hora que el paciente escribe. Eso hace <strong>Waly.IA</strong>: un equipo con IA que contesta el WhatsApp, el Instagram y las llamadas de tu clínica, <strong>24/7</strong>, y agenda directo en Dentalink, Dentalsoft o Reservo.</p>
+<p>No es un menú de botones. Responde lo que el paciente pregunta, con la información de tu clínica, y deja la hora tomada en tu agenda. Si algo necesita a una persona, se lo pasa a tu equipo.</p>
+
+<h2>Preguntas frecuentes</h2>
+<div class="faq">
+<details><summary>¿Cómo se calcula cuánta plata pierde una clínica por los mensajes que no contesta?</summary><p>Multiplica los mensajes nuevos al día por 30 días, por la parte que llega con la clínica cerrada, por la parte que no recibe respuesta a tiempo y se va a otra clínica, y por la parte que habría agendado. Eso da los pacientes perdidos al mes. Multiplícalo por el valor promedio de una primera atención y tienes la plata perdida al mes. Por 12, la del año. Ejemplo: 20 mensajes al día, 27 % con la clínica cerrada, 20 % que se va, 30 % que habría agendado y $40.000 por atención dan 9,7 pacientes y $388.800 al mes, o $4.665.600 al año.</p></details>
+<details><summary>¿Qué parte de los mensajes de pacientes llega con la clínica cerrada?</summary><p>En un estudio de Waly.IA con 4 centros de salud de Chile, del 23 de noviembre al 20 de diciembre de 2026, 848 de las 3.104 conversaciones que inició un paciente (27,3 %) empezaron con la clínica cerrada. Según el centro, fue entre 15,6 % y 50,8 %. Los cuatro centros son clientes de Waly.IA, no una muestra de todas las clínicas de Chile.</p></details>
+<details><summary>¿Los números de la calculadora son reales o son supuestos?</summary><p>Solo uno es un dato medido: el 27 % de conversaciones que llega con la clínica cerrada, que sale del estudio de Waly.IA en 4 centros de salud de Chile. El 20 % de pacientes que se va a otra clínica y el 30 % que termina agendando son supuestos de partida, y los mensajes al día y el valor de la atención son ejemplos. Todos se pueden cambiar por los números de tu clínica. El resultado es una estimación, no una medición.</p></details>
+</div>
+
+<div class="cierre">
+<h2>¿Quieres ver el número real de tu clínica?</h2>
+<p>Lo vemos juntos en una reunión: 45 minutos por videollamada, sin costo. Revisamos tu caso y te decimos derecho si te conviene o no.</p>
+<a class="btn btn-l" href="/reunion#reservar">Agenda una reunión</a>
+<p class="cierre-wa">¿Prefieres escribir? <a href="https://wa.me/56999066071?text=Hola,%20us%C3%A9%20la%20calculadora%20de%20pacientes%20perdidos" rel="nofollow">Escríbenos por WhatsApp</a></p>
+</div>
+</main>
+
+<script>
+/* Calculadora: todo ocurre en el navegador. No se manda ni se guarda ningún dato. */
+(function(){
+  function el(id){return document.getElementById(id);}
+  function entero(v){var s=String(v).replace(/[^0-9]/g,'');return s?parseInt(s,10):0;}
+  function porc(v){var s=String(v).replace(',','.').replace(/[^0-9.]/g,'');var n=parseFloat(s);if(!isFinite(n))n=0;return Math.min(100,Math.max(0,n));}
+  function miles(n){return String(Math.round(n)).replace(/\B(?=(\d{3})+(?!\d))/g,'.');}
+  function plata(n){return '$'+miles(n);}
+  function dec(n){ /* un decimal con coma; sin decimal si es entero o si pasa de 1.000 */
+    if(n>=1000)return miles(n);
+    var r=Math.round(n*10)/10;
+    if(r===Math.round(r))return miles(r);
+    var p=r.toFixed(1).split('.');return miles(parseInt(p[0],10))+','+p[1];
+  }
+  function pct(n){var r=Math.round(n*10)/10;return String(r).replace('.',',')+'\u00a0%';}
+  function calcular(){
+    var m=entero(el('cMensajes').value),c=porc(el('cCerrada').value),s=porc(el('cSeVa').value),
+        a=porc(el('cAgenda').value),v=entero(el('cValor').value);
+    var convMes=m*30,cerr=convMes*c/100,seVan=cerr*s/100,pac=seVan*a/100,mes=pac*v,anio=mes*12;
+    el('rPacientes').textContent=dec(pac);
+    el('rMes').textContent=plata(mes);
+    el('rAnio').textContent=plata(anio);
+    el('p1').innerHTML=miles(m)+' mensajes al día × 30 días = <strong>'+miles(convMes)+' conversaciones nuevas al mes</strong>.';
+    el('p2').innerHTML='El '+pct(c)+' llega con la clínica cerrada: <strong>'+dec(cerr)+' conversaciones</strong>.';
+    el('p3').innerHTML='De esas, el '+pct(s)+' no recibe respuesta a tiempo y se va: <strong>'+dec(seVan)+' conversaciones</strong>.';
+    el('p4').innerHTML='De esas, el '+pct(a)+' habría agendado: <strong>'+dec(pac)+' pacientes perdidos al mes</strong>.';
+    el('p5').innerHTML=dec(pac)+' pacientes × '+plata(v)+' = <strong>'+plata(mes)+' al mes</strong>, o <strong>'+plata(anio)+' al año</strong>.';
+  }
+  var ids=['cMensajes','cCerrada','cSeVa','cAgenda','cValor'],i;
+  for(i=0;i<ids.length;i++){el(ids[i]).addEventListener('input',calcular);}
+  /* Al salir del campo se ordena lo escrito: puntos de miles en los números, tope de 100 en los porcentajes. */
+  el('cMensajes').addEventListener('blur',function(){this.value=miles(entero(this.value));calcular();});
+  el('cValor').addEventListener('blur',function(){this.value=miles(entero(this.value));calcular();});
+  ['cCerrada','cSeVa','cAgenda'].forEach(function(id){el(id).addEventListener('blur',function(){this.value=String(Math.round(porc(this.value)*10)/10).replace('.',',');calcular();});});
+  el('btnCompartir').addEventListener('click',function(){
+    var url='https://walybot.cl/calculadora-pacientes-perdidos-clinica',av=el('avisoCompartir');
+    var datos={title:'Calculadora de pacientes perdidos',text:'¿Cuánta plata pierde tu clínica por los mensajes que no alcanza a contestar? Calcúlalo aquí:',url:url};
+    function copiado(){av.textContent='Enlace copiado. Pégalo donde quieras.';}
+    function manual(){av.textContent='Copia este enlace: walybot.cl/calculadora-pacientes-perdidos-clinica';}
+    if(navigator.share){navigator.share(datos).catch(function(){});return;}
+    if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(copiado,manual);return;}
+    manual();
+  });
+  calcular();
+})();
+</script>
+
+<footer class="pie">
+  <div class="wrap">
+    <h4>Otras guías</h4>
+    <div class="otras">
+<a href="/chatbot-clinica-dental-chile">Chatbot de WhatsApp con IA para clínicas dentales en Chile</a>
+<a href="/no-doy-abasto-whatsapp-clinica">No doy abasto con el WhatsApp de la clínica: qué hacer</a>
+<a href="/agendar-citas-whatsapp-dentalink">Agendar citas por WhatsApp con Dentalink, automáticamente</a>
+<a href="/confirmar-horas-whatsapp-clinica">Confirmar las horas por WhatsApp automáticamente, sin llamar a nadie</a>
+<a href="/reducir-ausentismo-pacientes-clinica">Cómo reducir el ausentismo de pacientes en una clínica</a>
+<a href="/precio-chatbot-ia-clinica-chile">Cuánto cuesta un chatbot con IA para una clínica en Chile</a>
+<a href="/secretaria-virtual-ia-clinicas-chile">Secretaria virtual con IA para clínicas en Chile: qué es y qué puede hacer</a>
+<a href="/reactivar-pacientes-inactivos-whatsapp">Reactivar pacientes que no vuelven, por WhatsApp</a>
+<a href="/recordatorios-citas-whatsapp-clinica">Recordatorios de citas por WhatsApp para clínicas</a>
+<a href="/waly-vs-secretaria-manual">Waly contra hacerlo a mano: qué cambia de verdad en la clínica</a>
+<a href="/bot-whatsapp-clinica-medica-chile">Chatbot para clínicas y centros médicos en Chile</a>
+<a href="/agendar-consultas-medicas-whatsapp-reservo">Agendar consultas médicas por WhatsApp con Reservo, automáticamente</a>
+<a href="/bot-whatsapp-clinica-estetica-chile">Bot de WhatsApp con IA para clínicas y centros de estética en Chile</a>
+<a href="/resultados-reales-bot-whatsapp-clinica-chile">Qué resultados da de verdad un bot de WhatsApp en una clínica chilena</a>
+<a href="/ley-21719-datos-pacientes-whatsapp-clinica">Ley 21.719 y los datos de tus pacientes por WhatsApp: lo que tu clínica tiene que exigir</a>
+<a href="/como-elegir-bot-whatsapp-clinica-chile">Cómo elegir un bot de WhatsApp para tu clínica sin equivocarte</a>
+<a href="/chatbot-botones-vs-asistente-ia-clinica">Chatbot de botones o asistente de IA: por qué el menú fracasa en una clínica</a>
+<a href="/whatsapp-clinica-numero-normal-api-oficial-baneos">WhatsApp de la clínica: número normal o API oficial, y cómo no terminar baneado</a>
+<a href="/bot-whatsapp-clinica-varias-sucursales-profesionales">Un solo WhatsApp para una clínica con varias sucursales y muchos profesionales</a>
+<a href="/waly-vs-dentipilot">¿Waly.IA o Dentipilot? La comparación honesta</a>
+<a href="/waly-vs-contact-center-ia-dentalink">¿Waly.IA o el Contact Center IA del propio Dentalink?</a>
+<a href="/waly-vs-clinera">¿Waly.IA o Clinera? Uno se conecta a tu software, el otro lo reemplaza</a>
+<a href="/waly-vs-alexia-agendapro">¿Waly.IA o AlexIA de AgendaPro? Depende de qué agenda usa tu clínica</a>
+<a href="/estudio-whatsapp-clinicas-dentales-chile">Estudio: 55 clínicas dentales de Chile, de noche por WhatsApp</a>
+<a href="/mejores-chatbots-ia-clinicas-chile">Chatbots e IA para clínicas en Chile (2026): comparación de 9 opciones</a>
+<a href="/estudio-pacientes-clinica-cerrada">Estudio: cuántos pacientes escriben con la clínica cerrada (4 centros, dic. 2026)</a>
+<a href="/calculadora-pacientes-perdidos-clinica">Calculadora: cuánta plata pierde tu clínica por los mensajes sin contestar</a>
+    </div>
+    <div class="legal">
+      <strong style="color:var(--txt2)">Waly.IA</strong> — Automatización con IA para clínicas dentales,
+      médicas y estéticas en Chile.<br>
+      WhatsApp <a href="https://wa.me/56999066071?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20Waly.IA" rel="nofollow">+56 9 9906 6071</a> ·
+      <a href="https://instagram.com/lukasconejeros" rel="nofollow">@lukasconejeros</a> ·
+      <a href="/">Inicio</a> · <a href="/privacidad.html">Política de privacidad</a>
+    </div>
+  </div>
+</footer>
+
+  <!-- ══ Modo prueba (21-10-2026). Lukas: «que estas pruebas no cuenten para el estudio de Meta». Abrir cualquier página
+       con ?prueba lo prende en este navegador (localStorage waly_prueba) y ?prueba=0 lo apaga. Prendido: el pixel de abajo
+       no se carga, agenda.js manda prueba:true a la app (no se lo avisa a Meta ni lo cuenta en «Formularios») y
+       medir-video.js no mide. Sin almacenamiento vale solo para esta visita. Tiene que ir ANTES del pixel. ══ -->
+  <script>
+  (function(){var p=null,g=null;
+  try{var q=new URLSearchParams(location.search);if(q.has('prueba'))p=q.get('prueba')!=='0';}catch(e){}
+  try{if(p===true)localStorage.setItem('waly_prueba','1');else if(p===false)localStorage.removeItem('waly_prueba');g=localStorage.getItem('waly_prueba')==='1';}catch(e){}
+  window.WALY_PRUEBA=p!==null?p:g===true;
+  if(!window.WALY_PRUEBA)return;
+  /* El cartel: abajo a la izquierda (el botón de WhatsApp va a la derecha) y sin tomar los clics. */
+  function cartel(){if(!document.body||document.getElementById('walyPrueba'))return;var c=document.createElement('div');c.id='walyPrueba';c.setAttribute('role','status');c.textContent='Modo prueba · no cuenta para Meta';
+  c.style.cssText='position:fixed;left:10px;bottom:10px;bottom:calc(10px + env(safe-area-inset-bottom,0px));z-index:2147483000;pointer-events:none;max-width:calc(100vw - 110px);padding:5px 10px;border-radius:999px;background:rgba(120,53,15,.92);color:#fff;font:600 12px/1.25 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;letter-spacing:0;text-transform:none;box-shadow:0 2px 10px rgba(0,0,0,.3);white-space:nowrap;overflow:hidden;text-overflow:ellipsis';
+  document.body.appendChild(c);}
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',cartel);else cartel();
+  })();
+  </script>
+  <!-- ══ Meta Pixel — carga inmediata. Antes se diferia 2.5s tras 'load' y el trafico de ads rebotaba antes de registrarse ══ -->
+  <script>
+  if(!window.WALY_PRUEBA){ /* modo prueba (ver arriba): sin pixel, ni PageView ni nada */
+  !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+  fbq('init','933244542517098');
+  fbq('track','PageView');
+  }
+  /* helper global para eventos de conversion */
+  window.oTrack=function(ev,params){try{if(window.fbq){fbq('track',ev,params||{});}}catch(e){}};
+  /* mide clics a WhatsApp en cualquier <a> wa.me como evento Contact */
+  document.addEventListener('click',function(e){
+    try{
+      var a=e.target&&e.target.closest?e.target.closest('a[href*="wa.me"],a[href*="api.whatsapp.com"],a[href*="wa.link"]'):null;
+      if(a){window.oTrack('Contact',{method:'whatsapp'});}
+    }catch(_){}
+  },true);
+  </script>
+  <noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=933244542517098&ev=PageView&noscript=1"/></noscript>
+<!-- ══ De donde llego la visita: si viene de una IA, se marca y se prueba ══ -->
+<script>
+(function(){try{
+var r=document.referrer||"",m=[["chatgpt.com","ChatGPT"],["chat.openai.com","ChatGPT"],
+["perplexity.ai","Perplexity"],["gemini.google.com","Gemini"],["bard.google.com","Gemini"],
+["claude.ai","Claude"],["copilot.microsoft.com","Copilot"],["you.com","You.com"],["poe.com","Poe"]],f=null,i;
+for(i=0;i<m.length;i++){if(r.indexOf(m[i][0])>-1){f=m[i][1];break;}}
+if(!f&&/[?&]utm_source=(chatgpt|perplexity|gemini|claude)/i.test(location.search)){f=RegExp.$1;}
+if(!f)return;
+try{localStorage.setItem("waly_origen_ia",JSON.stringify({fuente:f,pagina:location.pathname,fecha:new Date().toISOString()}));}catch(e){}
+var a=document.querySelectorAll('a[href*="wa.me"],a[href*="api.whatsapp.com"]'),c=encodeURIComponent(" (llegué desde "+f+")");
+for(i=0;i<a.length;i++){try{var h=a[i].href;if(h.indexOf("lleg%")>-1)continue;
+a[i].href=h.indexOf("text=")>-1?h.replace(/(text=[^&#]*)/,"$1"+c):h+(h.indexOf("?")>-1?"&":"?")+"text="+c;}catch(e){}}
+try{if(typeof fbq==="function"){fbq("trackCustom","VisitaDesdeIA",{fuente:f,pagina:location.pathname});}}catch(e){}
+}catch(e){}})();
+</script>
+<script defer src="/_vercel/insights/script.js"></script>
+
+</body>
+</html>

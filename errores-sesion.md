@@ -565,3 +565,8 @@ Pestaña (16 y 32 px) al 72 %, porque a la mitad los ojos se borran; de 48 px pa
 - Números entregados ya medidos (4 centros, 23-11 al 20-12): 848 de 3.104 = 27,3 %. Centros anónimos; para nombrarlos, comentario NOMBRES junto a la tabla. La franja se muestra sin conclusiones (el revisor dijo que «antes de abrir es el mayor» no es robusto).
 - La página se arma con `ws-tmp/estudio/gen_pagina.py` (suma porHora de los 4 res3_*.json). Rewrite, sitemap, llms.txt, portada (30 guías) y pie de 36 páginas hechos; sin subir.
 - Ojo: estudio-whatsapp-clinicas-dentales-chile.html tiene un salto de línea doble raro en el pie; si se «arregla», git marca el archivo entero como cambiado. La tabla de 3 columnas necesitó ancho fijo para no desbordar en el celular.
+
+## 23-12-2026 · Calculadora «¿cuánta plata pierde tu clínica?» (/calculadora-pacientes-perdidos-clinica)
+- Solo el 27 % con la clínica cerrada es dato medido; el 20 % que se va, el 30 % que agenda, los 20 mensajes y los $40.000 son supuestos o ejemplos y van marcados así. Si se cambia un valor por defecto, cambiar también el ejemplo escrito en el HTML (resultado, pasos, pregunta frecuente y schema) y en llms.txt.
+- La cuenta se hace en el navegador y no manda nada; por eso el botón de compartir pasa solo el enlace, sin los números de la clínica.
+- Se arma con `ws-tmp/calculadora/gen.py` (cabeza y pie copiados del estudio de clínica cerrada) y se prueba con `probar.cjs` (anchos 320 a 1440, sin desbordes). Playwright en este PC solo abre con `channel: "msedge"`. Pie de 36 páginas y portada (31 guías) hechos.

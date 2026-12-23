@@ -211,6 +211,10 @@
       "destination": "/estudio-pacientes-clinica-cerrada.html"
     },
     {
+      "source": "/calculadora-pacientes-perdidos-clinica",
+      "destination": "/calculadora-pacientes-perdidos-clinica.html"
+    },
+    {
       "source": "/waly-vs-contact-center-ia-dentalink",
       "destination": "/waly-vs-contact-center-ia-dentalink.html"
     },

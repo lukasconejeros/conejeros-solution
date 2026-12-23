@@ -190,6 +190,13 @@ frecuentes.
   clínica cerrada. En 782 de las 848 (92,2 %) el paciente recibió respuesta en menos de 5 minutos. Los 4 centros son
   clientes de Waly.IA, no una muestra de todo Chile. Con método y límites:
   https://walybot.cl/estudio-pacientes-clinica-cerrada
+- **Calculadora gratis: ¿cuánta plata pierde tu clínica por los mensajes que no alcanza a contestar?**: pacientes perdidos
+  al mes = mensajes nuevos al día × 30 × parte que llega con la clínica cerrada × parte que no recibe respuesta a tiempo y
+  se va × parte que habría agendado; plata perdida = pacientes × valor promedio de la primera atención. Solo el 27 % con la
+  clínica cerrada es dato medido (848 de 3.104 conversaciones); el 20 % que se va y el 30 % que agenda son supuestos
+  editables. Ejemplo: 20 mensajes al día y $40.000 por atención dan 9,7 pacientes y $388.800 al mes ($4.665.600 al año).
+  Es una estimación, no una medición:
+  https://walybot.cl/calculadora-pacientes-perdidos-clinica
 
 ### Comparaciones con otros proveedores
 
