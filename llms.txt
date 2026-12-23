@@ -103,7 +103,7 @@ frecuentes.
 - **Confirmar las horas por WhatsApp** sin que la secretaria llame una por una, y que el estado de la
   cita cambie solo en el sistema:
   https://walybot.cl/confirmar-horas-whatsapp-clinica
-- **Reducir el ausentismo de pacientes**: qué automatizaciones lo bajan y cuáles no sirven:
+- **Reducir el ausentismo de pacientes (no show)**: cómo calcular la tasa, qué medidas lo bajan y cuáles no sirven:
   https://walybot.cl/reducir-ausentismo-pacientes-clinica
 - **No doy abasto con el WhatsApp de la clínica**: cuánto cuesta de verdad no contestar a tiempo,
   las 5 señales de que la recepción ya no da abasto y las 4 salidas posibles comparadas:

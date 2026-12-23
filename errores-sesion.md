@@ -555,3 +555,8 @@ Pestaña (16 y 32 px) al 72 %, porque a la mitad los ojos se borran; de 48 px pa
 - Acierto: el agente decía «clínicas de Santiago»; eran 47 de Santiago y 8 de regiones. El «17 de 28 automáticos» del análisis no sale del script y quedó fuera; se usó «19 automáticos, ninguno dio precio de noche», que sí.
 - Lección: el repo local `main` seguía divergido (8 adelante, 257 atrás). Se trabajó en el worktree `~/wt-estudio-55` desde `origin/main`.
 - Pruebas: Edge 390/360/1366 sin desborde ni errores; en vivo 200 y las 37 direcciones del mapa en 200; aviso a IndexNow.
+
+## 23-12-2026 · Mejoras SEO con datos de Search Console (23-11 a 20-12: 222 impresiones, 3 clics)
+- Títulos y descripciones nuevos en ley-21719, secretaria-virtual («clínica dental») y reducir-ausentismo («no show»); portada con FAQPage (sale de las preguntas visibles) y Service; descripciones de más de 200 recortadas a 155.
+- /metodologia quedó con canonical y Open Graph pero NO entró al mapa ni a llms.txt: es página del embudo con noindex a propósito (meta y cabecera en vercel.json).
+- Pendiente de revisar con Lukas: la guía de la Ley 21.719 dice que rige desde el 1-12-2026 y la Ley 21.855 la habría corrido al 15-10-2027. El título y la descripción nuevos no llevan fecha.
