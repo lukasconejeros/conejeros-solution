@@ -184,6 +184,12 @@ frecuentes.
   contestaron con un mensaje automático sin precio; la mitad de los mensajes nocturnos esperó más de 11,4 horas a
   una persona; precios informados de $15.990 a $63.000. Con método y límites del estudio:
   https://walybot.cl/estudio-whatsapp-clinicas-dentales-chile
+- **¿Cuántos pacientes le escriben a la clínica cuando está cerrada? (4 centros de salud de Chile, 23-11 al 20-12-2026)**:
+  848 de 3.104 conversaciones iniciadas por un paciente (27,3 %) empezaron con la clínica cerrada; según el centro, entre
+  15,6 % y 50,8 %. De 615 horas que agendó la IA directo en la agenda (3 centros con Reservo), 130 (21,1 %) fueron con la
+  clínica cerrada. En 782 de las 848 (92,2 %) el paciente recibió respuesta en menos de 5 minutos. Los 4 centros son
+  clientes de Waly.IA, no una muestra de todo Chile. Con método y límites:
+  https://walybot.cl/estudio-pacientes-clinica-cerrada
 
 ### Comparaciones con otros proveedores
 

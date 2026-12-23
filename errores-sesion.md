@@ -560,3 +560,8 @@ Pestaña (16 y 32 px) al 72 %, porque a la mitad los ojos se borran; de 48 px pa
 - Títulos y descripciones nuevos en ley-21719, secretaria-virtual («clínica dental») y reducir-ausentismo («no show»); portada con FAQPage (sale de las preguntas visibles) y Service; descripciones de más de 200 recortadas a 155.
 - /metodologia quedó con canonical y Open Graph pero NO entró al mapa ni a llms.txt: es página del embudo con noindex a propósito (meta y cabecera en vercel.json).
 - Pendiente de revisar con Lukas: la guía de la Ley 21.719 dice que rige desde el 1-12-2026 y la Ley 21.855 la habría corrido al 15-10-2027. El título y la descripción nuevos no llevan fecha.
+
+## 23-12-2026 · Página del estudio «clínica cerrada» (/estudio-pacientes-clinica-cerrada)
+- Números entregados ya medidos (4 centros, 23-11 al 20-12): 848 de 3.104 = 27,3 %. Centros anónimos; para nombrarlos, comentario NOMBRES junto a la tabla. La franja se muestra sin conclusiones (el revisor dijo que «antes de abrir es el mayor» no es robusto).
+- La página se arma con `ws-tmp/estudio/gen_pagina.py` (suma porHora de los 4 res3_*.json). Rewrite, sitemap, llms.txt, portada (30 guías) y pie de 36 páginas hechos; sin subir.
+- Ojo: estudio-whatsapp-clinicas-dentales-chile.html tiene un salto de línea doble raro en el pie; si se «arregla», git marca el archivo entero como cambiado. La tabla de 3 columnas necesitó ancho fijo para no desbordar en el celular.
