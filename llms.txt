@@ -1,9 +1,10 @@
 # Waly.IA
 
-> Automatización con inteligencia artificial para clínicas dentales, médicas y estéticas en Chile.
-> Un asistente de IA que responde a los pacientes en WhatsApp, Instagram y Facebook las 24 horas,
-> agenda y cancela citas directamente en el software de gestión de la clínica, envía recordatorios
-> y hace seguimiento a los pacientes que no llegaron a agendar.
+> La única IA que necesitas para escalar tu clínica. Waly conecta las tres áreas de una clínica o
+> centro médico en Chile: el servicio al cliente (WhatsApp, Instagram, Facebook y llamadas, las 24
+> horas), el software de agenda (Dentalink, Medilink, Reservo y DentalSoft) y los anuncios de
+> Instagram y Facebook, medidos contra los pacientes que de verdad llegaron y pagaron. La clínica
+> usa las tres juntas o parte por la que más necesite.
 
 Sitio: https://walybot.cl/
 Idioma: español (Chile) · Zona de servicio: Chile
