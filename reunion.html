@@ -968,6 +968,28 @@ try{if(typeof fbq==="function"){fbq("trackCustom","VisitaDesdeIA",{fuente:f,pagi
 <script defer src="/_vercel/insights/script.js"></script>
   <!-- ══ Fin Meta Pixel ══ -->
 <link rel="stylesheet" href="/waly-landing.css">
+<!-- ══ EL FORMULARIO VA PRIMERO (29-12-2026) ══ Desde hoy los anuncios de Meta llegan directo a /reunion con el botón
+     «Reservar». Antes, en el teléfono el formulario partía a 675 px (había que bajar: título, lista, video y recién
+     ahí el formulario). Ahora: título → formulario → «Conecta en un solo lugar» → video. En computador el formulario
+     pasa a la izquierda y el video a la derecha. Solo cambia el ORDEN con CSS: el HTML, los textos, el píxel y
+     agenda.js quedan iguales. Va después de waly-landing.css para ganarle, y solo en esta página (la portada no cambia). -->
+<style>
+  @media (max-width:899px){
+    .waly .hero-azul{display:flex;flex-direction:column;}
+    .waly .hero-azul .hero-eyebrow{align-self:center;}
+    .waly .hero-grid{display:contents;}
+    .waly .hero-grid .reunion-col{order:1;}
+    .waly .hero-azul .hero-subtitle{order:2;margin-top:26px;}
+    .waly .hero-azul .hero-hace{order:2;}
+    .waly .hero-grid .hero-video{order:3;}
+  }
+  @media (min-width:900px){
+    .waly .hero-grid{grid-template-columns:minmax(340px,1fr) minmax(0,1.3fr);}
+    .waly .hero-grid .reunion-col{order:-1;}
+    /* La mascota se asoma por la esquina izquierda: por la derecha quedaba encima de «Tu servicio al cliente». */
+    .waly .hero-grid .waly-asoma{right:auto;left:6px;}
+  }
+</style>
 </head>
 <body class="waly">
 <!-- Google Tag Manager (noscript) -->
@@ -1001,8 +1023,9 @@ try{if(typeof fbq==="function"){fbq("trackCustom","VisitaDesdeIA",{fuente:f,pagi
       <li>Tu software de agenda</li>
       <li>Tus anuncios</li>
     </ul>
-    <!-- En computador el video y el formulario van lado a lado: así el formulario se ve sin bajar.
-         En el teléfono van uno debajo del otro (video y después formulario). -->
+    <!-- En computador el formulario y el video van lado a lado (formulario a la izquierda).
+         En el teléfono el formulario sube justo bajo el título y el video queda al final (29-12-2026: el orden
+         lo pone el CSS de arriba, «EL FORMULARIO VA PRIMERO»; acá el HTML sigue en el orden de siempre). -->
     <div class="hero-grid">
     <div class="hero-video" id="video">
       <div class="video-frame" id="videoFrame">
