@@ -86,11 +86,14 @@ if(t)return;
     .met-video.sin-video .met-video-falla{display:block;}
 
     /* ── Debajo del video: «Agenda tu reunión de 45 minutos» con el calendario a la vista ── */
-    .met-agenda{margin-top:34px;scroll-margin-top:16px;}
+    .met-agenda{margin-top:8px;scroll-margin-top:16px;}
+    .met-video{margin-top:40px !important;}
+    .met-video-volver{margin:14px auto 0;font-size:.95rem;font-weight:800;}
+    .met-video-volver a{color:var(--primary);text-decoration:none;}
     .met-agenda-head{margin-bottom:16px;}
     .met-agenda-titulo{font-size:clamp(1.4rem,2.6vw,1.9rem);font-weight:900;letter-spacing:-.04em;line-height:1.15;color:var(--text-primary);}
     .met-agenda-sub{margin-top:6px;font-size:.86rem;color:var(--text-secondary);}
-    @media (max-width:480px){.met-agenda{margin-top:26px}.met-agenda-titulo{font-size:1.32rem}.met-agenda-sub{font-size:.8rem}}
+    @media (max-width:480px){.met-agenda{margin-top:4px}.met-agenda-titulo{font-size:1.32rem}.met-agenda-sub{font-size:.8rem}}
 
     /* ── Qué se ve según si ya dejó sus datos (la clase la pone el script de abajo) ──
        sin-datos: solo el formulario · con-datos: video y calendario · editando: el formulario en vez del calendario */
@@ -152,9 +155,21 @@ if(t)return;
 
 <main class="met">
   <h1 class="met-titulo">Así funciona <span class="gradient">Waly en tu clínica</span></h1>
-  <p class="met-sub" id="metSub">Mira el video y, más abajo, agenda tu reunión de 45 minutos.</p>
+  <p class="met-sub" id="metSub">Agenda tu reunión aquí. Si quieres, mira el video más abajo.</p>
   <noscript><p class="met-sin-js">Para ver el video y agendar necesitas activar JavaScript. También puedes escribirnos por <a href="https://wa.me/56999066071" rel="nofollow">WhatsApp</a>.</p></noscript>
 
+  <section class="met-agenda" id="agenda" aria-labelledby="metAgendaTitulo">
+    <div class="met-agenda-head">
+      <h2 class="met-agenda-titulo" id="metAgendaTitulo">Agenda tu reunión de 45 minutos</h2>
+      <p class="met-agenda-sub">Diagnóstico gratuito · Videollamada · Horarios de Chile</p>
+    </div>
+    <!-- Formulario: si entró sin datos (o aprieta «Cambiar mis datos»). Los mismos 4 campos de la portada. -->
+    <div class="reunion-card" id="metDatos"></div>
+    <!-- Calendario: el mismo de la ventana vieja; reserva con los datos que dejó en la portada. -->
+    <div class="reunion-card ancha" id="metCalendario"></div>
+  </section>
+  <!-- 29-12-2026: el video va DEBAJO del calendario (pedido de Lukas: de 33 que dejaron sus datos solo 14 reservaron).
+       El final del video dice «Agéndala aquí abajo»: por eso el link «Agendar mi reunión ↑» que sube al calendario. -->
   <!-- ══ EL VIDEO LARGO (19-10-2026; v3 del 21-10) ══
        video/metodologia-waly.mp4 (4:18, 1280×720, H.264 + AAC, 30 MB, con el índice al principio para que
        arranque sin bajarlo entero) y su portada video/metodologia-waly.jpg. v3 = la edición de 5 min de Lukas sin
@@ -170,19 +185,10 @@ if(t)return;
       <button type="button" class="video-sonido" id="videoSonido">🔊 Activar sonido</button>
       <button type="button" class="video-pantalla" id="videoPantalla" aria-label="Ver en pantalla completa" title="Pantalla completa"><i class="fas fa-expand" aria-hidden="true"></i></button>
     </div>
-    <p class="met-video-falla">No pudimos cargar el video. Recarga la página o agenda tu reunión aquí abajo.</p>
+    <p class="met-video-volver"><a href="#agenda">Agendar mi reunión ↑</a></p>
+    <p class="met-video-falla">No pudimos cargar el video. Recarga la página o agenda tu reunión aquí arriba.</p>
   </div>
 
-  <section class="met-agenda" id="agenda" aria-labelledby="metAgendaTitulo">
-    <div class="met-agenda-head">
-      <h2 class="met-agenda-titulo" id="metAgendaTitulo">Agenda tu reunión de 45 minutos</h2>
-      <p class="met-agenda-sub">Diagnóstico gratuito · Videollamada · Horarios de Chile</p>
-    </div>
-    <!-- Formulario: si entró sin datos (o aprieta «Cambiar mis datos»). Los mismos 4 campos de la portada. -->
-    <div class="reunion-card" id="metDatos"></div>
-    <!-- Calendario: el mismo de la ventana vieja; reserva con los datos que dejó en la portada. -->
-    <div class="reunion-card ancha" id="metCalendario"></div>
-  </section>
 </main>
 
 <footer class="met-pie">© <span id="year"></span> Waly.IA &nbsp;·&nbsp; <a href="/">walybot.cl</a> &nbsp;·&nbsp; <a href="/privacidad.html">Política de privacidad</a></footer>
@@ -248,7 +254,7 @@ const VideoMet=(function(){
     body.classList.remove('sin-datos','editando');
     body.classList.add('con-datos');
     const n=primerNombre(d);
-    sub.textContent=(n?`Gracias, ${n}. `:'')+'Mira el video y, más abajo, agenda tu reunión de 45 minutos.';
+    sub.textContent=(n?`Gracias, ${n}. `:'')+'Agenda tu reunión aquí. Si quieres, mira el video más abajo.';
     if(!cal) cal=W.calendario({contenedor:cajaCal,datos:W.leerDatos,alCambiarDatos:editarDatos,plan:'General'});
     else cal.actualizarDatos();
     VideoMet.iniciar();
