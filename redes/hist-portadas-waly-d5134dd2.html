@@ -1,3 +1,18 @@
 <!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Portadas destacadas Waly</title>
-<style>body{font-family:system-ui,-apple-system,Arial;background:#0f1724;color:#eef2f7;margin:0;padding:18px;text-align:center}h1{font-size:22px}p.s{color:#9fb0c6;font-size:15px}.c{margin:22px 0}.c img{width:70%;max-width:320px;border-radius:50%}.c p{font-weight:700;margin:8px 0}.c a{display:inline-block;background:#3b82f6;color:#fff;text-decoration:none;padding:10px 20px;border-radius:10px}</style></head>
-<body><h1>Portadas de las destacadas</h1><p class="s">Mantén el dedo apretado sobre cada imagen y elige «Guardar en Fotos».</p><div class=c><img src="hist-portada-waly-1-empieza-aqui-d5134dd2.png"><p>Empieza aquí</p><a href="hist-portada-waly-1-empieza-aqui-d5134dd2.png" download>Descargar</a></div><div class=c><img src="hist-portada-waly-2-resultados-d5134dd2.png"><p>Resultados</p><a href="hist-portada-waly-2-resultados-d5134dd2.png" download>Descargar</a></div><div class=c><img src="hist-portada-waly-3-clinicas-d5134dd2.png"><p>Clínicas</p><a href="hist-portada-waly-3-clinicas-d5134dd2.png" download>Descargar</a></div><div class=c><img src="hist-portada-waly-4-partimos-d5134dd2.png"><p>¿Partimos?</p><a href="hist-portada-waly-4-partimos-d5134dd2.png" download>Descargar</a></div></body></html>
+<style>body{font-family:system-ui,-apple-system,Arial;background:#0f1724;color:#eef2f7;margin:0;padding:18px;text-align:center}h1{font-size:22px}p.s{color:#9fb0c6;font-size:15px}
+.c{margin:26px 0}.c img{width:70%;max-width:320px;border-radius:18px}.c p{font-weight:700;margin:8px 0}
+button{background:#3b82f6;color:#fff;border:0;padding:12px 22px;border-radius:12px;font-size:16px;font-weight:700}#todas{background:#16a34a;font-size:18px;padding:16px 26px}</style></head>
+<body><h1>Portadas de las destacadas</h1>
+<p><button id="todas" onclick="guardar(['hist-portada-waly-1-empieza-aqui-d5134dd2.png','hist-portada-waly-2-resultados-d5134dd2.png','hist-portada-waly-3-clinicas-d5134dd2.png','hist-portada-waly-4-partimos-d5134dd2.png'],this)">Guardar las 4 en Fotos</button></p>
+<p class="s">Se abre el menú de compartir: elige «Guardar 4 imágenes» (o «Guardar imagen»).</p><div class=c><img src="hist-portada-waly-1-empieza-aqui-d5134dd2.png" alt="Empieza aquí"><p>Empieza aquí</p><button onclick="guardar(['hist-portada-waly-1-empieza-aqui-d5134dd2.png'],this)">Guardar en Fotos</button></div><div class=c><img src="hist-portada-waly-2-resultados-d5134dd2.png" alt="Resultados"><p>Resultados</p><button onclick="guardar(['hist-portada-waly-2-resultados-d5134dd2.png'],this)">Guardar en Fotos</button></div><div class=c><img src="hist-portada-waly-3-clinicas-d5134dd2.png" alt="Clínicas"><p>Clínicas</p><button onclick="guardar(['hist-portada-waly-3-clinicas-d5134dd2.png'],this)">Guardar en Fotos</button></div><div class=c><img src="hist-portada-waly-4-partimos-d5134dd2.png" alt="¿Partimos?"><p>¿Partimos?</p><button onclick="guardar(['hist-portada-waly-4-partimos-d5134dd2.png'],this)">Guardar en Fotos</button></div>
+<script>
+async function guardar(urls,b){
+  const t=b.textContent;
+  try{
+    b.textContent='Preparando…';
+    const files=await Promise.all(urls.map(async u=>{const r=await fetch(u,{cache:'no-store'});const bl=await r.blob();return new File([bl],u.replace(/-[0-9a-f]{8}\.png$/,'.png'),{type:'image/png'})}));
+    if(navigator.canShare&&navigator.canShare({files})){await navigator.share({files});b.textContent='✓ Listo';}
+    else{b.textContent=t;alert('Mantén el dedo apretado sobre la imagen y elige «Guardar en Fotos».');}
+  }catch(e){b.textContent=t;}
+}
+</script></body></html>
