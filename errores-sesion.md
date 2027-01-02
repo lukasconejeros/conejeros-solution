@@ -578,3 +578,8 @@ Pestaña (16 y 32 px) al 72 %, porque a la mitad los ojos se borran; de 48 px pa
 - **Cómo se probó sin ensuciar Meta:** capturas con `?prueba=1` (no carga el píxel) y una prueba de punta a punta en local con Playwright cortando todo lo que no es localhost: el `Lead` sale con su `eventID` y el contacto lleva `utm` y `fbc`.
 - **Lo que NO arregla:** quien deja sus datos pasa a `/metodologia`, y ahí el calendario sigue DEBAJO del video largo (el texto aprobado dice «Mira el video y, más abajo, agenda»). En computador de 768 de alto el botón «Ver el video» sigue quedando bajo el borde (igual que antes).
 - **Error al preparar la copia:** este repo pesa 7 GB por `redes/`. Copia liviana = `git clone --filter=blob:none --no-checkout --depth 1` + `sparse-checkout`; en Git Bash el patrón `'!/redes/'` se convierte en `!C:/Program Files/Git/redes/` y empieza a bajar los 7 GB: va con `MSYS_NO_PATHCONV=1`. La carpeta `C:\Users\lukas\conejeros-solution` está 294 commits atrás de `origin/main`: no editar ahí sin actualizarla.
+
+## 02-01-2027 — Método Waly en la portada
+La sección `#primera-reunion` pasó de 3 pasos a los 4 del Método Waly (Mirar, Atender, Medir, Escalar); menú y pie dicen «Método Waly»;
+pregunta nueva en las frecuentes (también en los datos para Google) y bloque en `llms.txt`. Las anclas `#primera-reunion` y `#planes` no
+cambiaron. Revisado en 390, 820 y 1440 sin desborde ni errores. `/reunion` y las guías no se tocaron.

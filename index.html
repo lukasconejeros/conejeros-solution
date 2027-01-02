@@ -196,6 +196,14 @@ if(t)return;
   },
   {
    "@type": "Question",
+   "name": "¿Qué es el Método Waly?",
+   "acceptedAnswer": {
+    "@type": "Answer",
+    "text": "Es nuestra forma de instalar inteligencia artificial en una clínica, en cuatro pasos: mirar, atender, medir y escalar. Lo que medimos y dónde ponemos la fuerza depende de si tu clínica busca más pacientes o quiere ordenar lo que ya tiene."
+   }
+  },
+  {
+   "@type": "Question",
    "name": "¿Cuánto se demora en estar funcionando?",
    "acceptedAnswer": {
     "@type": "Answer",
@@ -504,6 +512,9 @@ section{padding:110px 0}
 .pasos .plan.pop p{color:rgba(255,255,255,.75)}
 .pasos-cta{margin-top:34px}
 .pasos .plan.pop{order:0}
+.plans.pasos{grid-template-columns:repeat(4,1fr)}
+@media (max-width:1020px){.plans.pasos{grid-template-columns:1fr 1fr;max-width:none}}
+@media (max-width:640px){.plans.pasos{grid-template-columns:1fr}}
 #planes{position:relative;top:-90px;display:block}
 .plans-note{text-align:center;color:var(--muted);font-size:14px;margin-top:20px}
 
@@ -734,7 +745,7 @@ try{if(typeof fbq==="function"){fbq("trackCustom","VisitaDesdeIA",{fuente:f,pagi
         <a href="#como-funciona">Cómo funciona</a>
         <a href="#producto">Producto</a>
         <a href="#resultados">Resultados</a>
-        <a href="#primera-reunion">Primer paso</a>
+        <a href="#primera-reunion">Método Waly</a>
         <a href="#preguntas">Preguntas</a>
       </div>
       <div class="nav-cta">
@@ -747,7 +758,7 @@ try{if(typeof fbq==="function"){fbq("trackCustom","VisitaDesdeIA",{fuente:f,pagi
       <a href="#como-funciona">Cómo funciona</a>
       <a href="#producto">Producto</a>
       <a href="#resultados">Resultados</a>
-      <a href="#primera-reunion">Primer paso</a>
+      <a href="#primera-reunion">Método Waly</a>
       <a href="#preguntas">Preguntas</a>
       <a class="btn btn-blue" href="/reunion">Agenda una reunión</a>
     </div>
@@ -1060,25 +1071,30 @@ try{if(typeof fbq==="function"){fbq("trackCustom","VisitaDesdeIA",{fuente:f,pagi
   <span id="planes" aria-hidden="true"></span>
   <div class="wrap">
     <div class="center rv">
-      <span class="eyebrow">Primer paso</span>
-      <h2 class="h2" id="t-reunion">Cada clínica es distinta. <em>Sus problemas también.</em></h2>
-      <p class="lead" style="margin-top:14px">Por eso no tenemos un plan igual para todos: cada problema se ataca de una forma distinta.</p>
+      <span class="eyebrow">Método Waly</span>
+      <h2 class="h2" id="t-reunion">Cada clínica es distinta. <br><em>Por eso vamos paso a paso.</em></h2>
+      <p class="lead" style="margin-top:14px">No instalamos todo de una vez. Partimos por lo que tu clínica necesita hoy, y avanzamos cuando eso ya funciona.</p>
     </div>
     <div class="plans pasos">
-      <div class="plan rv">
+      <div class="plan pop rv">
         <div class="pn">Paso 1</div>
-        <div class="base">Nos cuentas tu clínica</div>
-        <p>45 minutos, sin costo y sin compromiso.</p>
+        <h3 class="base">Mirar</h3>
+        <p>Nos cuentas tu clínica en 45 minutos, sin costo. Vemos dónde se te van los pacientes o el tiempo, y te llevamos una propuesta con precio fijo al mes.</p>
       </div>
-      <div class="plan pop rv d1">
+      <div class="plan rv d1">
         <div class="pn">Paso 2</div>
-        <div class="base">Encontramos dónde se te van los pacientes</div>
-        <p>WhatsApp sin contestar, horas perdidas, inasistencias o anuncios que no rinden.</p>
+        <h3 class="base">Atender</h3>
+        <p>Waly contesta el WhatsApp, agenda y confirma las horas. Es la base de todo.</p>
       </div>
       <div class="plan rv d2">
         <div class="pn">Paso 3</div>
-        <div class="base">Te mostramos qué cambia la IA</div>
-        <p>Una propuesta hecha para tu clínica, con precio fijo al mes.</p>
+        <h3 class="base">Medir</h3>
+        <p>Ves cuánta plata te deja cada anuncio, o en qué se le va el día a tu equipo.</p>
+      </div>
+      <div class="plan rv d3">
+        <div class="pn">Paso 4</div>
+        <h3 class="base">Escalar</h3>
+        <p>Con los números en la mano, ponemos más fuerza en lo que ya te funciona.</p>
       </div>
     </div>
     <div class="center pasos-cta rv">
@@ -1103,6 +1119,7 @@ try{if(typeof fbq==="function"){fbq("trackCustom","VisitaDesdeIA",{fuente:f,pagi
       <details><summary>¿Waly ayuda a reducir el ausentismo de pacientes?<span class="pm"><svg width="16" height="16"><use href="#i-plus"/></svg></span></summary><p>Sí. El día antes le escribe a cada paciente para confirmar su hora y, si no puede venir, se la cambia en el mismo chat. Más en la guía para <a href="/reducir-ausentismo-pacientes-clinica">reducir el ausentismo de pacientes (no show)</a>.</p></details>
       <details><summary>¿Mi secretaria puede seguir contestando?<span class="pm"><svg width="16" height="16"><use href="#i-plus"/></svg></span></summary><p>Sí. Desde el panel ve todas las conversaciones y puede tomar cualquiera cuando quiera.</p></details>
       <details><summary>¿Entiende audios y fotos?<span class="pm"><svg width="16" height="16"><use href="#i-plus"/></svg></span></summary><p>Sí. Si el paciente manda un audio o una foto, Waly lo entiende y le responde.</p></details>
+      <details><summary>¿Qué es el Método Waly?<span class="pm"><svg width="16" height="16"><use href="#i-plus"/></svg></span></summary><p>Es nuestra forma de instalar inteligencia artificial en una clínica, en cuatro pasos: mirar, atender, medir y escalar. Lo que medimos y dónde ponemos la fuerza depende de si tu clínica busca más pacientes o quiere ordenar lo que ya tiene.</p></details>
       <details><summary>¿Cuánto se demora en estar funcionando?<span class="pm"><svg width="16" height="16"><use href="#i-plus"/></svg></span></summary><p>En 10 días tu agente está funcionando. Nosotros lo instalamos y lo dejamos andando.</p></details>
       <details><summary>¿Qué pasa con los datos de mis pacientes?<span class="pm"><svg width="16" height="16"><use href="#i-plus"/></svg></span></summary><p>Son de tu clínica. Firmamos un contrato de encargo de datos, no vendemos los datos de tus pacientes y cualquier paciente puede <a href="/eliminar-datos">pedir que borremos sus datos</a>. Más en nuestra <a href="/privacidad">política de privacidad</a>.</p></details>
     </div>
@@ -1136,7 +1153,7 @@ try{if(typeof fbq==="function"){fbq("trackCustom","VisitaDesdeIA",{fuente:f,pagi
       </div>
       <div>
         <h4>Producto</h4>
-        <ul><li><a href="#como-funciona">Cómo funciona</a></li><li><a href="#producto">Servicio al cliente, software y anuncios</a></li><li><a href="#call-center">Call center con IA</a></li><li><a href="#primera-reunion">Primer paso</a></li><li><a href="#preguntas">Preguntas</a></li><li><a href="/videos-para-clinicas">Videos para tu clínica</a></li></ul>
+        <ul><li><a href="#como-funciona">Cómo funciona</a></li><li><a href="#producto">Servicio al cliente, software y anuncios</a></li><li><a href="#call-center">Call center con IA</a></li><li><a href="#primera-reunion">Método Waly</a></li><li><a href="#preguntas">Preguntas</a></li><li><a href="/videos-para-clinicas">Videos para tu clínica</a></li></ul>
       </div>
       <div>
         <h4>Guías</h4>

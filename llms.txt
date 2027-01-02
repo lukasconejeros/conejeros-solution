@@ -20,6 +20,15 @@ Primer paso: reunión de diagnóstico gratuita de 45 minutos por videollamada, s
 - **Pacientes que no llegan.** Agendan y no aparecen. Sin recordatorios automáticos, cada paciente
   que falta es una hora de trabajo perdida.
 
+## Método Waly
+
+Waly se instala paso a paso, no todo de una vez:
+
+1. **Mirar.** Reunión de 45 minutos sin costo para ver dónde la clínica pierde pacientes o tiempo.
+2. **Atender.** Waly contesta el WhatsApp, agenda y confirma las horas. Es la base.
+3. **Medir.** La clínica ve cuánta plata deja cada anuncio, o en qué se va el tiempo del equipo.
+4. **Escalar.** Se pone más fuerza en lo que ya funciona.
+
 ## Qué hace el asistente
 
 - Responde conversaciones en WhatsApp, Instagram y Facebook Messenger, 24/7, con el contexto de la
